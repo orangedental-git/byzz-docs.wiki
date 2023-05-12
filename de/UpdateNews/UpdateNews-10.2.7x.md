@@ -1,6 +1,6 @@
 # Update Hinweise zu byzz nxt (für Versionen 10.2.7x)
 
-- [Neueste Änderungen](../HOME.md)
+- [Neueste Änderungen](UpdateNews-latest.md)
 
 ## 10.2.78
 - Eine neue Variante zum Anpassen der Programmoptik wurde implementiert. Hieraus ergibt sich ein einheitliches neues Design. Die Möglichkeit zur Anpassung durch den Benutzer wird zu einem späteren Zeitpunkt zur Verfügung gestellt.

@@ -1,6 +1,6 @@
 # Update Hinweise zu byzz nxt (für Versionen 10.2.8x)
 
-- [Neueste Änderungen](../HOME.md)
+- [Neueste Änderungen](UpdateNews-latest.md)
 
 ## 10.2.89
 - Die Testbilderdarstellung innerhalb des Hauptfensters funktioniert wieder.

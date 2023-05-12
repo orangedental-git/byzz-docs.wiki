@@ -1,6 +1,6 @@
 # Update Hinweise zu byzz nxt (für Versionen 10.2.13x)
 
-- [Neueste Änderungen](../HOME.md)
+- [Neueste Änderungen](UpdateNews-latest.md)
 
 ## 10.2.139
 - Die DVT-Abnahmeprüfung wurde in byzz Constancy hinzugefügt.
