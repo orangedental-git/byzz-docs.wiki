@@ -1,4 +1,6 @@
-Welcome to the byzz wiki!
+# Welcome to byzz nxt
 
-# Test
-jsldfjöasdfj opsdfjsdfj
+## Documentation Languages
+- [German](de)
+- [English](en)
+- [French](fr)
