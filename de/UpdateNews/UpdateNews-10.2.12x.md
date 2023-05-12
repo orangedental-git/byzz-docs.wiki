@@ -74,7 +74,7 @@
 - Ein Fehler der Zeitbereichssuche (z.B. in der Patientenstatistik) wurde behoben.
 - Weitere kleinere Fehler wurden behoben.
 
-# 10.2.111
+## 10.2.111
 - Integration von Klinikfunktionalitäten:
   - Praxisverwaltung: Im Zuge der Anpassungen zur Verwendung des Softwaresys-tems in Kliniken wurde die Verwaltung entsprechend erweitert. Die ursprüngliche Hierarchie Praxis → Benutzer wurde durch die Hierarchie Praxis → Abtei-lung → Benutzergruppe → Benutzer ersetzt. Weitere Informationen hierzu entnehmen Sie bitte dem Handbuch.
   - Unterstützung von PACS/RIS: Über den Server Konfigurator können jetzt entsprechende Einstellungen vorgenommen werden.
