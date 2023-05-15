@@ -1,6 +1,6 @@
 # Welcome to the byzz Wiki
 
 ## Update-News
-- [German](UpdateNews-de-test)
+- [German](UpdateNews-de)
 - [English](UpdateNews-en)
 - [French](UpdateNews-fr)
