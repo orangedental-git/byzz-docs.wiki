@@ -2,8 +2,9 @@
 
 Mit dieser Zusammenstellung erhalten Sie eine Übersicht über Neuerungen und durchgeführte Fehlerbehebungen (Bugfixes):
 
-## Besondere Hinweise für Aktualisierungen von 10.2.89 oder älter
-Beachten Sie bitte, dass Wartungsaufgaben von byzz Maintenance nach einem Update nicht länger funktionieren! Sie müssen diese daher über den Konfigurator und byzz Maintenance neu anlegen.
+|**Besondere Hinweise für Aktualisierungen von 10.2.89 oder älter**|
+|:---:|
+|**Beachten Sie bitte, dass Wartungsaufgaben von byzz Maintenance nach einem Update nicht länger funktionieren! Sie müssen diese daher über den Konfigurator und byzz Maintenance neu anlegen.**|
 
 ## 10.2.144
 - Aktualisierungen der Datenbank während des Setups und im Konfigurator sollten jetzt deutlich seltener in Timeouts reinrennen.
