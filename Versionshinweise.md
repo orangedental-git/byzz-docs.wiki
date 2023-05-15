@@ -774,3 +774,6 @@ Mit einem Klick auf den Vergleichsbutton im Fenstermenü kann wieder zum Bildver
     * Es kann jetzt optional angegeben werden, dass DVT Serien nicht mehr übergeben werden.
   + Administrations-Einstellungen:
     * Es kann jetzt optional angegeben werden, dass beim Start über VDDS ein Standard-Login verwendet wird.
+
+# 10.2.41
+`Ursprünglicher Release`
