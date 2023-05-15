@@ -1,8 +1,10 @@
 # Versionshinweise zu byzz nxt
 
-|**Besondere Hinweise für Aktualisierungen von 10.2.89 oder älter auf eine neuere Version**|
-|:---:|
-|**Beachten Sie bitte, dass Wartungsaufgaben von byzz Maintenance nach einem Update nicht länger funktionieren! Sie müssen diese daher über den Konfigurator neu anlegen.**|
+## Besondere Hinweise für Aktualisierungen
+### von 10.2.89 oder älter auf eine neuere Version:
+Beachten Sie bitte, dass Wartungsaufgaben von byzz Maintenance nach einem Update nicht länger funktionieren! Sie müssen diese daher über den Konfigurator neu anlegen.
+
+---
 
 # Hauptversionen
 1. [10.2.144](#102144)
