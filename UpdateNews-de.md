@@ -101,9 +101,10 @@ Beachten Sie bitte, dass Wartungsaufgaben von byzz Maintenance nach einem Update
 - Die Röntgenabnahme wurde an einigen Stellen stark überarbeitet und optimiert.
 - Weitere kleinere Fehler wurden behoben.
 
+# Änderung der Patientendatenspeicherung
+
 ## 10.2.130
-- `Änderung der Speicherung der Patientendaten`
-> Verzeichnisse der Patientendaten werden nicht länger über die Nummern der Patienten sondern basierend auf dem Datum zum Zeitpunkt der ersten Speicherung erstellt.
+- `Verzeichnisse der Patientendaten werden nicht länger über die Nummern der Patienten, sondern basierend auf dem Datum zum Zeitpunkt der ersten Speicherung erstellt.`
 - Die Kontextsensitive Hilfe (F1) wurde überarbeitet.
 - In der Fernröntgen-Ansicht können jetzt auch Demo-Bilder aufgenommen werden.
 - Für Untermenüs, die Aktionen auf einem Zielbildschirm anbieten (z.B. Bildvergleich), wurde die „Zeige Bildschirminformationen“ Option hinzugefügt, um die aktuellen Monitorreihenfolge anzuzeigen.
@@ -134,12 +135,6 @@ Lizenzierungen basieren nicht länger auf konkreten Geräten, sondern auf den er
 - Es wurde ein Fehler behoben, durch den Screenshots in die DVT-Ansicht importiert werden konnten.
 - Es wurde ein Fehler behoben, durch den die Navigation mit Pfeiltasten in der Patientenansicht nicht wie vorgesehen funktionierte.
 - Weitere kleinere Fehler wurden behoben.
-
-<hr/>
-
-## Änderung der Speicherung der Patientendaten
-
-<hr/>
 
 ## 10.2.121
 - Ein gelegentlich auftretender Fehler beim Laden der Einstellungen wurde behoben.
@@ -359,6 +354,8 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
 - Metadaten: In den Einstellungen können jetzt beliebige Schlüsselwortlisten für die Rechtfertigende Indikation verwendet werden. Ist keine Liste hierfür gesetzt, ist eine Schaltfläche sichtbar, die das Laden einer mitgelieferten Vorlage erlaubt.
 - Weitere kleinere Fehler wurden behoben.
 
+# Umstellung zu Client-Server Architektur
+
 ## 10.2.91
 - Umstellung der Softwarearchitektur:
   - byzz nxt Server arbeiten jetzt als `Hintergrunddienst` mit alleinigem Zugriff auf die Datenbank und dienen als zentrale Verbindungsstelle aller Clients.
@@ -385,12 +382,6 @@ Serverseitige administrative Aufgaben wie Server Adresse und Port, Freigabe im N
 - Ein Absturz wurden behoben, der auftrat, wenn versucht wurde Dokumente zu öffnen, die im System keiner Anwendung zugeordnet werden.
 - Ein Absturz wurde behoben, der auftrat, wenn versucht wurde auf Dateien zuzugreifen, auf die nicht länger zugegriffen werden darf (z.B. durch geänderte Netzwerkeinstellungen oder versehentlich geänderte Zugriffsrechte des Datenverzeichnisses auf dem Server).
 - Weitere kleinere Fehler wurden behoben.
-
-<hr/>
-
-## Umstellung zu einer vollständigen Client-Server Architektur.
-
-<hr/>
 
 ## 10.2.90
 - Das Importverhalten für dentaleyepad wurde angepasst, so dass auch Bilder importiert werden, die zwar einer Ansicht, nicht jedoch einem Template zugeordnet werden können.
@@ -437,11 +428,11 @@ Serverseitige administrative Aufgaben wie Server Adresse und Port, Freigabe im N
   - In manchen Fällen wurde ein falsches Datum angezeigt – dies wurde behoben.
 - Optionen:
   - Praxisverwaltung:
-  - Angemeldete Benutzer können ihre Benutzergruppe jetzt nicht mehr ändern.
-  - Es stehen jetzt Felder für die Adress- und Kontaktdateneingabe von Praxen zur Verfügung.
+    - Angemeldete Benutzer können ihre Benutzergruppe jetzt nicht mehr ändern.
+    - Es stehen jetzt Felder für die Adress- und Kontaktdateneingabe von Praxen zur Verfügung.
   - Allgemein:
-  - Es wurde ein Schalter eingebaut, der in der Patientenansicht einen Button zur Erstellung und Anzeige eines QR-Codes für die wichtigsten Patientendaten bereitstellt.
-  - Es wurde ein Schalter eingebaut, der das Verstecken von Patientenna-men in den Hauptfenstern ermöglicht.
+    - Es wurde ein Schalter eingebaut, der in der Patientenansicht einen Button zur Erstellung und Anzeige eines QR-Codes für die wichtigsten Patientendaten bereitstellt.
+    - Es wurde ein Schalter eingebaut, der das Verstecken von Patientenna-men in den Hauptfenstern ermöglicht.
   - Buttons der pa-on Ansicht können jetzt ausgeblendet werden (auch wenn nicht mehr sichtbar, bleibt die 01-Ansicht derzeit die Standardansicht).
 - Ein Fehler verursachte eine zusätzliche Speicherung von Dokumenten in der Datenbank – dies wurde behoben.
 - byzz Maintenance: Ein Fehler beim Wiederherstellen von Datenbanken deren Name Großbuchstaben enthielt wurde behoben.
@@ -474,9 +465,9 @@ byzz Constancy: Ein Fehler beim Ändern von Helligkeit und Kontrast wurde behobe
   - Die Dokumentenansichten unterstützen jetzt Mehrfachauswahl. Jedoch steht derzeit noch kein Auswahlrahmen zur Verfügung und wird in einer der nächsten Versionen bereitgestellt. Vorläufig können mehrere Elemente an- oder abgewählt werden, indem die Strg-Taste beim Linksklick verwendet wird.
   - Über Geräteeinstellungen-Dokumente-Twain stehen jetzt Optionen zur PDF Erstellung zur Verfügung, so dass bereits beim Einscannen einzelner oder mehrerer Bilder PDF-Dokumente erstellt werden können.
   - Sofern es sich ausschließlich um Bilder und PDF Dokumente handelt, können alle aktuell ausgewählten Elemente nach Eingabe eines Namens für die PDF Datei zu einem PDF Dokument zusammengefasst werden. Die Reihenfolge der Seiten entspricht hierbei der Reihenfolge der Auswahl der Dokumente. Das neue PDF Dokument wird unter folgenden Gesichtspunkten erstellt:
-  - Ein Bild entspricht einer Seite.
-  - Die Seitengröße und –Ausrichtung entspricht der des Bildes.
-  - PDF Dokumente werden entsprechend der Auswahlreihenfolge einge-fügt.
+    - Ein Bild entspricht einer Seite.
+    - Die Seitengröße und –Ausrichtung entspricht der des Bildes.
+    - PDF Dokumente werden entsprechend der Auswahlreihenfolge einge-fügt.
   - Drag & Drop zu externen Anwendungen funktioniert jetzt wie vorgesehen.
 - Export-Per Email verschicken: Als Passwort kann jetzt auch der Nachname des Patienten verwendet werden.
 - Optionen-Kleinröntgen: Röntgenparameter für Einrichtungen können jetzt voreingestellt werden.
@@ -748,3 +739,21 @@ Mit einem Klick auf den Vergleichsbutton im Fenstermenü kann wieder zum Bildver
 - Drag & Drop funktioniert jetzt für neuere Microsoft Word Versionen.
 - DICOM Bilder ohne Signatur werden jetzt importiert( z.B. Morita Aufnahmen)
 - Weitere kleine Fehlerbehebungen.
+
+## 10.2.42
+- Dateinamen werden jetzt beim Brennen auf einen Datenträger korrekt benannt.
+- Kopieren von bestimmten 16 Bit Bildern mit Strg+C und Strg+V in eine andere Ansicht funktionierte u.U. nicht – dies wurde behoben.
+- Screenshots aus byzz 3D werden jetzt korrekt in byzz nxt gespeichert.
+- Die manuelle Patientenerstellung erlaubt jetzt nur noch einen Datumsbereich vom 01.01.1900 bis zum aktuellen Datum.
+- Wurde während des Server-Setups ein Datenpfad auf einem nicht zugreifbaren Laufwerk angegeben oder hat der aktuelle Benutzer nicht genügend Rechte, brach das Setup mit einer kryptischen Fehlermeldung ab. Diese Fehlermeldung wurde etwas erweitert und zeigt jetzt in der ersten Zeile eine Klartextmeldung an.
+- Der Speicherverbrauch beim Drucken des Röntgenkontrollbuches wurde optimiert.
+- Messungen:
+  - Messungen die zu Referenzmessungen werden können akzeptieren kein Minus mehr in der Eingabe.
+  - Messungen akzeptieren jetzt Punkt und Komma in der Eingabe.
+- VDDS:
+  - Verschiedene Praxen mit gleichen Patientennummern werden jetzt korrekt behandelt.
+  - VDDS-Einstellungen:
+    - Es kann jetzt optional angegeben werden, dass farbige Röntgenbilder als Analyseergebnis übergeben werden.
+    - Es kann jetzt optional angegeben werden, dass DVT Serien nicht mehr übergeben werden.
+  - Administrations-Einstellungen:
+    - Es kann jetzt optional angegeben werden, dass beim Start über VDDS ein Standard-Login verwendet wird.
