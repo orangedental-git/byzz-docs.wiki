@@ -1,6 +1,6 @@
 # Welcome to byzz nxt
 
-## Documentation Languages
-- [German](de/Documentation.md)
-- [English](en/Documentation.md)
-- [French](fr/Documentation.md)
+## Update-News Languages
+- [German](UpdateNews-de.md)
+- [English](UpdateNews-en.md)
+- [French](UpdateNews-fr.md)
