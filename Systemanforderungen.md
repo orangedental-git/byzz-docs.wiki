@@ -4,18 +4,10 @@ Erkundigen Sie sich bitte bei Ihrem Depot- oder IT-Berater über die nötigen Ha
 
 # Inhaltsverzeichnis
 1. [Minimalanforderungen](#Minimalanforderungen)
-   1. [Client](#Client)
-   1. [Server](#Server)
 1. [Empfohlene Ausstattung](#EmpfohleneAusstattung)
-   1. [Client](#Client)
-   1. [Server](#Server)
-   1. [Im Server- / Clientbetrieb](#ImServer-/Clientbetrieb)
 1. [Betriebssystem](#Betriebssystem)
 1. [Drucker](#Drucker)
 1. [Anforderungen Terminalserver](#AnforderungenTerminalserver)
-   1. [Voraussetzung Server](#VoraussetzungServer)
-   1. [Voraussetzung Client](#VoraussetzungClient)
-   1. [Ablauf](#Ablauf)
 
 ---
 
@@ -61,11 +53,11 @@ dem Microsoft Surface G* eingesetzt wird).
 * Alle installierten Betriebssysteme müssen aktuell gepflegt sein (neueste veröffentlichte Patches/Updates)
 Weitere Informationen: https://docs.microsoft.com/de-de/windows/release-information/
 
-## Drucker:
-* byzz nxt unterstützt alle Microsoft Windows kompatiblen Drucker und DICOM-Drucker.
-
 **Hinweis:**
 Bitte beachten Sie, dass wir einen ordnungsgemäßen Betrieb von byzz nxt auf einem Arbeitsplatz nur auf nativ installierten Microsoft Windows-Betriebssystemen [Windows 8.1 / 10 / Server 2012 / Server 2016 / Server 2019] gewährleisten können [Beispiele für nicht native Systeme: virtuelle Maschinen, Parallels, Virtualbox, Wine, Boot Camp, etc.].
+
+## Drucker:
+* byzz nxt unterstützt alle Microsoft Windows kompatiblen Drucker und DICOM-Drucker.
 
 # Anforderungen Terminalserver
 Wird geplant byzz nxt auf einem Terminalserver zu betreiben, müssen für den Betrieb zusätzlich folgende
