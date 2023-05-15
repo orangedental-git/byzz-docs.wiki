@@ -1,7 +1,5 @@
 # Update Hinweise zu byzz nxt
 
-Mit dieser Zusammenstellung erhalten Sie eine Übersicht über Neuerungen und durchgeführte Fehlerbehebungen (Bugfixes).
-
 |**Besondere Hinweise für Aktualisierungen von 10.2.89 oder älter auf eine neuere Version**|
 |:---:|
 |**Beachten Sie bitte, dass Wartungsaufgaben von byzz Maintenance nach einem Update nicht länger funktionieren! Sie müssen diese daher über den Konfigurator neu anlegen.**|
