@@ -4,10 +4,10 @@ Erkundigen Sie sich bitte bei Ihrem Depot- oder IT-Berater über die nötigen Ha
 
 # Inhaltsverzeichnis
 1. [Minimalanforderungen](#Minimalanforderungen)
-1. [Empfohlene Ausstattung](#EmpfohleneAusstattung)
+1. [Empfohlene Ausstattung](#Empfohlene-Ausstattung)
 1. [Betriebssystem](#Betriebssystem)
 1. [Drucker](#Drucker)
-1. [Anforderungen Terminalserver](#AnforderungenTerminalserver)
+1. [Anforderungen Terminalserver](#Anforderungen-Terminalserver)
 
 ---
 
