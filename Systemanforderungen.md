@@ -1,9 +1,26 @@
-# Systemanforderungen
-
 Erkundigen Sie sich bitte bei Ihrem Depot- oder IT-Berater über die nötigen Hardware-Voraussetzungen. byzz nxt stellt, abhängig vom Einsatzzweck, nachfolgende Mindestanforderungen an das Computer-System.
 
-## Minimalanforderungen:
-### Client:
+---
+
+# Inhaltsverzeichnis
+1. [Minimalanforderungen](#Minimalanforderungen)
+   1. [Client](#Client)
+   1. [Server](#Server)
+1. [Empfohlene Ausstattung](#EmpfohleneAusstattung)
+   1. [Client](#Client)
+   1. [Server](#Server)
+   1. [Im Server- / Clientbetrieb](#ImServer-/Clientbetrieb)
+1. [Betriebssystem](#Betriebssystem)
+1. [Drucker](#Drucker)
+1. [Anforderungen Terminalserver](#AnforderungenTerminalserver)
+   1. [Voraussetzung Server](#VoraussetzungServer)
+   1. [Voraussetzung Client](#VoraussetzungClient)
+   1. [Ablauf](#Ablauf)
+
+---
+
+# Minimalanforderungen:
+## Client:
 * 4 GB Arbeitsspeicher
 * 2 GB freier Speicherplatz auf der Festplatte
 * Dual Core CPU
@@ -20,22 +37,22 @@ anderen Speichersystem (z.B. NAS) ausgelagert, benötigt der Server ein Minimum 
 Speicherplatz auf der Festplatte.
 * Dual Core CPU
 
-## Empfohlene Ausstattung:
-### Client:
+# Empfohlene Ausstattung:
+## Client:
 * Quad Core CPU
 * DX11 Grafikkarte mit 2 GB oder mehr
 * Bildschirmauflösung: 1920x1080 (Full-HD)
 * SSD Festplatte
 
-### Server:
+## Server:
 * Quad Core CPU
 * SSD Festplatte
 * Image-Server (NAS) optional möglich
 
-### Im Server- / Clientbetrieb:
+## Im Server- / Clientbetrieb:
 * Netzwerk mit 1 GBit oder höher.
 
-## Betriebssystem:
+# Betriebssystem:
 * **Windows 8.1, 10, 11** [32 oder 64 Bit – Bitte beachten: unter 64 Bit sind nicht alle Hardwareansteuerungen möglich]
 * **Wichtig:** byzz nxt kann nicht auf einem Betriebssystem installiert werden, in dem nur Anwendungen aus
 dem Microsoft/Windows Store hinzugefügt werden können (z.B. Windows 10 S welches beispielsweise auf
@@ -44,7 +61,7 @@ dem Microsoft Surface G* eingesetzt wird).
 * Alle installierten Betriebssysteme müssen aktuell gepflegt sein (neueste veröffentlichte Patches/Updates)
 Weitere Informationen: https://docs.microsoft.com/de-de/windows/release-information/
 
-### Drucker:
+## Drucker:
 * byzz nxt unterstützt alle Microsoft Windows kompatiblen Drucker und DICOM-Drucker.
 
 **Hinweis:**
