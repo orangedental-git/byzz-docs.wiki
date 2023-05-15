@@ -1,6 +1,6 @@
 # Welcome to the byzz Wiki
 
-## Update-News
+## Languages
 - [German](byzz-wiki-de)
 - [English](Wiki-en)
 - [French](Wiki-fr)
