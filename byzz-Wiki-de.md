@@ -1,4 +1,4 @@
 # Welcome to the byzz Wiki
 
-## [System Anforderungen](byzz-system-requirements-de)
-## [Update-News](UpdateNews-de)
+## [Systemanforderungen](byzz-system-requirements-de)
+## [Was ist neu?](UpdateNews-de)
