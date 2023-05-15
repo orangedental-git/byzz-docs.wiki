@@ -1,4 +1,4 @@
-* [Home](Home.md)
+* [Home](Home)
   * [byzz-Wiki-de](byzz-Wiki-de)
     * [Systemanforderungen](Systemanforderungen)
     * [Versionshinweise](Versionshinweise)
