@@ -1,10 +1,27 @@
 # Update Hinweise zu byzz nxt
 
-Mit dieser Zusammenstellung erhalten Sie eine Übersicht über Neuerungen und durchgeführte Fehlerbehebungen (Bugfixes):
+Mit dieser Zusammenstellung erhalten Sie eine Übersicht über Neuerungen und durchgeführte Fehlerbehebungen (Bugfixes).
 
-|**Besondere Hinweise für Aktualisierungen von 10.2.89 oder älter**|
+|**Besondere Hinweise für Aktualisierungen von 10.2.89 oder älter auf eine neuere Version**|
 |:---:|
 |**Beachten Sie bitte, dass Wartungsaufgaben von byzz Maintenance nach einem Update nicht länger funktionieren! Sie müssen diese daher über den Konfigurator neu anlegen.**|
+
+# Hauptversionen
+1. [10.2.144](#102144)
+1. [10.2.142](#102142)
+1. [10.2.121](#102121)
+1. [10.2.118](#102118)
+1. [10.2.116](#102116)
+1. [10.2.104](#102104)
+1. [10.2.103](#102103)
+1. [10.2.102](#102102)
+1. [10.2.89](#10289)
+1. [10.2.87](#10287)
+1. [10.2.78](#10278)
+1. [10.2.65](#10265)
+1. [10.2.41](#10241)
+
+---
 
 # 10.2.144
 * Aktualisierungen der Datenbank während des Setups und im Konfigurator sollten jetzt deutlich seltener in Timeouts reinrennen.
@@ -94,15 +111,13 @@ Mit dieser Zusammenstellung erhalten Sie eine Übersicht über Neuerungen und du
 
 # 10.2.132
 * Die Patch-Funktionalität funktioniert jetzt auch auf Einzelplatzsystemen korrekt.
-* Konfigurator: Für die Multi-Praxen Unterstützung wurde die Option „Diesen Datenbankserver für Server in anderen Netzwerken verfügbar machen“ eingeführt, um ande-ren Server-Diensten den Datenbankzugang zu diesem Computer zu ermöglichen.
+* Konfigurator: Für die Multi-Praxen Unterstützung wurde die Option „Diesen Datenbankserver für Server in anderen Netzwerken verfügbar machen“ eingeführt, um anderen Server-Diensten den Datenbankzugang zu diesem Computer zu ermöglichen.
 * Es wurde eine neue Bildanmerkung implementiert, mit deren Hilfe der Winkel zwischen zwei Geraden dargestellt werden kann.
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.131
 * Die Röntgenabnahme wurde an einigen Stellen stark überarbeitet und optimiert.
 * Weitere kleinere Fehler wurden behoben.
-
----
 
 # Änderung der Patientendatenspeicherung
 
@@ -195,7 +210,7 @@ Lizenzierungen basieren nicht länger auf konkreten Geräten, sondern auf den er
 * byzz Migrator:
   + Schlüsselwörter werden jetzt wieder korrekt übernommen.
   + Der Behandler wird jetzt korrekt als ausführender Arzt übernommen.
-* byzz Constancy: Röntgenparameter der Uraufnahme werden jetzt korrekt übernom-men.
+* byzz Constancy: Röntgenparameter der Uraufnahme werden jetzt korrekt übernommen.
 
 # 10.2.113
 * byzz Maintenance zeigt beim Schließen keine Fehlermeldung mehr an.
@@ -213,12 +228,12 @@ Lizenzierungen basieren nicht länger auf konkreten Geräten, sondern auf den er
 
 # 10.2.111
 * Integration von Klinikfunktionalitäten:
-  + Praxisverwaltung: Im Zuge der Anpassungen zur Verwendung des Softwaresys-tems in Kliniken wurde die Verwaltung entsprechend erweitert. Die ursprüngliche Hierarchie Praxis → Benutzer wurde durch die Hierarchie Praxis → Abtei-lung → Benutzergruppe → Benutzer ersetzt. Weitere Informationen hierzu entnehmen Sie bitte dem Handbuch.
+  + Praxisverwaltung: Im Zuge der Anpassungen zur Verwendung des Softwaresystems in Kliniken wurde die Verwaltung entsprechend erweitert. Die ursprüngliche Hierarchie Praxis → Benutzer wurde durch die Hierarchie Praxis → Abteilung → Benutzergruppe → Benutzer ersetzt. Weitere Informationen hierzu entnehmen Sie bitte dem Handbuch.
   + Unterstützung von PACS/RIS: Über den Server Konfigurator können jetzt entsprechende Einstellungen vorgenommen werden.
   + Bei Verwendung von RIS werden die Aufnahmeaufträge durch RIS Aufträge ersetzt.
 * Externe Bildverwaltung: Im Zuge der Implementierung der Klinikfunktionalitäten können jetzt über Fremdsoftware aufgenommene Bilder gesondert behandelt und dargestellt werden. Weitere Informationen hierzu entnehmen Sie bitte dem Handbuch.
 * Bei Export mit explizit gesetzter DICOM Option kann jetzt zusätzlich die Speicherung als DICOM-Dir ausgewählt werden.
-* Patientendaten können jetzt über Datei → Zeige Patientenstammdaten angezeigt wer-den.
+* Patientendaten können jetzt über Datei → Zeige Patientenstammdaten angezeigt werden.
 * Im Login-Dialog kann die Benutzerliste über ein Suchfeld gefiltert werden.
 * Die Anzahl der Patienten in der Schnellauswahl kann jetzt unter Optionen → Allgemein → Sonstiges eingestellt werden.
 * Die Patientenliste kann jetzt über Datumsbereiche so gefiltert werden, dass nur Patienten erscheinen, deren letztes Bild innerhalb des angegeben Zeitraums erstellt wurde.
@@ -240,7 +255,7 @@ Der Installationspfad (Standard: C:\Program Files (x86)\byzz nxt).
 Geändert wurden außerdem:
 Historie – war F8, jetzt Strg + F8.
 Suche – war F9, jetzt Strg + F9.
-Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen Fens-ter und Vollbildansicht mit Entfernung der Titelleiste verwendet.
+Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen Fenster und Vollbildansicht mit Entfernung der Titelleiste verwendet.
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.104
@@ -288,7 +303,7 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
 * Server Konfigurator - Wartung: Es können jetzt beliebig viele Sicherungsverzeichnisse angegeben und über einen Alias in byzz Maintenance zur Verfügung gestellt werden. Sicherungen können bei Bedarf somit wieder in verschiedenen Speicherorten abgelegt werden.
 * byzz Maintenance:
   + Die Ablage der Sicherung wird jetzt über die Angabe eines Speicherortes (= ein Alias für ein Verzeichnis) definiert.
-  + Sicherungen als auch die Wiederherstellung werden jetzt auch nach Speicher-orten getrennt.
+  + Sicherungen als auch die Wiederherstellung werden jetzt auch nach Speicherorten getrennt.
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.96
@@ -313,7 +328,7 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
 * Geöffnete Bilder können jetzt in die Zwischenablage kopiert werden.
 * Ein Fehler wurde behoben, der Dokumente immer mit einer Größe von 1KB anzeigte, wenn der Client nicht in derselben Domäne war, wie der Server.
 * byzz Constancy
-  + Uraufnahmen können unmittelbar nach der Erstellung wieder korrekt bearbei-tet werden.
+  + Uraufnahmen können unmittelbar nach der Erstellung wieder korrekt bearbeitet werden.
   + Ein Fehler beim Kopieren einer Aufnahme der zur Unbedienbarkeit der Oberfläche führte wurde behoben.
   + Der Druckdialog zum Drucken der Konstanzliste wurde überarbeitet.
   + Ein Abbruch des Login Vorgangs führt jetzt nicht mehr zum Absturz.
@@ -357,8 +372,6 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
 * Metadaten: In den Einstellungen können jetzt beliebige Schlüsselwortlisten für die Rechtfertigende Indikation verwendet werden. Ist keine Liste hierfür gesetzt, ist eine Schaltfläche sichtbar, die das Laden einer mitgelieferten Vorlage erlaubt.
 * Weitere kleinere Fehler wurden behoben.
 
----
-
 # Umstellung auf Client-Server Architektur
 
 # 10.2.91
@@ -368,7 +381,7 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
   + byzz nxt Clients verbinden sich nur noch mit dem Server Dienst und benötigen nicht länger Kenntnis der Datenbank.
   + Bei Neuinstallationen wird PostgreSQL in einer aktuellen Version verwendet.
   + Neues Konfigurationstool: byzz nxt Server Konfigurator
-    * Serverseitige administrative Aufgaben wie Server Adresse und Port, Freigabe im Netzwerk, Datenbankverwaltung sowie die Festlegung des Sicherungsverzeichnisses werden hier durchgeführt. Zum Starten des Programms werden gehobe-ne Rechte benötigt.
+    * Serverseitige administrative Aufgaben wie Server Adresse und Port, Freigabe im Netzwerk, Datenbankverwaltung sowie die Festlegung des Sicherungsverzeichnisses werden hier durchgeführt. Zum Starten des Programms werden gehobene Rechte benötigt.
   + byzz Maintenance
     * Durch die Bereitstellung des Konfigurationstools entfällt die Angabe des Sicherungsverzeichnisses.
     * Für die Wiederherstellung werden jetzt alle gefundenen bisherigen Sicherungen in einer Liste angeboten.
@@ -438,7 +451,7 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
     * Es stehen jetzt Felder für die Adress- und Kontaktdateneingabe von Praxen zur Verfügung.
   + Allgemein:
     * Es wurde ein Schalter eingebaut, der in der Patientenansicht einen Button zur Erstellung und Anzeige eines QR-Codes für die wichtigsten Patientendaten bereitstellt.
-    * Es wurde ein Schalter eingebaut, der das Verstecken von Patientenna-men in den Hauptfenstern ermöglicht.
+    * Es wurde ein Schalter eingebaut, der das Verstecken von Patientennamen in den Hauptfenstern ermöglicht.
   + Buttons der pa-on Ansicht können jetzt ausgeblendet werden (auch wenn nicht mehr sichtbar, bleibt die 01-Ansicht derzeit die Standardansicht).
 * Ein Fehler verursachte eine zusätzliche Speicherung von Dokumenten in der Datenbank – dies wurde behoben.
 * byzz Maintenance: Ein Fehler beim Wiederherstellen von Datenbanken deren Name Großbuchstaben enthielt wurde behoben.
@@ -493,14 +506,14 @@ Da Administratoren jegliche Rechte haben, können ab sofort Benutzer der Benutze
   + Start über VDDS: Der Benutzer wird auf die Benutzergruppe Arzt heruntergestuft und das Programm startet normal. Handelt es sich hierbei um den Administrator (was normalerweise nie der Fall sein sollte), muss der Benutzer in der PVS angepasst werden, ansonsten wird das Fenster jedes Mal erscheinen und im Anschluss das Login Fenster angezeigt.
 In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 * Einstellungen:
-  + Admin: Die Option „Kleinröntgenaufnahmen benötigen Aufnahmeparameter“ wurde hinzugefügt. Ist diese aktiviert, müssen nach der Aufnahme im Aufnahmebestätigungsfenster die Werte Spannung, Strom, Belichtungszeit sowie die Röntgeneinrichtung gesetzt sein, anderenfalls kann das Fenster nicht geschlos-sen werden (ein entsprechender Hinweis wird angezeigt, wenn versucht wird, das Fenster mit X zu schließen).
+  + Admin: Die Option „Kleinröntgenaufnahmen benötigen Aufnahmeparameter“ wurde hinzugefügt. Ist diese aktiviert, müssen nach der Aufnahme im Aufnahmebestätigungsfenster die Werte Spannung, Strom, Belichtungszeit sowie die Röntgeneinrichtung gesetzt sein, anderenfalls kann das Fenster nicht geschlossen werden (ein entsprechender Hinweis wird angezeigt, wenn versucht wird, das Fenster mit X zu schließen).
   + Export: Dateinamen können jetzt angepasst werden. Eine genaue Beschreibung der zur Verfügung stehenden Optionen finden Sie ebenfalls hier.
   + Allgemein: Logdateien können jetzt über den Button „Log Dateien exportieren“ als Zip-Datei exportiert werden.
   + Kamera - Live Import: Die Option „Nicht importierte Bilder nach Importvorgang löschen“ wurde hinzugefügt. Ist diese aktiviert werden nach dem Importvorgang alle angezeigten Elemente des Import-Fensters gelöscht, sofern diese nicht für den Import markiert wurden.
-* FrameViewer: Wird während der Benutzung des FrameViewer-Tools die rechte Maustaste gedrückt, wird ein Auswahldialog angezeigt, der Optionen zum Speichern des gesamten Bildes inklusive der sichtbaren FrameViewer Elemente, oder lediglich des In-halts des FrameViewers anbietet.
+* FrameViewer: Wird während der Benutzung des FrameViewer-Tools die rechte Maustaste gedrückt, wird ein Auswahldialog angezeigt, der Optionen zum Speichern des gesamten Bildes inklusive der sichtbaren FrameViewer Elemente, oder lediglich des Inhalts des FrameViewers anbietet.
 * Wurde byzz nxt während einer Serienbearbeitung geschlossen, kam es zu einem Absturz – dies wurde behoben.
 * byzz Maintenance:
-  + Die Wiederherstellung verwendet jetzt die aktuellen Standard-Verbindungseinstellungen und nicht mehr generell den Namen „byzz“ als Da-tenbank.
+  + Die Wiederherstellung verwendet jetzt die aktuellen Standard-Verbindungseinstellungen und nicht mehr generell den Namen „byzz“ als Datenbank.
   + Zwei Fehler, die automatische Inkrementelle und vollständige Backups verhinderten wurden behoben.
 * Die innerhalb von byzz nxt vorgenommenen Druckereinstellungen überschreiben jetzt nicht mehr die Windows-Druckereinstellungen des aktuellen Benutzers.
 * Die Länderauswahl in der Patientenmaske zeigt die Länder jetzt korrekt an.
@@ -509,7 +522,7 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
   + Annotationen bei gespiegelten OPGs werden jetzt korrekt in der Bildvorschau angezeigt.
   + Unter bestimmten Umständen arbeitete die Skalierung von Schriften nicht wie vorgesehen – dies wurde behoben.
 * Patientenauswahl: Ein selten auftretender Fehler beim gleichzeitigen Doppelklicken der Maus und Drücken der Steuerungstaste wurde behoben.
-* Werden Vorschaubilder nicht durch Aufziehen eines Rahmens sondern einzeln nachei-nander markiert, wird jetzt bei Aktivierung des Bildvergleichs die Reihenfolge der Bilder beachtet.
+* Werden Vorschaubilder nicht durch Aufziehen eines Rahmens sondern einzeln nacheinander markiert, wird jetzt bei Aktivierung des Bildvergleichs die Reihenfolge der Bilder beachtet.
 * Bildparameter: Die Uhrzeit kann jetzt ebenfalls angepasst werden.
 * Modelldaten: Wurden keinerlei Änderungen vorgenommen, wird das Vorschaubild nicht mehr neu erzeugt.
 * Röntgenkontrollbuch: Die Option OPG/Fernröntgen wurde separiert in zwei einzelne Optionen.
@@ -522,7 +535,7 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 # 10.2.78
 * Eine neue Variante zum Anpassen der Programmoptik wurde implementiert. Hieraus ergibt sich ein einheitliches neues Design. Die Möglichkeit zur Anpassung durch den Benutzer wird zu einem späteren Zeitpunkt zur Verfügung gestellt.
 * Die automatische Drehung bei Scannern ist jetzt standardmäßig ausgeschaltet.
-* Mit der Log-Stufe „Ausführlich“ werden jetzt VDDS Log-Ausgaben detaillierter wieder-gegeben.
+* Mit der Log-Stufe „Ausführlich“ werden jetzt VDDS Log-Ausgaben detaillierter wiedergegeben.
 * VDDS: Es wurde die Option „Nur Indikationszahn über VDDS senden“ hinzugefügt.
 * Annotationen:
   + Messwerte werden jetzt sofort aktualisiert, wenn die absolute Größe geändert wird.
@@ -555,11 +568,11 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
   + Annotations-Buttons werden jetzt deaktiviert, wenn die Annotations Anzeige ausgeschaltet wird.
   + Bilder werden jetzt nicht mehr mit gehaltener linker Maustaste verschoben – es muss jetzt zusätzlich die Steuerungstaste gehalten werden.
   + Mit gedrückter linker Maustaste wird jetzt eine Lasso-Funktion aktiviert, mit der mehrere Annotationen ausgewählt werden können. Hiermit ausgewählte Annotationen können nur gelöscht werden. Zum Aktivieren muss weiterhin jede Annotation einzeln angeklickt werden.
-  + Es kann jetzt nicht mehr über die maximale Bildgröße hinaus rausgezoomt werden. Derzeitig gibt es hier noch ein paar Unschönheiten im Zusammenhang mit Änderungen der Fenstergröße. Falls das Bild aus dem Zoombereich verschwin-det oder anderweitige Probleme auftreten, kann das Bild über den Zoommonitor und dem dortigen „Home“-Button (dicker Pfeil nach oben) wieder in den sichtbaren Bereich geholt werden.
+  + Es kann jetzt nicht mehr über die maximale Bildgröße hinaus rausgezoomt werden. Derzeitig gibt es hier noch ein paar Unschönheiten im Zusammenhang mit Änderungen der Fenstergröße. Falls das Bild aus dem Zoombereich verschwindet oder anderweitige Probleme auftreten, kann das Bild über den Zoommonitor und dem dortigen „Home“-Button (dicker Pfeil nach oben) wieder in den sichtbaren Bereich geholt werden.
 * Die FrameViewer Funktion wurde überarbeitet.
 * Geräteeinstellungen-Kamera-Video: Die Einstellungen werden jetzt beim Betreten der jeweiligen Kameraansicht korrekt aktualisiert.
 * In der Kameraansicht wird jetzt gespeichert, welche Kamera zuletzt verwendet wurde.
-* Das automatische Ausloggen wird nur noch initiiert, wenn ausschließlich das Haupt-fenster und keine weiteren Fenster geöffnet sind.
+* Das automatische Ausloggen wird nur noch initiiert, wenn ausschließlich das Hauptfenster und keine weiteren Fenster geöffnet sind.
 * PayPerUse: Es wurden weiterhin Warnmeldungen mehr ausgegeben, wenn der Unlimited Status erreicht wurde – dies wurde behoben.
 * Kopiervorgänge (von Bilddaten) über Steuerung-C aus Fremdprogrammen und Einfügen ins byzz zeigte leere Vorschaubilder an – dies wurde behoben.
 * Um den Vorgang zu verdeutlichen erscheint die Hinweismeldung beim Öffnen von Patienten auf einem farblich abgesetzten Hintergrund.
@@ -575,7 +588,7 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 * Einige Controls wurden überarbeitet.
 * Mit als Bildtyp Fernröntgen markierte Bilder werden jetzt bei der Migration korrekt übernommen.
 * Das Laden von Bildern ist jetzt vorerst auf eine Bildgröße von maximal 32 Megapixeln beschränkt (entspricht maximalen Auflösungen von z.B. 7000 * 4793 oder 6000 * 5592). Beim Versuch größere Bilder zu importieren, wird ein entsprechender Hinweis angezeigt.
-* Benutzer können sich jetzt von byzz nxt ausloggen (Datei → Ausloggen). Zusätzlich wurde in den Admin Einstellungen die Möglichkeit hinzugefügt, dass byzz nxt bei länge-rer Untätigkeit den aktuellen Benutzer automatisch ausloggt (nach einer bis max. 720 Minuten).
+* Benutzer können sich jetzt von byzz nxt ausloggen (Datei → Ausloggen). Zusätzlich wurde in den Admin Einstellungen die Möglichkeit hinzugefügt, dass byzz nxt bei längerer Untätigkeit den aktuellen Benutzer automatisch ausloggt (nach einer bis max. 720 Minuten).
 * Es wurde ein Informationssystem eingebaut, dass in der Statusleiste Meldungen von byzz nxt einsehbar macht (erscheint als „i“ in der Statusleiste). Es wird hierbei in permanente und löschbare Meldungen unterschieden, wobei die Anzahl der löschbaren Meldungen auf 10 beschränkt ist. Derzeit gibt es nur eine permanente Meldung, wenn in einer Ansicht versteckte Bilder existieren. Löschbare Meldungen sind Beispielsweise Informationen, dass Bilder kopiert, verschoben, gelöscht oder importiert wurden. Diese Meldungen sind derzeit sehr einfach gehalten und werden zu einem späteren Zeitpunkt präzisiert.
 * Es wurden Abnahme Protokolle für Vatech Geräte hinzugefügt. Diese sind aus byzz nxt heraus aufrufbar (Hilfe → Protokolle → Abnahme xxx).
 * Der Start des Scanvorgangs aus der Dokumentenansicht funktioniert jetzt wieder korrekt.
@@ -691,7 +704,7 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
   + Es wurde eine weitere Option „Mit Cryptshare verschicken“ hinzugefügt.
   + Der Versand per E-Mail als auch mit Cryptshare bietet die Möglichkeit einen Partner auszuwählen, der über die Praxiseinstellungen (s.u.) definiert werden kann.
 * Praxiseinstellungen:
-  + Das Bearbeiten von Praxen und Benutzern entfernt nicht mehr die letzte Aus-wahl von Praxen und Benutzern.
+  + Das Bearbeiten von Praxen und Benutzern entfernt nicht mehr die letzte Auswahl von Praxen und Benutzern.
   + Als Benutzer können jetzt auch Partner ausgewählt werden (und müssen auch wie jeder andere Benutzer erst Praxen zugewiesen werden). Partner werden im Exportdialog mit gewähltem E-Mail Versand als Zielpartner angeboten. Hierbei wird die in den Benutzer Einstellungen festgelegte E-Mail Adresse sowie das Passwort verwendet.
   + Das Bearbeiten von Praxen und Benutzern wurde in modale Dialoge ausgelagert.
 * Setup:
@@ -705,7 +718,7 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 * Control Center:
   + Die Speicherung der Beschreibung der Kacheln wurde überarbeitet. Änderungen in der Logik benötigen jetzt kein Zurücksetzen der Oberfläche mehr.
   + In den Einstellungen wurde ebenfalls der Punkt Control Center eingeführt. Hier werden alle möglichen Kacheln aufgelistet sowie die Möglichkeit bereitgestellt, Prozess-Kacheln zu erzeugen, die einen bestimmten Prozess überwachen und dessen Hauptfenster anzeigen. Hierzu kann einfach per Drag and Drop eine .exe Datei auf die Oberfläche gezogen und fallen gelassen werden (das zugehörige Programm muss dazu jedoch bereits laufen!). Zum jetzigen Zeitpunkt wird nur die Neuerzeugung angeboten. Eine Änderung ist nicht möglich, man kann jedoch erzeugte Prozess Kacheln löschen und neu anlegen. Weitere Optionen werden im Laufe der Zeit hinzugefügt.
-  + Die Dokumente-Kachel zeigt jetzt Elemente an. Handelt es sich um darstellbare Bilder, werden diese angezeigt. Nicht darstellbare Dokumente werden mit ei-nem Platzhaltersymbol angezeigt.
+  + Die Dokumente-Kachel zeigt jetzt Elemente an. Handelt es sich um darstellbare Bilder, werden diese angezeigt. Nicht darstellbare Dokumente werden mit einem Platzhaltersymbol angezeigt.
 * Zahnschema:
   + Die Anzeige des Schemas für Kleinröntgenbilder wurde um Bissflügelbuttons erweitert.
   + Für Videobilder werden außerdem zusätzliche Auswahlbuttons für Quadranten, Kiefer sowie für En face und Smile angeboten.
@@ -725,7 +738,7 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 * Der Aufnahmebestätigungsdialog wurde überarbeitet und zeigt jetzt nicht nur die Bildparameter, sondern eine Liste aller gemachten Aufnahmen. Jede Aufnahme muss dabei zumindest einmal angeklickt worden sein, um die Aufnahme zu bestätigen. Ansonsten kann das Fenster nur mit X geschlossen werden (entspricht keiner Änderung).
 * Bildvergleich:
   + Der Bildvergleich wird jetzt in einem extra Fenster angezeigt (bietet ansonsten jedoch noch keine weiteren Neuerungen – dies erfolgt zu einem späteren Zeitpunkt).
-  + Es wurde zusätzlich eine weitere Variante des Vergleichs hinzugefügt. Im Vergleichsfenster können mehrere Bilder ausgewählt werden. Werden hierbei genau zwei Bilder ausgewählt, wird im Fenstermenü (erscheint, wenn sich die Maus im oberen Bereich des Fensters befindet) der Überlagerungsbutton aktiv. Mit Klick auf diesen wird der Überlagerungsmodus aktiviert, in welchem die Transparenz des oberen Bildes über einen Regler am rechten Bildschirmrand stufenlos angepasst werden kann. Zusätzlich kann auf der linken Seite jeweils ein Bild als aktiv ausgewählt werden. Das aktive Bild kann im Überlagerungsbereich des Fensters mit gedrückter linker Maustaste verschoben und mit dem Mausrad gezoomt werden. Ein Doppelklick mit linker Maustaste setzt die Verschiebung zurück. Ein Doppelklick mit rechter Maustaste setzt den Zoom zu-rück.
+  + Es wurde zusätzlich eine weitere Variante des Vergleichs hinzugefügt. Im Vergleichsfenster können mehrere Bilder ausgewählt werden. Werden hierbei genau zwei Bilder ausgewählt, wird im Fenstermenü (erscheint, wenn sich die Maus im oberen Bereich des Fensters befindet) der Überlagerungsbutton aktiv. Mit Klick auf diesen wird der Überlagerungsmodus aktiviert, in welchem die Transparenz des oberen Bildes über einen Regler am rechten Bildschirmrand stufenlos angepasst werden kann. Zusätzlich kann auf der linken Seite jeweils ein Bild als aktiv ausgewählt werden. Das aktive Bild kann im Überlagerungsbereich des Fensters mit gedrückter linker Maustaste verschoben und mit dem Mausrad gezoomt werden. Ein Doppelklick mit linker Maustaste setzt die Verschiebung zurück. Ein Doppelklick mit rechter Maustaste setzt den Zoom zurück.
 Mit einem Klick auf den Vergleichsbutton im Fenstermenü kann wieder zum Bildvergleich gewechselt werden.
 * Die Optik einiger Dialoge wurde angepasst.
 * Es wurde eine kontextsensitive Hilfe implementiert. Je nachdem welches Fenster, bzw. welches Eingabefeld oder Bereich einer Ansicht fokussiert ist (d.h. mit dem Mauszeiger angeklickt wurde), erscheint mit Tastendruck auf F1 der korrespondierende Hilfe-Eintrag der Hilfedatei.
