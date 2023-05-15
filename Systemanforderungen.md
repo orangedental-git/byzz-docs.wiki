@@ -45,7 +45,7 @@ Speicherplatz auf der Festplatte.
 # Betriebssystem:
 * **Windows 8.1, 10, 11** [32 oder 64 Bit – Bitte beachten: unter 64 Bit sind nicht alle Hardwareansteuerungen möglich]
 * **Wichtig:** byzz nxt kann nicht auf einem Betriebssystem installiert werden, in dem nur Anwendungen aus
-dem Microsoft/Windows Store hinzugefügt werden können (z.B. Windows 10 S welches beispielsweise auf
+dem Microsoft/Windows Store hinzugefügt werden können (z.B. [Windows 10 S](https://www.heise.de/tipps-tricks/Windows-10-S-Was-ist-das-4227025.html) welches beispielsweise auf
 dem Microsoft Surface Go eingesetzt wird).
 * Server-Betriebssystem: **Windows Server 2012, 2016, 2019, 2022**
 * Alle installierten Betriebssysteme müssen aktuell gepflegt sein (neueste veröffentlichte Patches/Updates)
