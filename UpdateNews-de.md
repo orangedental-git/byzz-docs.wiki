@@ -1,10 +1,34 @@
 # Update Hinweise zu byzz nxt
 
-Mit dieser Zusammenstellung erhalten Sie eine Übersicht über Neuerungen und durchgeführte Fehlerbehebungen (Bug-Fixes):
+Mit dieser Zusammenstellung erhalten Sie eine Übersicht über Neuerungen und durchgeführte Fehlerbehebungen (Bugfixes):
 
-|**Besondere Hinweise für Aktualisierungen von 10.2.89 oder älter**|
-|---|
-|Beachten Sie bitte, dass Wartungsaufgaben von byzz Maintenance nach einem Update nicht länger funktionieren! Sie müssen diese daher über den Konfigurator und byzz Maintenance neu anlegen.|
+## Besondere Hinweise für Aktualisierungen von 10.2.89 oder älter
+Beachten Sie bitte, dass Wartungsaufgaben von byzz Maintenance nach einem Update nicht länger funktionieren! Sie müssen diese daher über den Konfigurator und byzz Maintenance neu anlegen.
+
+## 10.2.144
+- Aktualisierungen der Datenbank während des Setups und im Konfigurator sollten jetzt deutlich seltener in Timeouts reinrennen.
+- Bestimmte durch Patches ersetzte Dateien wurden beim nächsten Update nicht korrekt ersetzt – dieser Fehler wurde behoben.
+- Es wurde ein neues Gerät hinzugefügt: Rayscan.
+- Es wurde ein Fehler behoben, durch den Röntgeneinrichtungen in den Bildeigenschaften nicht angezeigt wurden, wenn diese einer anderen Arbeitsstation zugeordnet sind.
+- DICOM-Bilder können jetzt auch trotz falscher Signatur importiert werden.
+- Gelöschte Bilder werden jetzt über VDDS als DELETED übertragen.
+- byzz Constancy: Alle für eine Prüfung relevanten Bilder und Dokumente können jetzt mit einem Klick exportiert werden.
+- Weitere kleinere Fehler wurden behoben.
+
+## 10.2.143
+- Ein Fehler wurde behoben, durch den beim Export per Email der Email-Client nicht geöffnet wurde.
+- Ein Fehler wurde behoben, durch den bei der PayPerUse Nutzung weitere Aufnahmen nicht gezählt wurden.
+- Ein Verbindungsfehler bei DICC-Sensoren wurde behoben.
+- Die Auswahl des EzSensors, wenn mehr als einer angeschlossen ist, funktioniert jetzt richtig.
+- EzRay-Werte werden jetzt über die serielle Schnittstelle ausgelesen.
+- Es wurden Optimierungen für byzz Constancy bezüglich der Strahlerbeschreibung vorgenommen.
+- Die globalen Schalter der externen Programme wurden um vorgefertigte Platzhalter erweitert:
+  - [LN] Nachname des Patienten
+  - [FN] Vorname des Patienten
+  - [DOB] Geburtsdatum des Patienten
+  - [NO] Nummer des Patienten
+  - [SEX] Geschlecht des Patienten
+- Weitere kleinere Fehler wurden behoben.
 
 ## 10.2.142
 - Im Rahmen normativer Änderungen zum `01.01.2023` wurden Änderungen an der Speicherung und Verarbeitung des Dosenflächenproduktes vorgenommen.
@@ -27,7 +51,7 @@ Mit dieser Zusammenstellung erhalten Sie eine Übersicht über Neuerungen und du
 - Weitere kleinere Fehler wurden behoben.
 
 ## 10.2.138
-- Der VSP Folienscanner von Vatech wurde hinzugefügt.
+- Der `VSP Folienscanner` von Vatech wurde hinzugefügt.
 - Weitere kleinere Fehler wurden behoben.
 
 ## 10.2.137
@@ -78,7 +102,7 @@ Mit dieser Zusammenstellung erhalten Sie eine Übersicht über Neuerungen und du
 - Weitere kleinere Fehler wurden behoben.
 
 ## 10.2.130
-- <h2>Änderung der Speicherung der Patientendaten</h2>
+- `Änderung der Speicherung der Patientendaten`
 > Verzeichnisse der Patientendaten werden nicht länger über die Nummern der Patienten sondern basierend auf dem Datum zum Zeitpunkt der ersten Speicherung erstellt.
 - Die Kontextsensitive Hilfe (F1) wurde überarbeitet.
 - In der Fernröntgen-Ansicht können jetzt auch Demo-Bilder aufgenommen werden.
@@ -111,18 +135,24 @@ Lizenzierungen basieren nicht länger auf konkreten Geräten, sondern auf den er
 - Es wurde ein Fehler behoben, durch den die Navigation mit Pfeiltasten in der Patientenansicht nicht wie vorgesehen funktionierte.
 - Weitere kleinere Fehler wurden behoben.
 
+<hr/>
+
+## Änderung der Speicherung der Patientendaten
+
+<hr/>
+
 ## 10.2.121
 - Ein gelegentlich auftretender Fehler beim Laden der Einstellungen wurde behoben.
 - Die DICOMDIR Migration bietet jetzt Optionen zum Spiegeln von Kleinröntgen- und Kamerabildern sowie zum Eintragen ins Röntgenkontrollbuch an.
 
 ## 10.2.120
-- Das Gerät Green X wird jetzt unterstützt.
+- Das Gerät `Green X` wird jetzt unterstützt.
 - Es wurden Vorbereitungen getroffen, um Einstellungen der Server Service Anmeldung für zukünftige Versionen zu übernehmen.
 
 ## 10.2.119
 - Geräteeinstellungen: Kameraschalter können jetzt Tastatur-Tasten emulieren.
 - Es wurde ein Programm (byzz.Clinic.Migrator) zum Migrieren von SQL Server Daten hinzugefügt.
-- Migrator: Die Migration kann jetzt auch über DICOMDIR ausgeführt werden.
+- Migrator: Die Migration kann jetzt auch über `DICOMDIR` ausgeführt werden.
 - Ein Fehler in der patientenübergreifenden Suche wurde behoben.
 - Ein Fehler wurde behoben, durch den in der Historie manche Bilder nicht ermittelt werden konnten.
 - Linienbreiten in Bildern können jetzt als Standard gespeichert werden.
@@ -141,7 +171,7 @@ Lizenzierungen basieren nicht länger auf konkreten Geräten, sondern auf den er
 ## 10.2.117
 - Serien: Verschieben von Elementen einer Serie, lässt diese nach erneutem Laden der Ansicht nicht länger verschwinden.
 - Änderungen der VDDS_MMI.ini beachten jetzt die Kodierung korrekt.
-- Die DenOptix Scanner-Anbindung funktioniert jetzt korrekt.
+- Die `DenOptix` Scanner-Anbindung funktioniert jetzt korrekt.
 - Ein kleinerer Fehler in der Sirona Sivision Kamera Anbindung wurde behoben.
 - Weitere kleinere Fehler wurden behoben.
 
