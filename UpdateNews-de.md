@@ -7,8 +7,8 @@ Mit dieser Zusammenstellung erhalten Sie eine Übersicht über Neuerungen und du
 |Beachten Sie bitte, dass Wartungsaufgaben von byzz Maintenance nach einem Update nicht länger funktionieren! Sie müssen diese daher über den Konfigurator und byzz Maintenance neu anlegen.|
 
 ## 10.2.142
-- Im Rahmen normativer Änderungen zum 01.01.2023 wurden Änderungen an der Speicherung und Verarbeitung des Dosenflächenproduktes vorgenommen.
-- Die Vatech VSP Scanner Installation wurde in das Setup integriert.
+- Im Rahmen normativer Änderungen zum `01.01.2023` wurden Änderungen an der Speicherung und Verarbeitung des Dosenflächenproduktes vorgenommen.
+- Die `Vatech VSP Scanner` Installation wurde in das Setup integriert.
 - Waren in den Server-Einstellungen mehrere Datenbanken angegeben, wurde während des Setups nur die erste Datenbank aktualisiert - dieser Fehler wurde behoben.
 - Weitere kleinere Fehler wurden behoben.
 
@@ -34,7 +34,7 @@ Mit dieser Zusammenstellung erhalten Sie eine Übersicht über Neuerungen und du
 - Die Ansicht der EzOrtho Einstellungen wurde überarbeitet.
 - Ein Absturz wurde behoben, der auftrat, wenn in Netzwerken mit mehreren byzz Servern der Dialog zur Serverauswahl erscheinen sollte.
 - Ein Absturz wurde behoben, der auftrat, wenn aus Serien heraus ein Bild per Drag and Drop auf den Desktop gezogen wurde.
-- Die Darstellung von PLY-Modelldaten wurde überarbeitet.
+- Die Darstellung von `PLY-Modelldaten` wurde überarbeitet.
 - Weitere kleinere Fehler wurden behoben.
 
 ## 10.2.136
@@ -42,9 +42,9 @@ Mit dieser Zusammenstellung erhalten Sie eine Übersicht über Neuerungen und du
   - Für Tastenkombinationen wird jetzt zwischen langem und kurzen Drücken unterschieden.
   - Tastenkombinationen können jetzt zurückgesetzt werden.
 - Bildbearbeitung: Es wurde ein neues Werkzeug bereitgestellt, mit dessen Hilfe der Knochenabbau gemessen werden kann.
-- Parodontitis Klassifizierung (Staging/Grading): Es wurde eine neuer Dialog zur Unterstützung einer Parodontitis Therapie bereitgestellt, die den Knochenabbau aller gemessenen Zähne berücksichtigt.
+- `Parodontitis Klassifizierung (Staging/Grading)`: Es wurde eine neuer Dialog zur Unterstützung einer Parodontitis Therapie bereitgestellt, die den Knochenabbau aller gemessenen Zähne berücksichtigt.
 - Multiframebilder vom Pax-i können jetzt gespeichert werden.
-- Die GDT-Schnittstelle wurde erweitert, so dass Patienten auch anderen Programmen übergeben werden können.
+- Die `GDT-Schnittstelle` wurde erweitert, so dass Patienten auch anderen Programmen übergeben werden können.
 - Scanvorgänge im Dokumentenmodul funktionieren jetzt wieder korrekt.
 - Weitere kleinere Fehler wurden behoben.
 
@@ -78,7 +78,7 @@ Mit dieser Zusammenstellung erhalten Sie eine Übersicht über Neuerungen und du
 - Weitere kleinere Fehler wurden behoben.
 
 ## 10.2.130
-- **Änderung der Speicherung der Patientendaten**
+- <h2>Änderung der Speicherung der Patientendaten</h2>
 > Verzeichnisse der Patientendaten werden nicht länger über die Nummern der Patienten sondern basierend auf dem Datum zum Zeitpunkt der ersten Speicherung erstellt.
 - Die Kontextsensitive Hilfe (F1) wurde überarbeitet.
 - In der Fernröntgen-Ansicht können jetzt auch Demo-Bilder aufgenommen werden.
@@ -331,7 +331,7 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
 
 ## 10.2.91
 - Umstellung der Softwarearchitektur:
-  - byzz nxt Server arbeiten jetzt als Hintergrunddienst mit alleinigem Zugriff auf die Datenbank und dienen als zentrale Verbindungsstelle aller Clients.
+  - byzz nxt Server arbeiten jetzt als `Hintergrunddienst` mit alleinigem Zugriff auf die Datenbank und dienen als zentrale Verbindungsstelle aller Clients.
   - byzz nxt Clients verbinden sich nur noch mit dem Server Dienst und benötigen nicht länger Kenntnis der Datenbank.
   - Bei Neuinstallationen wird PostgreSQL in einer aktuellen Version verwendet.
   - Neues Konfigurationstool: byzz nxt Server Konfigurator
@@ -355,6 +355,12 @@ Serverseitige administrative Aufgaben wie Server Adresse und Port, Freigabe im N
 - Ein Absturz wurden behoben, der auftrat, wenn versucht wurde Dokumente zu öffnen, die im System keiner Anwendung zugeordnet werden.
 - Ein Absturz wurde behoben, der auftrat, wenn versucht wurde auf Dateien zuzugreifen, auf die nicht länger zugegriffen werden darf (z.B. durch geänderte Netzwerkeinstellungen oder versehentlich geänderte Zugriffsrechte des Datenverzeichnisses auf dem Server).
 - Weitere kleinere Fehler wurden behoben.
+
+<hr/>
+
+## Umstellung zu einer vollständigen Client-Server Architektur.
+
+<hr/>
 
 ## 10.2.90
 - Das Importverhalten für dentaleyepad wurde angepasst, so dass auch Bilder importiert werden, die zwar einer Ansicht, nicht jedoch einem Template zugeordnet werden können.
