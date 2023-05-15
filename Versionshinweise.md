@@ -1,4 +1,4 @@
-# Update Hinweise zu byzz nxt
+# Versionshinweise zu byzz nxt
 
 |**Besondere Hinweise für Aktualisierungen von 10.2.89 oder älter auf eine neuere Version**|
 |:---:|

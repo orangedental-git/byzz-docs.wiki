@@ -1,4 +1,4 @@
-# Update news for byzz nxt
+# Release Notes for byzz nxt
 
 |**Special notes for updates From 10.2.89 or older**|
 |:---:|

@@ -1,3 +1,5 @@
+# Systemanforderungen
+
 # Inhaltsverzeichnis
 1. [Minimalanforderungen](#Minimalanforderungen)
 1. [Empfohlene Ausstattung](#Empfohlene-Ausstattung)
