@@ -1,8 +1,13 @@
-# Release Notes for byzz nxt
+# Versionshinweise zu byzz nxt
 
-|**Special notes for updates From 10.2.89 or older**|
-|:---:|
-|**Please note that maintenance tasks of byzz Maintenance no longer work after an update! You must therefore create them again using the configurator.**|
+## General notes
+Not all of the versions listed here have been released. Besides the main versions, numerous intermediate versions were created, which also increased the version number.
+
+## Special notes for updates
+### from 10.2.89 or older to a newer version:
+* Please note that maintenance tasks of byzz Maintenance no longer work after an update! You must therefore create them again using the configurator.
+
+---
 
 # Main versions
 1. [10.2.144](#102144)
