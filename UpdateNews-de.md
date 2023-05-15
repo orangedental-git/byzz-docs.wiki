@@ -6,7 +6,7 @@ Mit dieser Zusammenstellung erhalten Sie eine Übersicht über Neuerungen und du
 |:---:|
 |**Beachten Sie bitte, dass Wartungsaufgaben von byzz Maintenance nach einem Update nicht länger funktionieren! Sie müssen diese daher über den Konfigurator und byzz Maintenance neu anlegen.**|
 
-## 10.2.144
+# 10.2.144
 - Aktualisierungen der Datenbank während des Setups und im Konfigurator sollten jetzt deutlich seltener in Timeouts reinrennen.
 - Bestimmte durch Patches ersetzte Dateien wurden beim nächsten Update nicht korrekt ersetzt – dieser Fehler wurde behoben.
 - Es wurde ein neues Gerät hinzugefügt: Rayscan.
@@ -16,7 +16,7 @@ Mit dieser Zusammenstellung erhalten Sie eine Übersicht über Neuerungen und du
 - byzz Constancy: Alle für eine Prüfung relevanten Bilder und Dokumente können jetzt mit einem Klick exportiert werden.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.143
+# 10.2.143
 - Ein Fehler wurde behoben, durch den beim Export per Email der Email-Client nicht geöffnet wurde.
 - Ein Fehler wurde behoben, durch den bei der PayPerUse Nutzung weitere Aufnahmen nicht gezählt wurden.
 - Ein Verbindungsfehler bei DICC-Sensoren wurde behoben.
@@ -31,38 +31,38 @@ Mit dieser Zusammenstellung erhalten Sie eine Übersicht über Neuerungen und du
   - [SEX] Geschlecht des Patienten
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.142
+# 10.2.142
 - Im Rahmen normativer Änderungen zum `01.01.2023` wurden Änderungen an der Speicherung und Verarbeitung des Dosenflächenproduktes vorgenommen.
 - Die `Vatech VSP Scanner` Installation wurde in das Setup integriert.
 - Waren in den Server-Einstellungen mehrere Datenbanken angegeben, wurde während des Setups nur die erste Datenbank aktualisiert - dieser Fehler wurde behoben.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.141
+# 10.2.141
 - Es wurden weitere Anpassungen und Optimierungen in byzz Constancy vorgenommen.
 - Ein Absturz wurde behoben, der in bestimmten Fällen auftreten konnte, wenn versucht wurde die Verwaltung der externen Programme zu öffnen, in den Einstellungen jedoch nur eine leere Liste vorhanden war.
 
-## 10.2.140
+# 10.2.140
 - Ein Absturz wurde behoben, der auftrat, wenn eine neue Knochenabbaumessung gleich wieder gelöscht oder der zugehörige Dialog abgebrochen wurde.
 - Nach einer Migration werden jetzt Techniker-Benutzer in der Datenbank angelegt.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.139
+# 10.2.139
 - Die DVT-Abnahmeprüfung wurde in byzz Constancy hinzugefügt.
 - Ein Fehler wurde behoben, durch den auf 32 Bit Systemen das mitgelieferte Postgres Setup nicht erkannt wurde.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.138
+# 10.2.138
 - Der `VSP Folienscanner` von Vatech wurde hinzugefügt.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.137
+# 10.2.137
 - Die Ansicht der EzOrtho Einstellungen wurde überarbeitet.
 - Ein Absturz wurde behoben, der auftrat, wenn in Netzwerken mit mehreren byzz Servern der Dialog zur Serverauswahl erscheinen sollte.
 - Ein Absturz wurde behoben, der auftrat, wenn aus Serien heraus ein Bild per Drag and Drop auf den Desktop gezogen wurde.
 - Die Darstellung von `PLY-Modelldaten` wurde überarbeitet.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.136
+# 10.2.136
 - Geräteeinstellungen – Kamera:
   - Für Tastenkombinationen wird jetzt zwischen langem und kurzen Drücken unterschieden.
   - Tastenkombinationen können jetzt zurückgesetzt werden.
@@ -73,18 +73,18 @@ Mit dieser Zusammenstellung erhalten Sie eine Übersicht über Neuerungen und du
 - Scanvorgänge im Dokumentenmodul funktionieren jetzt wieder korrekt.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.135
+# 10.2.135
 - Gelöschte Patienten können jetzt von Administratoren in der Patientenliste auf Wunsch (ohne Bilder) wiederhergestellt werden.
 - Ein Fehler wurde behoben durch den im Dokumente-Modul keine Scanvorgänge mögliche waren.
 - In byzz Constancy können jetzt Teilabnahmen durchgeführt werden.
 - Setup: Über den Kommandozeilenschalter –qu (quiet uninstallation) kann jetzt auch die Deinstallation ohne Benutzerinteraktion durchgeführt werden.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.134
+# 10.2.134
 - Gelöschte Patienten können jetzt von Administratoren in der Patientenliste auf Wunsch angezeigt werden.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.133
+# 10.2.133
 - byzz Constancy:
   - Ein Fehler beim Import von Referenzaufnahmen wurde behoben.
   - Ein Fehler beim Abbruch von Uraufnahmen wurde behoben.
@@ -92,19 +92,19 @@ Mit dieser Zusammenstellung erhalten Sie eine Übersicht über Neuerungen und du
 - Bildansicht: Notizen An-/Ausschalten funktioniert jetzt mit allen Anmerkungen.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.132
+# 10.2.132
 - Die Patch-Funktionalität funktioniert jetzt auch auf Einzelplatzsystemen korrekt.
 - Konfigurator: Für die Multi-Praxen Unterstützung wurde die Option „Diesen Datenbankserver für Server in anderen Netzwerken verfügbar machen“ eingeführt, um ande-ren Server-Diensten den Datenbankzugang zu diesem Computer zu ermöglichen.
 - Es wurde eine neue Bildanmerkung implementiert, mit deren Hilfe der Winkel zwischen zwei Geraden dargestellt werden kann.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.131
+# 10.2.131
 - Die Röntgenabnahme wurde an einigen Stellen stark überarbeitet und optimiert.
 - Weitere kleinere Fehler wurden behoben.
 
 # Änderung der Patientendatenspeicherung
 
-## 10.2.130
+# 10.2.130
 - `Verzeichnisse der Patientendaten werden nicht länger über die Nummern der Patienten, sondern basierend auf dem Datum zum Zeitpunkt der ersten Speicherung erstellt.`
 - Die Kontextsensitive Hilfe (F1) wurde überarbeitet.
 - In der Fernröntgen-Ansicht können jetzt auch Demo-Bilder aufgenommen werden.
@@ -137,15 +137,15 @@ Lizenzierungen basieren nicht länger auf konkreten Geräten, sondern auf den er
 - Es wurde ein Fehler behoben, durch den die Navigation mit Pfeiltasten in der Patientenansicht nicht wie vorgesehen funktionierte.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.121
+# 10.2.121
 - Ein gelegentlich auftretender Fehler beim Laden der Einstellungen wurde behoben.
 - Die DICOMDIR Migration bietet jetzt Optionen zum Spiegeln von Kleinröntgen- und Kamerabildern sowie zum Eintragen ins Röntgenkontrollbuch an.
 
-## 10.2.120
+# 10.2.120
 - Das Gerät `Green X` wird jetzt unterstützt.
 - Es wurden Vorbereitungen getroffen, um Einstellungen der Server Service Anmeldung für zukünftige Versionen zu übernehmen.
 
-## 10.2.119
+# 10.2.119
 - Geräteeinstellungen: Kameraschalter können jetzt Tastatur-Tasten emulieren.
 - Es wurde ein Programm (byzz.Clinic.Migrator) zum Migrieren von SQL Server Daten hinzugefügt.
 - Migrator: Die Migration kann jetzt auch über `DICOMDIR` ausgeführt werden.
@@ -156,7 +156,7 @@ Lizenzierungen basieren nicht länger auf konkreten Geräten, sondern auf den er
 - Externe Programme: Es kann jetzt ein Zielordner angegeben werden, in den die Dateien vor dem Programmaufruf exportiert werden.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.118
+# 10.2.118
 - Ein Fehler beim Schreiben des DICOM-Headers der mittleren Schicht von DVT Serien wurde behoben.
 - Ein Fehler beim Warten auf neue Bilder über VDDS wurde behoben.
 - Model- und Video-Dateien verwenden jetzt beim Import den Dateinamen ohne Erweiterung als Titel.
@@ -164,26 +164,26 @@ Lizenzierungen basieren nicht länger auf konkreten Geräten, sondern auf den er
 - Das STL Export Fenster wurde überarbeitet.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.117
+# 10.2.117
 - Serien: Verschieben von Elementen einer Serie, lässt diese nach erneutem Laden der Ansicht nicht länger verschwinden.
 - Änderungen der VDDS_MMI.ini beachten jetzt die Kodierung korrekt.
 - Die `DenOptix` Scanner-Anbindung funktioniert jetzt korrekt.
 - Ein kleinerer Fehler in der Sirona Sivision Kamera Anbindung wurde behoben.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.116
+# 10.2.116
 - Monatliche Datensicherungen für Monate, die einen Tag ausgewählt haben, der außerhalb der Anzahl der Tage des Monats liegt, werden jetzt korrekt ausgeführt.
 - Geöffnete Bilder in der Serienansicht führen nach dem Schließen nicht länger zu einer falschen Darstellung.
 - Ein Fehler wurde behoben, durch den in bestimmten Fällen VDDS_MMI.ini Einträge nicht korrekt geschrieben wurden.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.115
+# 10.2.115
 - Nach dem Löschen von eigenen Ansichten die an oberster Stelle stehen, wurde die Ansicht nicht aktualisiert – dies wurde behoben.
 - Die Funktion „Zweites Fenster“ kann jetzt auch aus der Bildansicht heraus bei erneutem Drücken des entsprechenden Buttons geschlossen werden.
 - Scannen im Dokumente-Modul ist wieder möglich.
 - Ein Fehler bei der VDDS Übertragung von Patienten deren Nummern in der PVS und byzz nxt unterschiedlich sind wurde behoben.
 
-## 10.2.114
+# 10.2.114
 - Namen von Röntgeneinrichtungen akzeptieren jetzt keine ungültigen Zeichen mehr (hierzu gehören u.A.: / \ : * ? „ < > |).
 - Export: Die Bild-Option „Alle Schichten“ arbeitet wieder wie vorgesehen.
 - Zu einer Praxis neu hinzugefügte Ärzte werden jetzt ohne Neustart der Anwendung sofort im Dropdownmenü des Aufnahmeauftrages angezeigt.
@@ -195,7 +195,7 @@ Lizenzierungen basieren nicht länger auf konkreten Geräten, sondern auf den er
   - Der Behandler wird jetzt korrekt als ausführender Arzt übernommen.
 - byzz Constancy: Röntgenparameter der Uraufnahme werden jetzt korrekt übernom-men.
 
-## 10.2.113
+# 10.2.113
 - byzz Maintenance zeigt beim Schließen keine Fehlermeldung mehr an.
 - Die Röntgenkontrollbuch-Druckausgabe wurde optimiert.
 - Bildexporte zeigen jetzt auch Titel der Patienten an, wenn diese angegeben wurden.
@@ -204,12 +204,12 @@ Lizenzierungen basieren nicht länger auf konkreten Geräten, sondern auf den er
   - Das Löschen von Röntgeneinrichtungen führt nicht länger zu einem Absturz.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.112
+# 10.2.112
 - Neuere MS SQL Services werden jetzt korrekt erkannt.
 - Ein Fehler der Zeitbereichssuche (z.B. in der Patientenstatistik) wurde behoben.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.111
+# 10.2.111
 - Integration von Klinikfunktionalitäten:
   - Praxisverwaltung: Im Zuge der Anpassungen zur Verwendung des Softwaresys-tems in Kliniken wurde die Verwaltung entsprechend erweitert. Die ursprüngliche Hierarchie Praxis → Benutzer wurde durch die Hierarchie Praxis → Abtei-lung → Benutzergruppe → Benutzer ersetzt. Weitere Informationen hierzu entnehmen Sie bitte dem Handbuch.
   - Unterstützung von PACS/RIS: Über den Server Konfigurator können jetzt entsprechende Einstellungen vorgenommen werden.
@@ -241,62 +241,62 @@ Suche – war F9, jetzt Strg + F9.
 Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen Fens-ter und Vollbildansicht mit Entfernung der Titelleiste verwendet.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.104
+# 10.2.104
 - SIUCOM wird jetzt korrekt unterstützt.
 - Fehlerhafte .bmp Bitmapdateien führen nicht länger zu einem Fehler im Programm.
 - Ein Fehler der SLIDA Schnittstelle wurde behoben.
 - Ein Fehler der TWAIN Schnittstelle bezüglich Videoaufnahmen wurde behoben.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.103
+# 10.2.103
 - Die VDDS_MMI.ini wird wieder korrekt aktualisiert.
 - Befundübergaben mit Implantat und Krone werden jetzt korrekt übernommen.
 - Im Röntgenkontrollbuch kann jetzt die Patientennummer auf Wunsch angezeigt und gedruckt werden.
 
-## 10.2.102
+# 10.2.102
 - Das Schließen der Anwendung, während Serien bearbeitet werden, führt nicht mehr zu einem Absturz.
 - Die Überprüfung, ob eine Datenbank migriert werden kann, wird jetzt noch vor der Lizenzüberprüfung durchgeführt.
 - Ein Fehler wurde behoben, durch den der Brennvorgang nicht funktionierte, wenn noch kein anderweitiger Exportvorgang durchgeführt wurde.
 - Ein Fehler wurde behoben, durch den das Sortieren der Patientenliste zu einem Absturz führte, wenn die Patientennummer mehr als 18 Zeichen hatte.
 - Sicherungsaufgaben werden nun auch korrekt ausgeführt, wenn das System anstelle eines Neustarts aus dem Ruhemodus zurückkehrt.
 
-## 10.2.101
+# 10.2.101
 - Die geplanten Sicherungsaufgaben werden nun auch nach einem Neustart des Servers korrekt ausgeführt.
 - Die Überprüfung, ob eine Datenbank migriert werden kann, funktioniert nun wie vorgesehen.
 - Die Ausgaben während der Migration wurden optimiert.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.100
+# 10.2.100
 - Bei der Daten-Migration aus der alten byzz-Software wurden kleinere Fehler beseitigt.
 - Hinweise betreffend dem Zugriff auf Netzlaufwerke (UNC) wurden im Server-Konfigurator eingefügt.
 - Beim x-on Scan werden die Standard-Werte richtig gesetzt.
 - Der Standard-Pfad zum Ez3D-i wird korrekt eingetragen.
 - Die Bildübergabe von Röntgen-Aufnahmen zwischen Röntgen-Scanner und byzz nxt wurde überarbeitet.
 
-## 10.2.99
+# 10.2.99
 - Ein Fehler wurde behoben, durch den beim Drucken die zuschaltbaren Textinformationen wie beim Export in die Bilder gezeichnet wurden.
 - Gendex VisualiX eHD Sensoren werden jetzt unterstützt.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.98
+# 10.2.98
 - Aufnahmen, die über Aufnahmeaufträge erstellt werden, übernehmen jetzt anstatt des angemeldeten den ausführenden Arzt des Auftrages.
 - byzz Constancy: Ist ein Benutzer der Gruppe Benutzer angemeldet, wird Konstanzaufnahmen jetzt anstatt des angemeldeten Benutzers immer ein Benutzer der Gruppe Arzt zugewiesen.
 
-## 10.2.97
+# 10.2.97
 - Server Konfigurator - Wartung: Es können jetzt beliebig viele Sicherungsverzeichnisse angegeben und über einen Alias in byzz Maintenance zur Verfügung gestellt werden. Sicherungen können bei Bedarf somit wieder in verschiedenen Speicherorten abgelegt werden.
 - byzz Maintenance:
   - Die Ablage der Sicherung wird jetzt über die Angabe eines Speicherortes (= ein Alias für ein Verzeichnis) definiert.
   - Sicherungen als auch die Wiederherstellung werden jetzt auch nach Speicher-orten getrennt.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.96
+# 10.2.96
 - Im Login Dialog wird die Darstellung von zu langen Namen jetzt begrenzt.
 - Geöffnete Bildparameter werden jetzt nicht mehr bei jedem Ansichtswechsel geschlossen, stattdessen bleiben diese geöffnet, sofern es sich bei der neuen Ansicht ebenfalls um eine Bildansicht handelt.
 - Im Vollbildmodus konnte es vorkommen, dass das Fenster an den Rändern etwas abgeschnitten war – dies wurde behoben.
 - Byzz Constancy: Die Zeiteinheiten im Hauptfenster werden jetzt wieder korrekt dargestellt.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.95
+# 10.2.95
 - TransCrypt: Ein Fehler wurde behoben, durch den bestimmte Modell- und Dokumentendaten nicht versendet oder empfangen werden konnten.
 - VDDS
   - Ein Fehler wurde behoben, durch den die Control Center Ansicht nicht aktualisiert wurde, nachdem ein neuer Patient übertragen wurde.
@@ -306,7 +306,7 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
 - Waren noch keine Elemente im Katalog vorhanden, wurden falsche Wurzelknoten angezeigt – dies wurde behoben.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.94
+# 10.2.94
 - Der Aufnahmebestätigungsdialog kann jetzt in den Admin-Einstellungen deaktiviert werden.
 - Geöffnete Bilder können jetzt in die Zwischenablage kopiert werden.
 - Ein Fehler wurde behoben, der Dokumente immer mit einer Größe von 1KB anzeigte, wenn der Client nicht in derselben Domäne war, wie der Server.
@@ -324,7 +324,7 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
 - Wenn das Programm lief und über eine Remotedesktopverbindung zugegriffen oder Bildschirmkonfigurationen (z.B. Ändern der Auflösung) vorgenommen wurden, konnte ein Fehler der Oberfläche zum Absturz führen – dies wurde behoben.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.93
+# 10.2.93
 - In der Bildansicht wurde links oben eine Schaltfläche hinzugefügt, die das Bild in die Ursprungsposition zoomen lässt, ohne dass der Zoommonitor geöffnet werden muss.
 - Dokumentenansicht: Bei Doppelklick auf Bilder, Videos und Modelle wird jetzt der interne Viewer (ohne Zoomfunktion) geöffnet.
 - Eine Schaltfläche für das Control Center wurde in der Werkzeugleiste der Hauptansicht hinzugefügt.
@@ -335,7 +335,7 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
 - Im Login-Dialog wird jetzt zusätzlich hinter jedem Namen die Benutzergruppe angezeigt.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.92
+# 10.2.92
 - Es wurden einige Datei-Zugriffsprobleme bei außerhalb von Domänen befindlichen Rechnern behoben.
 - Dokumente: Umbenennen funktioniert jetzt wieder korrekt.
 - Brennen: Ein Fehler bei der Erstellung von Abbildern im Dateisystem wurde behoben.
@@ -357,7 +357,7 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
 
 # Umstellung zu Client-Server Architektur
 
-## 10.2.91
+# 10.2.91
 - Umstellung der Softwarearchitektur:
   - byzz nxt Server arbeiten jetzt als `Hintergrunddienst` mit alleinigem Zugriff auf die Datenbank und dienen als zentrale Verbindungsstelle aller Clients.
   - byzz nxt Clients verbinden sich nur noch mit dem Server Dienst und benötigen nicht länger Kenntnis der Datenbank.
@@ -384,16 +384,16 @@ Serverseitige administrative Aufgaben wie Server Adresse und Port, Freigabe im N
 - Ein Absturz wurde behoben, der auftrat, wenn versucht wurde auf Dateien zuzugreifen, auf die nicht länger zugegriffen werden darf (z.B. durch geänderte Netzwerkeinstellungen oder versehentlich geänderte Zugriffsrechte des Datenverzeichnisses auf dem Server).
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.90
+# 10.2.90
 - Das Importverhalten für dentaleyepad wurde angepasst, so dass auch Bilder importiert werden, die zwar einer Ansicht, nicht jedoch einem Template zugeordnet werden können.
 
-## 10.2.89
+# 10.2.89
 - Die Testbilderdarstellung innerhalb des Hauptfensters funktioniert wieder.
 - Werden über den Dürr Scanner mehr Bilder geliefert als ursprünglich angefordert, werden diese nicht mehr verworfen, sondern mit den Einstellungen des letzten Bildes gespeichert.
 - dentaleyepad wird jetzt unterstützt. Es kann jetzt innerhalb einer Serienansicht als Gerät ausgewählt und zur Live-Aufnahme verwendet werden. Weiterhin wurde ein Importdialog bereitgestellt, der den Import auch außerhalb der Serienaufnahme erlaubt.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.88
+# 10.2.88
 - Die neue Funktionalität dentflow wurde eingefügt. Dieser geführte Workflow ermöglicht den verschlüsselten online-Datenaustausch von Modell- und Freecordervermessungsdaten zwischen Kunden und einem Labor.
 - Röntgenkontrollbuch:
   - Die Spalte Ort zeigt wieder die Bezeichnungen DVT, OPG, Fernröntgen und Bissflügel an.
@@ -405,18 +405,18 @@ Serverseitige administrative Aufgaben wie Server Adresse und Port, Freigabe im N
 - Die Suche nach Dokumenten brachte trotz vorhandener Dokumente kein Ergebnis – dies wurde behoben.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.87
+# 10.2.87
 - Zwei Fehler beim Verwenden von Großbuchstaben in Datenbanknamen wurden behoben.
 - Ein neues Gerät (PaX-i Plus) wurde hinzugefügt.
 - Das neu hinzugefügte TransCrypt Modul bietet die Möglichkeit zum verschlüsselten Datenaustausch. Für diesen Vorgang wird eine Registrierung bei www.securesend.de benötigt. Beachten Sie bitte außerdem, dass Sie hierfür auch Ihre byzz nxt Lizenz aktualisieren müssen, um diese Funktionalität freizuschalten.
 - Export-Brennen: Nach dem Erstellen einer ISO Datei konnten keine weiteren mehr erstellt werden – dies wurde behoben.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.86
+# 10.2.86
 - Fernwartung: Es wird jetzt eine englischsprachige Variante von TeamViewer mitgeliefert, die bei anderen Spracheinstellungen als deutsch gestartet wird.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.85
+# 10.2.85
 - VDDS: Das Geburtsdatum übergebener Patienten wird jetzt geprüft. Liegt das Datum vor dem 01.01.1900 oder in der Zukunft wird eine Meldung ausgegeben, die Daten zuerst zu korrigieren.
 - Konstanzaufnahmen erscheinen jetzt nicht mehr im Röntgenkontrollbuch.
 - Ein Fehler beim Erstellen von .iso Dateien wurde behoben.
@@ -443,7 +443,7 @@ Serverseitige administrative Aufgaben wie Server Adresse und Port, Freigabe im N
   - Suchvorgänge beziehen jetzt nicht mehr Ergebnisse aus Katalogen mit ein.
 - Weitere kleine Fehler wurden behoben.
 
-## 10.2.83
+# 10.2.83
 - Bildüberlagerung: Zusätzlich zur Möglichkeit per Doppelklick (links – Position; rechts – Skalierung) die Transformation zurückzusetzen, wurde ein Zurücksetzen-Button eingefügt.
 - Ein Fehler wurde behoben, der beim Öffnen mehrerer Bilder gleichzeitig einige der Bilder in falscher Größe anzeigte.
 byzz Constancy: Ein Fehler beim Ändern von Helligkeit und Kontrast wurde behoben.
@@ -457,7 +457,7 @@ byzz Constancy: Ein Fehler beim Ändern von Helligkeit und Kontrast wurde behobe
 - InfoDots können jetzt auch ohne Zahnbezug angelegt werden.
 - Mehrere kleinere Fehler wurden behoben.
 
-## 10.2.81
+# 10.2.81
 - Dokumente:
   - Ein Fehler beim Verschieben von Verzeichnissen wurde behoben.
   - Das Kontextmenü über die rechte Maustaste wird jetzt auch in der Kachelansicht angezeigt.
@@ -474,7 +474,7 @@ byzz Constancy: Ein Fehler beim Ändern von Helligkeit und Kontrast wurde behobe
 - Optionen-Kleinröntgen: Röntgenparameter für Einrichtungen können jetzt voreingestellt werden.
 - Weitere kleine Fehler wurden behoben.
 
-## 10.2.80
+# 10.2.80
 - Zahnauswahl mit Hilfe des Zahnschemas: Da sich für eine nicht unerhebliche Anzahl an Personen die korrekte Benutzung der Zahnauswahl nicht vollständig erschloss, wurde diese folgendermaßen angepasst:
   - Zahngruppen (Bissflügel, Quadranten, etc.) stehen weiterhin für sich alleine, d.h. diese können keine Nebenzähne haben oder selbst als Nebenzähne fungieren.
   - Die Zahnauswahl per Drag and Drop (aufziehen eines Rechtecks) über die Zähne wurde beibehalten. Dabei wird wie bisher versucht, den Hauptzahn (mit Orange markiert) über den Mittelpunkt des Rechtecks zu ermitteln.
@@ -514,7 +514,7 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 - Das Kontextmenu der Bildbearbeitung wurde neu arrangiert und bietet jetzt ebenfalls die Möglichkeit die Arbeitsposition zu speichern.
 - Weitere kleine Fehler wurden behoben.
 
-## 10.2.78
+# 10.2.78
 - Eine neue Variante zum Anpassen der Programmoptik wurde implementiert. Hieraus ergibt sich ein einheitliches neues Design. Die Möglichkeit zur Anpassung durch den Benutzer wird zu einem späteren Zeitpunkt zur Verfügung gestellt.
 - Die automatische Drehung bei Scannern ist jetzt standardmäßig ausgeschaltet.
 - Mit der Log-Stufe „Ausführlich“ werden jetzt VDDS Log-Ausgaben detaillierter wieder-gegeben.
@@ -526,7 +526,7 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
   - Das Tool „Freie Drehung“ kann jetzt wieder aktiviert werden.
   - Das Tool „Relative Dichte“ kann jetzt wieder aktiviert werden.
 
-## 10.2.77
+# 10.2.77
 - Zwei Fehler bezüglich des Stoppens und Abbrechens von Aufnahmen mit x-on nxt Sensoren wurde behoben.
 - Control Center:
   - Die Vorschaubilder zeigen jetzt auch Annotationen.
@@ -536,14 +536,14 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 - Ein Fokusproblem beim Schließen der Bildansicht wurde behoben.
 - Ein VDDS-Login Problem im Zusammenhang mit einem neuen Behandler wurde behoben.
 
-## 10.2.76
+# 10.2.76
 - Weitere kleine Fehler bezüglich Morita Geräten wurden behoben.
 - In sehr seltenen Fällen, in denen auf einem Server bereits eine Zwischenversion von Postgres installiert war, wurde die Postgres Installation nicht korrekt erkannt – dies wurde behoben.
 - byzz Maintenance: Sicherungsaufgaben können jetzt wieder erstellt werden.
 - Das FrameViewer Tool enthält jetzt eine schematische Visualisierung (Fortschrittsbalken) der Bukkal-Lingual Position des aktuell sichtbaren Bildes.
 - Ein Aktualisierungsproblem mit Thumbnails von neu aufgenommen Bilder wurde behoben.
 
-## 10.2.75
+# 10.2.75
 - LiveVideo Vorschaubilder werden im Control Center wieder korrekt angezeigt.
 - Bild-Ansicht und Annotationen:
   - Ein Fehler im Zusammenhang mit einer leeren Implantat Liste wurde behoben.
@@ -565,7 +565,7 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 - Ein Fehler im Zusammenhang mit Morita-Geräten wurde behoben.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.74
+# 10.2.74
 - Es wurden leichte Performanceoptimierungen in den Bildansichten und im Control Center vorgenommen.
 - Einige Controls wurden überarbeitet.
 - Mit als Bildtyp Fernröntgen markierte Bilder werden jetzt bei der Migration korrekt übernommen.
@@ -587,7 +587,7 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 - Alle Zähne inklusive Bissflügel (nicht nur der Hauptzahn) werden jetzt per VDDS übergeben.
 - Die Datenpfade für neue Vatech Geräte wurden aktualisiert.
 
-## 10.2.73
+# 10.2.73
 - Der Druckvorgang für die Patientenstatistik wurde überarbeitet.
 - Der Ausdruck des Röntgenkontrollbuches enthält jetzt nicht mehr die Spalten Testblock, behandelnder Arzt und beauftragender Arzt.
 - Die Anzeige der Nachkommastellen in den Aufnahmeparametern wurde überarbeitet.
@@ -595,23 +595,23 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 - Die x-on Scan Treiber wurden aktualisiert.
 - In den Geräteeinstellungen wurde vielen Geräten die Option zur Durchführung der Konstanzprüfung hinzugefügt.
 
-## 10.2.72
+# 10.2.72
 - Der Druckvorgang für das Röntgenkontrollbuch und die Patientenliste wurde überarbeitet.
 - MultiFrame Bilder beginnen über den FrameViewer jetzt mit einem Bild aus der Mitte der Bildserie.
 - Es wurde eine konfigurierbare Erinnerungsfunktion für die Konstanzprüfung eingebaut.
 - Weitere kleinere Fehler wurden behoben.
 
-## 10.2.71
+# 10.2.71
 - VDDS:
   - Ein Fehler bei der Patientenübergabe wurde behoben.
   - Der Absturz bei der Bildübergabe, wenn ein Bild nicht vorhanden ist, wurde behoben.
 - Der Kaufdatumstext im PayPerUse Protokoll wurde korrigiert.
 
-## 10.2.70
+# 10.2.70
 - MultiFrame Bilder können jetzt aufgenommen und importiert werden.
 - Ein Fehler bei der Anzeige und Bearbeitung der Notizen wurde behoben.
 
-## 10.2.69
+# 10.2.69
 - Alle Hauptansichten außer Kleinröntgen erlauben jetzt das Verschieben von Vorschaubildern über den unteren Rand hinaus.
 - Neu importierte oder aufgenommene Bilder werden beim Einfügen in die Ansicht speziell markiert, so dass diese jetzt besser zu identifizieren sind. Diese Markierung wird mit der ersten Selektionsänderung am jeweiligen Vorschaubild oder bei einem Ansichtswechsel wieder aufgehoben.
 - MultiFrame Bilder werden jetzt unterstützt. Gleichzeitig wurde für diese und auch MultiSlice Bilder die Möglichkeit eingeführt über das Tool „Frame Viewer“ in einem mit der Maus verschiebbaren Bereich über die anderen Schichten zu scrollen.
@@ -622,11 +622,11 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 - Ein Anzeigefehler in den VDDS-Optionen wurde behoben.
 - Ein kleinerer Fehler in den DVT-Optionen wurde behoben.
 
-## 10.2.68
+# 10.2.68
 - Ein Fehler beim Speichern von Kleinröntgenaufnahmen (Drehung um 90°) wurde behoben.
 - Bissflügel zeigen im Aufnahmemodus jetzt ihren Index in der Reihenfolge der Aufnahmen an.
 
-## 10.2.67
+# 10.2.67
 - Control Center:
   - „Ansicht aktualisieren“ (F5) aktualisiert jetzt korrekt.
   - Ober- und Unterkiefer Platzierungen erscheinen jetzt in der richtigen Kachel.
@@ -645,7 +645,7 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 - Das Handbuch wurde aktualisiert.
 - Die Hilfe wurde aktualisiert.
 
-## 10.2.66
+# 10.2.66
 - Ein Absturz der erweiterten Suche bei Benutzung des Patientenkriteriums wurde behoben.
 - Ein Fehler der im Zusammenhang mit einem Rechtsklick auf DVT Bildern auftrat wurde behoben.
 - Das Kopieren von DVTs zu anderen Patienten kopiert jetzt auch nicht-Serien-Elemente korrekt.
@@ -658,24 +658,24 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 - Die Hintergrund-Einstellungen der Historie arbeiten jetzt korrekt.
 - Die Control Center-Einstellungen enthalten jetzt eine Option zur (De-)Aktivierung der exakten Bildzuweisung zu entsprechenden Zahn-Elementen.
 
-## 10.2.65
+# 10.2.65
 - Das unmittelbare Einloggen nach einer Neuinstallation in den in der neuen Lizenz angelegten Benutzer konnte zu einem Absturz führen – dies wurde behoben (dieser Fehler betrifft nur die Versionen 10.2.62 und neuer).
 - Das Fehlen der Standard Ausrichtung des Milchzahnes 75 wurde behoben.
 - Ein Anzeigefehler in der PayPerUse Geräte-Lizenzierung wurde behoben.
 - Die Anwendung des „Entsprenkeln“ Filters führt nicht mehr zu einem Absturz. Die Funktionsweise ist derzeitig jedoch für bestimmte Farbbilder noch fehlerhaft – dies wird zu einem späteren Zeitpunkt behoben.
 
-## 10.2.64
+# 10.2.64
 - Ein Fehler beim Migrieren von Bildern, die den „Entsprenkeln“-Filter verwenden wurde behoben.
 - Aufnahmen von Milchzähnen in den Quadranten 3 und 4 konnten einen Absturz verursachen. Dies wurde behoben.
 - Ein Ansichten Fehler bei per VDDS übertragenen Patienten wurde behoben.
 - Die Felder Anrede und Status in der Patientenansicht funktionieren wieder korrekt.
 
-## 10.2.63
+# 10.2.63
 - Die Einheitenanzeige im Messfenster funktioniert jetzt korrekt.
 - Ein Fehler beim Ändern der Hintergrund-Einstellungen der Ansichten wurde behoben.
 - Vorschaubilder können unmittelbar nach dem Import wieder verschoben werden.
 
-## 10.2.62
+# 10.2.62
 - Es wurde eine veraltete Kernkomponente gegen eine aktuelle ausgetauscht. Hierdurch ergeben sich u.a. auch einige optische Änderungen. Die Themes-Funktionalität wurde deswegen vorübergehend entfernt und wird zu einem späteren Zeitpunkt wieder hinzugefügt.
 - Die Vorschaubildgrößen verhalten sich jetzt innerhalb einer Ansicht einheitlich und können über einen Regler in der Statusleiste am unteren Bildschirmrand in Echtzeit angepasst werden.
 - Die Sichtbarkeit der folgenden Bereiche kann jetzt über das Ansichtmenü und die Buttons der Statusleiste geschalten werden: Menüleiste, Werkzeugleiste, Navigationsbe-reich auf der linken Seite.
@@ -741,7 +741,7 @@ Mit einem Klick auf den Vergleichsbutton im Fenstermenü kann wieder zum Bildver
 - DICOM Bilder ohne Signatur werden jetzt importiert( z.B. Morita Aufnahmen)
 - Weitere kleine Fehlerbehebungen.
 
-## 10.2.42
+# 10.2.42
 - Dateinamen werden jetzt beim Brennen auf einen Datenträger korrekt benannt.
 - Kopieren von bestimmten 16 Bit Bildern mit Strg+C und Strg+V in eine andere Ansicht funktionierte u.U. nicht – dies wurde behoben.
 - Screenshots aus byzz 3D werden jetzt korrekt in byzz nxt gespeichert.
