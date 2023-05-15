@@ -1,13 +1,27 @@
 # Update news for byzz nxt
 
-With this compilation you get an overview of improvements and realized bug fixes:
-
-# Special notes for updates From 10.2.89 or older
-Please note that maintenance tasks of byzz Maintenance no longer work after an update! You must therefore create them again using the configurator and byzz Maintenance.
+With this compilation you get an overview of improvements and realized bug fixes.
 
 |**Special notes for updates From 10.2.89 or older**|
 |:---:|
 |**Please note that maintenance tasks of byzz Maintenance no longer work after an update! You must therefore create them again using the configurator.**|
+
+# Main versions
+1. [10.2.144](#102144)
+1. [10.2.142](#102142)
+1. [10.2.121](#102121)
+1. [10.2.118](#102118)
+1. [10.2.116](#102116)
+1. [10.2.104](#102104)
+1. [10.2.103](#102103)
+1. [10.2.102](#102102)
+1. [10.2.89](#10289)
+1. [10.2.87](#10287)
+1. [10.2.78](#10278)
+1. [10.2.65](#10265)
+1. [10.2.41](#10241)
+
+---
 
 # 10.2.144
 * Updates of the database during setup and in the configurator should now run into timeouts much less often.
