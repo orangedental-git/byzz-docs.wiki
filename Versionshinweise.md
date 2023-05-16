@@ -6,9 +6,7 @@ Nicht alle der hier aufgelisteten Versionen sind erschienen. Neben den Hauptvers
 ## Besondere Hinweise für Aktualisierungen
 ### von 10.2.89 oder älter auf eine neuere Version:
 * Beachten Sie bitte, dass Wartungsaufgaben von byzz Maintenance nach einem Update nicht länger funktionieren! Sie müssen diese daher über den Konfigurator neu anlegen.
-
----
-
+<!-- tocstart -->
 # Hauptversionen
 1. [10.2.144](#102144)
 1. [10.2.142](#102142)
@@ -23,9 +21,7 @@ Nicht alle der hier aufgelisteten Versionen sind erschienen. Neben den Hauptvers
 1. [10.2.78](#10278)
 1. [10.2.65](#10265)
 1. [10.2.41](#10241)
-
----
-
+<!-- tocend -->
 # 10.2.144
 * Aktualisierungen der Datenbank während des Setups und im Konfigurator sollten jetzt deutlich seltener in Timeouts reinrennen.
 * Bestimmte durch Patches ersetzte Dateien wurden beim nächsten Update nicht korrekt ersetzt – dieser Fehler wurde behoben.
