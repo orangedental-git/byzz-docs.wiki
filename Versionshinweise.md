@@ -23,7 +23,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 <!-- commentend -->
 
 # 10.2.144
-* Aktualisierungen der Datenbank während des Setups und im Konfigurator sollten jetzt deutlich seltener in Timeouts reinrennen.
+* Aktualisierungen der Datenbank während des Setups und im `Server Konfigurator` sollten jetzt deutlich seltener in Timeouts reinrennen.
 * Bestimmte, durch Patches ersetzte Dateien, wurden beim nächsten Update nicht korrekt ersetzt – dieser Fehler wurde behoben.
 * Es wurde ein neues Gerät hinzugefügt: Rayscan.
 * Es wurde ein Fehler behoben, durch den Röntgeneinrichtungen in den Bildeigenschaften nicht angezeigt wurden, wenn diese einer anderen Arbeitsstation zugeordnet sind.
@@ -110,7 +110,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 
 # 10.2.132
 * Die Patch-Funktionalität funktioniert jetzt auch auf Einzelplatzsystemen korrekt.
-* Konfigurator: Für die Multi-Praxen Unterstützung wurde die Option „Diesen Datenbankserver für Server in anderen Netzwerken verfügbar machen“ eingeführt, um anderen Server-Diensten den Datenbankzugang zu diesem Computer zu ermöglichen.
+* `Server Konfigurator`: Für die Multi-Praxen Unterstützung wurde die Option „Diesen Datenbankserver für Server in anderen Netzwerken verfügbar machen“ eingeführt, um anderen Server-Diensten den Datenbankzugang zu diesem Computer zu ermöglichen.
 * Es wurde eine neue Bildanmerkung implementiert, mit deren Hilfe der Winkel zwischen zwei Geraden dargestellt werden kann.
 * Weitere kleinere Fehler wurden behoben.
 
@@ -139,11 +139,11 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
   + Für gleichartige wiederkehrende Filteranwendungen können jetzt alle angewendeten Filter über das Kontextmenü als Standardfilter gespeichert werden (Ansicht übergreifend). Bereits gespeicherte Standardfilter werden hierbei überschrieben. Die Anwendung der Standardfilter kann auch über ein Symbol in der Werkzeugleiste durchgeführt werden.
   + Für Anmerkungen können jetzt die Linienfarbe und –breite als Standardeinstellung gespeichert werden.
 * Datensicherung:
-  + Die Einstellungen zur Datensicherung können jetzt auch im Configurator vorgenommen werden.
-  + Im Configurator wurde die Löschautomation hinzugefügt, die die Löschung von Datensicherungen an den angegebenen Speicherorten basierend auf den Kriterien Anzahl und Alter vornimmt.
+  + Die Einstellungen zur Datensicherung können jetzt auch im `Server Konfigurator` vorgenommen werden.
+  + Im `Server Konfigurator` wurde die Löschautomation hinzugefügt, die die Löschung von Datensicherungen an den angegebenen Speicherorten basierend auf den Kriterien Anzahl und Alter vornimmt.
   + Es werden jetzt automatische Datenbanksicherungen im Verzeichnis `C:\ProgramData\<Programmname>\AutoBackups\<Verbindungsname>` abgelegt. Die Anzahl ist hierbei beschränkt. Sicherungen werden gelöscht, wenn diese älter als 7 Tage sind, wobei jedoch mindestens 3 behalten werden.
 * Multi-Praxen Unterstützung:
-Server-Dienste können jetzt über den Konfigurator als „Remote Server“ miteinander verbunden werden. Näheres hierzu entnehmen Sie bitte dem Handbuch.
+Server-Dienste können jetzt über den `Server Konfigurator` als „Remote Server“ miteinander verbunden werden. Näheres hierzu entnehmen Sie bitte dem Handbuch.
 * Änderung der Lizenzierung:
 Lizenzierungen basieren nicht länger auf konkreten Geräten, sondern auf den erworbenen Modulen. Geräte einer Modul-zugehörigen Kategorie (z.B. OPG) können hierdurch nach Belieben de-/aktiviert werden, ohne das hierzu die Lizenz geändert werden muss.
 * Es wurde eine Abnahmeprüfung für Röntgengeräte implementiert.
@@ -226,14 +226,14 @@ Lizenzierungen basieren nicht länger auf konkreten Geräten, sondern auf den er
 
 # 10.2.111
 * Integration von Klinikfunktionalitäten:
-  + Praxisverwaltung: Im Zuge der Anpassungen zur Verwendung des Softwaresystems in Kliniken wurde die Verwaltung entsprechend erweitert. Die ursprüngliche Hierarchie Praxis → Benutzer wurde durch die Hierarchie Praxis → Abteilung → Benutzergruppe → Benutzer ersetzt. Weitere Informationen hierzu entnehmen Sie bitte dem Handbuch.
-  + Unterstützung von PACS/RIS: Über den Server Konfigurator können jetzt entsprechende Einstellungen vorgenommen werden.
+  + Praxisverwaltung: Im Zuge der Anpassungen zur Verwendung des Softwaresystems in Kliniken wurde die Verwaltung entsprechend erweitert. Die ursprüngliche Hierarchie `Praxis → Benutzer` wurde durch die Hierarchie `Praxis → Abteilung → Benutzergruppe → Benutzer` ersetzt. Weitere Informationen hierzu entnehmen Sie bitte dem Handbuch.
+  + Unterstützung von PACS/RIS: Über den `Server Konfigurator` können jetzt entsprechende Einstellungen vorgenommen werden.
   + Bei Verwendung von RIS werden die Aufnahmeaufträge durch RIS Aufträge ersetzt.
 * Externe Bildverwaltung: Im Zuge der Implementierung der Klinikfunktionalitäten können jetzt über Fremdsoftware aufgenommene Bilder gesondert behandelt und dargestellt werden. Weitere Informationen hierzu entnehmen Sie bitte dem Handbuch.
 * Bei Export mit explizit gesetzter DICOM Option kann jetzt zusätzlich die Speicherung als DICOM-Dir ausgewählt werden.
-* Patientendaten können jetzt über Datei → Zeige Patientenstammdaten angezeigt werden.
+* Patientendaten können jetzt über `Datei → Zeige Patientenstammdaten` angezeigt werden.
 * Im Login-Dialog kann die Benutzerliste über ein Suchfeld gefiltert werden.
-* Die Anzahl der Patienten in der Schnellauswahl kann jetzt unter Optionen → Allgemein → Sonstiges eingestellt werden.
+* Die Anzahl der Patienten in der Schnellauswahl kann jetzt unter `Optionen → Allgemein → Sonstiges` eingestellt werden.
 * Die Patientenliste kann jetzt über Datumsbereiche so gefiltert werden, dass nur Patienten erscheinen, deren letztes Bild innerhalb des angegeben Zeitraums erstellt wurde.
 * Die Einzelauswahl der Bilder in den Bildansichten funktioniert jetzt auch mit gedrückter Umschalten/Shift Taste und Links-Klick (vorher nur mit Strg/Ctrl).
 * Das Röntgenkontrollbuch wurde überarbeitet. Die Spalten Quelle, Sensor und Testblock wurden entfernt und durch die Spalte Einrichtung ersetzt. Ebenso wurden die Spalten Behandelnder Arzt und Beauftragender Arzt entfernt und durch die Spalte Ausführen-der Arzt ersetzt. Hinzugekommen ist die Spalte Rechtfertigende Indikation.
@@ -246,7 +246,7 @@ Installation im Hintergrund. Nur gültig für eine reine Client- oder Upgrade-In
 Der Installationspfad (Standard: `C:\Program Files (x86)\byzz nxt`).
 * Die Modelldatenanzeige führt jetzt nicht mehr zum Absturz des Programmes, wenn das Programm über eine Remotedesktopverbindung verwendet wird.
 * TransCrypt: Ein Fehler beim Empfang von OPG- und DVT-Daten wurde behoben.
-* Bildanzeige: Die Darstellung der Werkzeugleiste kann jetzt über Ansicht → Toolbars → Werkzeugleiste der Bildansicht oder das Systemmenü der Bildansicht (das Icon links oben) aus-/eingeblendet werden. Diese Einstellung ist nicht Ansicht spezifisch und gilt für alle Ansichten.
+* Bildanzeige: Die Darstellung der Werkzeugleiste kann jetzt über `Ansicht → Toolbars → Werkzeugleiste der Bildansicht` oder das Systemmenü der Bildansicht (das Icon links oben) aus-/eingeblendet werden. Diese Einstellung ist nicht Ansicht spezifisch und gilt für alle Ansichten.
 * Vorschaubilder werden jetzt wie die Bilddaten in einem Unterverzeichnis innerhalb des jeweiligen Patientenverzeichnisses gespeichert. Hierdurch ergibt sich eine drastische Reduzierung der Datenbankgröße, so dass Sicherungen kleiner sind und schneller ange-legt werden.
 * Das Neuanlegen und die Anzeige der Vorschaubilder der jeweiligen Ansichten wurde optimiert.
 * Tastenkürzel: Um den in Windows-Umgebungen üblichen Tastenkürzel mehr zu ent-sprechend wurden die Tastenkürzel Fernröntgen (F10) und DVT (F11) entfernt und sind jetzt über Strg + F10 bzw. Strg + F11 zu erreichen.
@@ -283,7 +283,7 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
 
 # 10.2.100
 * Bei der Daten-Migration aus der alten byzz-Software wurden kleinere Fehler beseitigt.
-* Hinweise betreffend dem Zugriff auf Netzlaufwerke (UNC) wurden im Server-Konfigurator eingefügt.
+* Hinweise betreffend dem Zugriff auf Netzlaufwerke (UNC) wurden im `Server Konfigurator` eingefügt.
 * Beim x-on Scan werden die Standard-Werte richtig gesetzt.
 * Der Standard-Pfad zum Ez3D-i wird korrekt eingetragen.
 * Die Bildübergabe von Röntgen-Aufnahmen zwischen Röntgen-Scanner und byzz nxt wurde überarbeitet.
@@ -298,7 +298,7 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
 * `byzz Constancy`: Ist ein Benutzer der Gruppe Benutzer angemeldet, wird Konstanzaufnahmen jetzt anstatt des angemeldeten Benutzers immer ein Benutzer der Gruppe Arzt zugewiesen.
 
 # 10.2.97
-* Server Konfigurator - Wartung: Es können jetzt beliebig viele Sicherungsverzeichnisse angegeben und über einen Alias in `byzz Maintenance` zur Verfügung gestellt werden. Sicherungen können bei Bedarf somit wieder in verschiedenen Speicherorten abgelegt werden.
+* `Server Konfigurator` - Wartung: Es können jetzt beliebig viele Sicherungsverzeichnisse angegeben und über einen Alias in `byzz Maintenance` zur Verfügung gestellt werden. Sicherungen können bei Bedarf somit wieder in verschiedenen Speicherorten abgelegt werden.
 * `byzz Maintenance`:
   + Die Ablage der Sicherung wird jetzt über die Angabe eines Speicherortes (= ein Alias für ein Verzeichnis) definiert.
   + Sicherungen als auch die Wiederherstellung werden jetzt auch nach Speicherorten getrennt.
@@ -376,7 +376,7 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
   + byzz nxt Server arbeiten jetzt als Hintergrunddienst mit alleinigem Zugriff auf die Datenbank und dienen als zentrale Verbindungsstelle aller Clients.
   + byzz nxt Clients verbinden sich nur noch mit dem Server Dienst und benötigen nicht länger Kenntnis der Datenbank.
   + Bei Neuinstallationen wird PostgreSQL in einer aktuellen Version verwendet.
-  + Neues Konfigurationstool: byzz nxt Server Konfigurator
+  + Neues Konfigurationstool: `byzz nxt Server Konfigurator`
     * Serverseitige administrative Aufgaben wie Server Adresse und Port, Freigabe im Netzwerk, Datenbankverwaltung sowie die Festlegung des Sicherungsverzeichnisses werden hier durchgeführt. Zum Starten des Programms werden gehobene Rechte benötigt.
   + `byzz Maintenance`
     * Durch die Bereitstellung des Konfigurationstools entfällt die Angabe des Sicherungsverzeichnisses.
@@ -584,9 +584,9 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 * Einige Controls wurden überarbeitet.
 * Mit als Bildtyp Fernröntgen markierte Bilder werden jetzt bei der Migration korrekt übernommen.
 * Das Laden von Bildern ist jetzt vorerst auf eine Bildgröße von maximal 32 Megapixeln beschränkt (entspricht maximalen Auflösungen von z.B. 7000 * 4793 oder 6000 * 5592). Beim Versuch größere Bilder zu importieren, wird ein entsprechender Hinweis angezeigt.
-* Benutzer können sich jetzt von byzz nxt ausloggen (Datei → Ausloggen). Zusätzlich wurde in den Admin Einstellungen die Möglichkeit hinzugefügt, dass byzz nxt bei längerer Untätigkeit den aktuellen Benutzer automatisch ausloggt (nach einer bis max. 720 Minuten).
+* Benutzer können sich jetzt ausloggen (`Datei → Ausloggen`). Zusätzlich wurde in den Admin Einstellungen die Möglichkeit hinzugefügt, dass das Programm bei längerer Untätigkeit den aktuellen Benutzer automatisch ausloggt (nach einer bis max. 720 Minuten).
 * Es wurde ein Informationssystem eingebaut, dass in der Statusleiste Meldungen von byzz nxt einsehbar macht (erscheint als „i“ in der Statusleiste). Es wird hierbei in permanente und löschbare Meldungen unterschieden, wobei die Anzahl der löschbaren Meldungen auf 10 beschränkt ist. Derzeit gibt es nur eine permanente Meldung, wenn in einer Ansicht versteckte Bilder existieren. Löschbare Meldungen sind Beispielsweise Informationen, dass Bilder kopiert, verschoben, gelöscht oder importiert wurden. Diese Meldungen sind derzeit sehr einfach gehalten und werden zu einem späteren Zeitpunkt präzisiert.
-* Es wurden Abnahme Protokolle für Vatech Geräte hinzugefügt. Diese sind aus byzz nxt heraus aufrufbar (Hilfe → Protokolle → Abnahme xxx).
+* Es wurden Abnahme Protokolle für Vatech Geräte hinzugefügt. Diese sind aus dem Programm heraus aufrufbar (`Hilfe → Protokolle → Abnahme xxx`).
 * Der Start des Scanvorgangs aus der Dokumentenansicht funktioniert jetzt wieder korrekt.
 * Die Übernahme der Lizenzen bei Migrationsstart funktioniert jetzt wieder korrekt.
 * Implantatgrößen können jetzt mit der Maus verändert werden.
