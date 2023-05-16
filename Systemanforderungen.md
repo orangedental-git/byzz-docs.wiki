@@ -1,20 +1,13 @@
 # Inhaltsverzeichnis
-1. [Anforderungen nach Version](#Anforderungen-nach-Version)
+1. [Systemanforderungen für Version 11.0.0](#Systemanforderungen-für-Version-1100)
+1. [Systemanforderungen ältere Versionen](#Systemanforderungen-ältere-Versionen)
 1. [Allgemeine Anforderungen und Hinweise](#Allgemeine-Anforderungen-und-Hinweise)
 
-# Anforderungen nach Version
-
-<!--
-===============================================================================
-VERSION 11.0.0
-===============================================================================
--->
-<details>
-<summary>Systemanforderungen ab 11.0.0 (noch nicht veröffentlicht)</summary>
+# Systemanforderungen für Version 11.0.0
 
 ## Betriebssystem:
-* Desktop-Betriebssytem: **Windows 10 (nur 64 Bit), 11**
-* Server-Betriebssystem: **Windows 2016, 2019, 2022**
+* Desktop-Betriebssytem: **Windows [10](https://de.wikipedia.org/wiki/Microsoft_Windows_10) (nur 64 Bit), [11](https://de.wikipedia.org/wiki/Microsoft_Windows_11)**
+* Server-Betriebssystem: **Windows [2016](https://de.wikipedia.org/wiki/Windows_Server_2016), [2019](https://de.wikipedia.org/wiki/Windows_Server_2019), [2022](https://de.wikipedia.org/wiki/Windows_Server_2022)**
 
 ## Minimalanforderungen:
 ### Client:
@@ -44,8 +37,8 @@ VERSION 11.0.0
 * Quad Core CPU oder besser
 * SSD Festplatte
 * Image-Server (NAS) optional möglich
----
-</details>
+
+# Systemanforderungen ältere Versionen
 
 <!--
 ===============================================================================
