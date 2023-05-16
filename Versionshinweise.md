@@ -7,6 +7,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 
 <!-- commentstart -->
 # Hauptversionen
+1. [11.0.0](#1100)
 1. [10.2.144](#102144)
 1. [10.2.142](#102142)
 1. [10.2.121](#102121)
@@ -21,6 +22,57 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 1. [10.2.65](#10265)
 1. [10.2.41](#10241)
 <!-- commentend -->
+
+# 11.0.0
+`Änderung der Client-Server-Kommunikation`
+* Es wurde eine grundlegende Überarbeitung der Kommunikation zwischen Clients und Server vorgenommen. Diese erfolgt jetzt über https.
+* `Server Konfigurator`
+  + Lizenzierungen können jetzt auch hier vorgenommen werden.
+  + Clients werden jetzt auch korrekt angezeigt, wenn deren Hauptfenster nicht sichtbar ist.
+  + Patch-Vorgänge werden jetzt über den Reiter "Aktualisierung" vorgenommen.
+  + In den Datenbankeinstellungen können jetzt auch neue Datenbanken angelegt werden.
+* Ansichten können jetzt über Icons am unteren Bildschirmrand neben der üblichen freien Ansicht sowohl in Listen- als auch in Rasterdarstellung umgeschaltet werden.
+* Bildansicht
+  + Die Icons können jetzt über das Systemmenü kleiner angezeigt werden.
+  + Ein neues Werkzeug wurde hinzugefügt: `EzOrtho`.
+  + Ein neues Werkzeug wurde hinzugefügt: Linie. Hierdurch kann eine einfache Linie gezeichnet werden. Weiterhin kann diese während der Erstellung durch Halten der Umschalten-Taste in 90° Schritten ausgerichtet werden.
+* Patientenliste
+  + Konstanz- und Testpatienten können jetzt (über die 3 Punkte auf der rechten Seite der Suchleiste) gesondert angezeigt werden. Administratoren erhalten außerdem weitere Optionen bezüglich gelöschter Patienten.
+  + Ein Fehler wurde behoben, durch den bei der Eingabe in der Suche eingegebene Buchstaben verschwinden.
+* Ein Fehler wurde behoben, durch den gelöschte Benutzer noch als Standard-Login genutzt werden konnten.
+* Bilder können jetzt per Drag & Drop auch aus dem `Control Center` in die eigenen Ansichten gezogen werden.
+* Röntgenkontrollbuch
+  + Die Liste kann jetzt auch nach dem Behandler sortiert werden.
+  + Das Feld "Beschreibung" kann jetzt optional angezeigt werden.
+  + Über einen doppelten Rechtsklick kann jetzt das selektierte Bild geöffnet werden.
+  + Testpatienten (sofern diese als solche explizit markiert sind) können jetzt ausgeblendet werden.
+  + Gelöschte Elemente können auf Wunsch eingeblendet werden.
+* In den Patientendaten kann das Bild jetzt auch per Drag & Drop eingefügt werden.
+* Stichwörter können jetzt auch aus den Bildparametern heraus angepasst werden (Stichwörter öffnen - Button an der Unterseite des Fensters).
+* Die Dauer der Migration konnte sich zwischen der Log-Ausgabe und der Ergebnis-Darstellung unterscheiden - dies wurde behoben.
+* Der Mouse-Over-Tooltip enthält jetzt bei Kamerabildern auch die Auflösung.
+* Externe Programme: Die Position der globalen Objektschaltern kann jetzt bestimmt werden (vor oder hinter den Objektschaltern).
+* Import: Es können jetzt mehrere Verzeichnisse mit DVT-Serien per Drag & Drop importiert werden.
+* Dokumente können jetzt auch in der Dokumentenansicht über das Menü importiert werden.
+* Aufnahmeaufträge
+  + Es kann jetzt angegeben ab wann der Auftrag gültig ist.
+  + Es kann jetzt angegeben werden, dass auch andere Arbeitsstationen informiert werden.
+* Export
+  + Es wurden neue Export Einstellungen für Dateinamen bereitgestellt
+    * Das Format des Erstellungsdatums kann jetzt ausgewählt werden.
+    * Das Format des Geburtsdatums kann jetzt ausgewählt werden.
+    * Die Angabe `OPT` kann jetzt alternativ für OPGs ausgewählt werden.
+  + Im Export Dialog wurde die Einstellung Exportverzeichnisse erweitert um
+    * Vor- und Nachname des Patienten.
+    * Nach- und Vorname des Patienten.
+* Setup: Server Installationen können jetzt auch ohne Angabe einer Datenbank vorgenommen werden.
+* In den allgemeinen Einstellungen kann jetzt unter "Beim Öffnen des Patienten" festgelegt werden, welche Bildansichten sichtbar sein sollen. Hierdurch können nicht benötigte Schaltflächen der Seiten- und Werkzeugleiste sowie des Menüs ausgeblendet werden.
+* Globale Historie: Das über Rechtsklick auf selektierten Bildern erscheinende Popup-Menü enthält jetzt als ersten Punkt die Möglichkeit den zugehörigen Patienten zu öffnen.
+* EzRay Parameter werden jetzt auch ausgelesen, wenn das Gerät an einer anderen Arbeitsstation angeschlossen ist.
+* Oberflächenanpassungen
+  + Rahmen wurden an vielen Stellen entfernt.
+  + Die Darstellung der letzten Patienten in der Werkzeugleiste wurde optimiert.
+* Weitere kleinere Fehler wurden behoben.
 
 # 10.2.144
 * Aktualisierungen der Datenbank während des Setups und im `Server Konfigurator` sollten jetzt deutlich seltener in Timeouts reinrennen.
@@ -316,7 +368,7 @@ Der Installationspfad (Standard: `C:\Program Files (x86)\byzz nxt`).
 # 10.2.95
 * TransCrypt: Ein Fehler wurde behoben, durch den bestimmte Modell- und Dokumentendaten nicht versendet oder empfangen werden konnten.
 * VDDS
-  + Ein Fehler wurde behoben, durch den die Control Center Ansicht nicht aktualisiert wurde, nachdem ein neuer Patient übertragen wurde.
+  + Ein Fehler wurde behoben, durch den die `Control Center` Ansicht nicht aktualisiert wurde, nachdem ein neuer Patient übertragen wurde.
   + Ein Fehler wurde behoben, durch den ein Bild nicht angezeigt wurde.
   + Ein Fehler wurde behoben, durch den eine falsche Patientennummer angezeigt wurde.
 * Ein Fehler wurde behoben, durch den die Konstanzprüfung Erinnerungseinstellung um einen Tag versetzt war.
@@ -344,7 +396,7 @@ Der Installationspfad (Standard: `C:\Program Files (x86)\byzz nxt`).
 # 10.2.93
 * In der Bildansicht wurde links oben eine Schaltfläche hinzugefügt, die das Bild in die Ursprungsposition zoomen lässt, ohne dass der Zoommonitor geöffnet werden muss.
 * Dokumentenansicht: Bei Doppelklick auf Bilder, Videos und Modelle wird jetzt der interne Viewer (ohne Zoomfunktion) geöffnet.
-* Eine Schaltfläche für das Control Center wurde in der Werkzeugleiste der Hauptansicht hinzugefügt.
+* Eine Schaltfläche für das `Control Center` wurde in der Werkzeugleiste der Hauptansicht hinzugefügt.
 * Röntgenkontrollbuch:
   + Die Patientennummer kann jetzt optional hinzugeschaltet werden.
   + Beim Drucken wird jetzt die aktuelle Spaltensortierung beachtet.
@@ -386,7 +438,7 @@ Der Installationspfad (Standard: `C:\Program Files (x86)\byzz nxt`).
 * Im Zuge der Architekturumstellung wurden viele Oberflächenaktualisierungen und -anpassungen vorgenommen. Auf manchen Dialogen (z.B. Export) befinden sich daher Schaltflächen möglicherweise an einer anderen Position.
 * Fensterpositionen und -größen beachten jetzt auch Monitorkonfigurationen mit unkonventionellen Auflösungen und Skalierungen.
 * Es können jetzt Aufnahmeaufträge angelegt und an andere Arbeitsstationen gesendet werden. Genauere Informationen hierzu finden Sie im Handbuch.
-* Administratoren können jetzt im Control Center eine Vorlage erstellen, die von jedem Benutzer verwendet werden kann.
+* Administratoren können jetzt im `Control Center` eine Vorlage erstellen, die von jedem Benutzer verwendet werden kann.
 * Auf Multimonitorsystemen kann jetzt für die Funktionen Bilder vergleichen, Lichttisch und Testbild der Zielmonitor angegeben werden.
 * Die geöffnete Patientenschnellauswahl zeigt jetzt beim Überfahren mit der Maus dieselben Informationen, wie in der Patientenliste.
 * `byzz Constancy`: Ein Fehler wurde behoben, durch den beim Drucken der Konstanzliste der Monat als nicht bestanden markiert wurde, obwohl die Aufnahmen als bestanden gekennzeichnet waren.
@@ -545,7 +597,7 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 
 # 10.2.77
 * Zwei Fehler bezüglich des Stoppens und Abbrechens von Aufnahmen mit x-on nxt Sensoren wurde behoben.
-* Control Center:
+* `Control Center`:
   + Die Vorschaubilder zeigen jetzt auch Annotationen.
   + Änderungen werden jetzt nach dem Schließen der Bildansicht sofort dargestellt.
 * Mehrere kleine Probleme im Zusammenhang mit Annotationen und Schriften wurden behoben.
@@ -561,7 +613,7 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 * Ein Aktualisierungsproblem mit Thumbnails von neu aufgenommen Bilder wurde behoben.
 
 # 10.2.75
-* LiveVideo Vorschaubilder werden im Control Center wieder korrekt angezeigt.
+* LiveVideo Vorschaubilder werden im `Control Center` wieder korrekt angezeigt.
 * Bild-Ansicht und Annotationen:
   + Ein Fehler im Zusammenhang mit einer leeren Implantat Liste wurde behoben.
   + Annotations-Buttons werden jetzt deaktiviert, wenn die Annotations Anzeige ausgeschaltet wird.
@@ -583,7 +635,7 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.74
-* Es wurden leichte Performanceoptimierungen in den Bildansichten und im Control Center vorgenommen.
+* Es wurden leichte Performanceoptimierungen in den Bildansichten und im `Control Center` vorgenommen.
 * Einige Controls wurden überarbeitet.
 * Mit als Bildtyp Fernröntgen markierte Bilder werden jetzt bei der Migration korrekt übernommen.
 * Das Laden von Bildern ist jetzt vorerst auf eine Bildgröße von maximal 32 Megapixeln beschränkt (entspricht maximalen Auflösungen von z.B. 7000 * 4793 oder 6000 * 5592). Beim Versuch größere Bilder zu importieren, wird ein entsprechender Hinweis angezeigt.
@@ -644,7 +696,7 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 * Bissflügel zeigen im Aufnahmemodus jetzt ihren Index in der Reihenfolge der Aufnahmen an.
 
 # 10.2.67
-* Control Center:
+* `Control Center`
   + „Ansicht aktualisieren“ (F5) aktualisiert jetzt korrekt.
   + Ober- und Unterkiefer Platzierungen erscheinen jetzt in der richtigen Kachel.
 * Ein Fehler der Trophy Implementierung wurde behoben.
@@ -673,7 +725,7 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
   + Ein Darstellungsfehler in verschiedenen Unteransichten wurde behoben.
 * Dokumente können jetzt ebenfalls per VDDS übertragen werden.
 * Die Hintergrund-Einstellungen der Historie arbeiten jetzt korrekt.
-* Die Control Center-Einstellungen enthalten jetzt eine Option zur (De-)Aktivierung der exakten Bildzuweisung zu entsprechenden Zahn-Elementen.
+* Die `Control Center`-Einstellungen enthalten jetzt eine Option zur (De-)Aktivierung der exakten Bildzuweisung zu entsprechenden Zahn-Elementen.
 
 # 10.2.65
 * Das unmittelbare Einloggen nach einer Neuinstallation in den in der neuen Lizenz angelegten Benutzer konnte zu einem Absturz führen – dies wurde behoben (dieser Fehler betrifft nur die Versionen 10.2.62 und neuer).
@@ -714,9 +766,9 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
   + Der Darstellungsfehler des Kalenders wurde behoben.
   + Ein händisch eingegebenes Geburtsdatum kann jetzt nicht mehr weiter in der Vergangenheit als 01.01.1900 oder in der Zukunft liegen.
 * Die Bildparameter können nur noch in bestimmten Ansichten angezeigt werden.
-* Control Center:
+* `Control Center`
   + Die Speicherung der Beschreibung der Kacheln wurde überarbeitet. Änderungen in der Logik benötigen jetzt kein Zurücksetzen der Oberfläche mehr.
-  + In den Einstellungen wurde ebenfalls der Punkt Control Center eingeführt. Hier werden alle möglichen Kacheln aufgelistet sowie die Möglichkeit bereitgestellt, Prozess-Kacheln zu erzeugen, die einen bestimmten Prozess überwachen und dessen Hauptfenster anzeigen. Hierzu kann einfach per Drag and Drop eine .exe Datei auf die Oberfläche gezogen und fallen gelassen werden (das zugehörige Programm muss dazu jedoch bereits laufen!). Zum jetzigen Zeitpunkt wird nur die Neuerzeugung angeboten. Eine Änderung ist nicht möglich, man kann jedoch erzeugte Prozess Kacheln löschen und neu anlegen. Weitere Optionen werden im Laufe der Zeit hinzugefügt.
+  + In den Einstellungen wurde ebenfalls der Punkt `Control Center` eingeführt. Hier werden alle möglichen Kacheln aufgelistet sowie die Möglichkeit bereitgestellt, Prozess-Kacheln zu erzeugen, die einen bestimmten Prozess überwachen und dessen Hauptfenster anzeigen. Hierzu kann einfach per Drag and Drop eine .exe Datei auf die Oberfläche gezogen und fallen gelassen werden (das zugehörige Programm muss dazu jedoch bereits laufen!). Zum jetzigen Zeitpunkt wird nur die Neuerzeugung angeboten. Eine Änderung ist nicht möglich, man kann jedoch erzeugte Prozess Kacheln löschen und neu anlegen. Weitere Optionen werden im Laufe der Zeit hinzugefügt.
   + Die Dokumente-Kachel zeigt jetzt Elemente an. Handelt es sich um darstellbare Bilder, werden diese angezeigt. Nicht darstellbare Dokumente werden mit einem Platzhaltersymbol angezeigt.
 * Zahnschema:
   + Die Anzeige des Schemas für Kleinröntgenbilder wurde um Bissflügelbuttons erweitert.
@@ -746,7 +798,7 @@ Mit einem Klick auf den Vergleichsbutton im Fenstermenü kann wieder zum Bildver
 * Escape schließt ein Bildfenster nicht mehr, wenn dieses nicht im Vollbildmodus ist. Stattdessen wurde diese Funktion so angepasst, dass Fenster im Vollbild bzw. maximiert nun zurück in den Fenstermodus wechseln.
 * Dokumentenansicht:
   + Dokumente können jetzt ebenfalls zu anderen Patienten kopiert und verschoben werden.
-  + Analog wie im Control Center werden auch hier in der Kachelansicht entsprechend dem Dateityp Vorschaubilder angezeigt.
+  + Analog wie im `Control Center` werden auch hier in der Kachelansicht entsprechend dem Dateityp Vorschaubilder angezeigt.
   + Die Kachelansicht erlaubt jetzt ebenfalls die Größeneinstellung über den Slider in der Statusbar am unteren Bildschirmrand.
 * `byzz Maintenance`, `byzz Migrator` und `byzz Constancy` zeigen jetzt einen Button, von dem aus der TeamViewer direkt gestartet werden kann.
 * `byzz Constancy`:
