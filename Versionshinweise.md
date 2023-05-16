@@ -141,7 +141,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 * Datensicherung:
   + Die Einstellungen zur Datensicherung können jetzt auch im Configurator vorgenommen werden.
   + Im Configurator wurde die Löschautomation hinzugefügt, die die Löschung von Datensicherungen an den angegebenen Speicherorten basierend auf den Kriterien Anzahl und Alter vornimmt.
-  + Es werden jetzt automatische Datenbanksicherungen im Verzeichnis C:\ProgramData\<Programmname>\AutoBackups\<Verbindungsname> abgelegt. Die Anzahl ist hierbei beschränkt. Sicherungen werden gelöscht, wenn diese älter als 7 Tage sind, wobei jedoch mindestens 3 behalten werden.
+  + Es werden jetzt automatische Datenbanksicherungen im Verzeichnis `C:\ProgramData\<Programmname>\AutoBackups\<Verbindungsname>` abgelegt. Die Anzahl ist hierbei beschränkt. Sicherungen werden gelöscht, wenn diese älter als 7 Tage sind, wobei jedoch mindestens 3 behalten werden.
 * Multi-Praxen Unterstützung:
 Server-Dienste können jetzt über den Konfigurator als „Remote Server“ miteinander verbunden werden. Näheres hierzu entnehmen Sie bitte dem Handbuch.
 * Änderung der Lizenzierung:
@@ -243,7 +243,7 @@ Die Hilfe anzeigen.
   + -q[uiet]
 Installation im Hintergrund. Nur gültig für eine reine Client- oder Upgrade-Installation. Wird ignoriert, wenn eine Server Installation durchgeführt wird.
   + -i[nstallpath]
-Der Installationspfad (Standard: C:\Program Files (x86)\byzz nxt).
+Der Installationspfad (Standard: `C:\Program Files (x86)\byzz nxt`).
 * Die Modelldatenanzeige führt jetzt nicht mehr zum Absturz des Programmes, wenn das Programm über eine Remotedesktopverbindung verwendet wird.
 * TransCrypt: Ein Fehler beim Empfang von OPG- und DVT-Daten wurde behoben.
 * Bildanzeige: Die Darstellung der Werkzeugleiste kann jetzt über Ansicht → Toolbars → Werkzeugleiste der Bildansicht oder das Systemmenü der Bildansicht (das Icon links oben) aus-/eingeblendet werden. Diese Einstellung ist nicht Ansicht spezifisch und gilt für alle Ansichten.
