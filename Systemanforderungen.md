@@ -22,8 +22,8 @@ VERSION 11.0.0
 * 2 GB freier Speicherplatz auf der Festplatte
 * Dual Core CPU
 * DirectX 11 Grafikkarte mit 512 MB
-* **AMD:** Ab Radeon HD 6000 Serie und höher
-* **NVIDIA:** ab GeForce 400 Serie oder höher
+* **AMD:** Ab [Radeon HD 6000 Serie](https://de.wikipedia.org/wiki/AMD-Radeon-HD-6000-Serie) und höher
+* **NVIDIA:** ab [GeForce 400 Serie](https://de.wikipedia.org/wiki/Nvidia-GeForce-400-Serie) oder höher
 * Bildschirmauflösung: 1200x900
 
 ### Server:
