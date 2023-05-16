@@ -20,12 +20,8 @@ VERSION 11.0.0
 <details>
 <summary>Systemanforderungen ab 11.0.0</summary>
 
-1. [Betriebssystem](#Betriebssystem)
-1. [Minimalanforderungen](#Minimalanforderungen)
-1. [Empfohlene Ausstattung](#Empfohlene-Ausstattung)
-
 ## Betriebssystem:
-* Desktop-Betriebssytem: **Windows 10, 11**
+* Desktop-Betriebssytem: **Windows 10 (nur 64 Bit), 11**
 * Server-Betriebssystem: **Windows 2016, 2019, 2022**
 
 ## Minimalanforderungen:
@@ -65,10 +61,6 @@ VERSION 10.2.142
 -->
 <details>
 <summary>Systemanforderungen ab 10.2.142</summary>
-
-1. [Betriebssystem](#Betriebssystem)
-1. [Minimalanforderungen](#Minimalanforderungen)
-1. [Empfohlene Ausstattung](#Empfohlene-Ausstattung)
 
 ## Betriebssystem:
 * Desktop-Betriebssytem: **Windows 8.1, 10, 11** (32 und 64 Bit) – Bitte beachten: unter 64 Bit sind `nicht` alle Hardwareansteuerungen möglich.
@@ -110,10 +102,6 @@ VERSION 10.2.121
 <details>
 <summary>Systemanforderungen ab 10.2.121</summary>
 
-1. [Betriebssystem](#Betriebssystem)
-1. [Minimalanforderungen](#Minimalanforderungen)
-1. [Empfohlene Ausstattung](#Empfohlene-Ausstattung)
-
 ## Betriebssystem:
 * Desktop-Betriebssytem: **Windows 8.1, 10** (32 und 64 Bit) – Bitte beachten: unter 64 Bit sind `nicht` alle Hardwareansteuerungen möglich.
 * Server-Betriebssystem: **Windows Server 2012, 2016, 2019**
@@ -153,10 +141,6 @@ VERSION 10.2.89
 -->
 <details>
 <summary>Systemanforderungen ab 10.2.89</summary>
-
-1. [Betriebssystem](#Betriebssystem)
-1. [Minimalanforderungen](#Minimalanforderungen)
-1. [Empfohlene Ausstattung](#Empfohlene-Ausstattung)
 
 ## Betriebssystem:
 * Desktop-Betriebssytem: **Windows 7 Service Pack 1, 8.1, 10** (32 und 64 Bit) – Bitte beachten: unter 64 Bit sind `nicht` alle Hardwareansteuerungen möglich.
