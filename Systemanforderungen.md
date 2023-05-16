@@ -21,10 +21,10 @@ VERSION 11.0.0
 * 4 GB Arbeitsspeicher
 * 2 GB freier Speicherplatz auf der Festplatte
 * Dual Core CPU
-* DX10 Grafikkarte mit 512 MB
-* **ATI/AMD:** Ab Radeon HD 4650 und höher
-* **NVIDIA:** ab 8000er Serie (ab 8400 GS), 9000er Serie (ab 9400 GT), oder höhere Serien
-* Bildschirmauflösung: 1280x720
+* DirectX 11 Grafikkarte mit 512 MB
+* **AMD:** Ab Radeon HD 6000 Serie und höher
+* **NVIDIA:** ab GeForce 400 Serie oder höher
+* Bildschirmauflösung: 1200x900
 
 ### Server:
 * 4 GB Arbeitsspeicher
@@ -35,8 +35,8 @@ VERSION 11.0.0
 ### Client:
 * 8 GB Arbeitsspeicher oder mehr
 * Quad Core CPU oder besser
-* DX11 Grafikkarte mit 4 GB oder mehr
-* Bildschirmauflösung: 1920x1080 (Full-HD)
+* DirectX 11 Grafikkarte mit 4 GB oder mehr
+* Bildschirmauflösung: 1920x1080 (Full-HD) oder mehr
 * SSD Festplatte
 
 ### Server:
@@ -44,6 +44,7 @@ VERSION 11.0.0
 * Quad Core CPU oder besser
 * SSD Festplatte
 * Image-Server (NAS) optional möglich
+---
 </details>
 
 <!--
@@ -63,7 +64,7 @@ VERSION 10.2.142
 * 4 GB Arbeitsspeicher
 * 2 GB freier Speicherplatz auf der Festplatte
 * Dual Core CPU
-* DX10 Grafikkarte mit 512 MB
+* DirectX 10 Grafikkarte mit 512 MB
 * **ATI/AMD:** Ab Radeon HD 4650 und höher
 * **NVIDIA:** ab 8000er Serie (ab 8400 GS), 9000er Serie (ab 9400 GT), oder höhere Serien
 * Bildschirmauflösung: 1280x720
@@ -76,7 +77,7 @@ VERSION 10.2.142
 ## Empfohlene Ausstattung:
 ### Client:
 * Quad Core CPU oder besser
-* DX11 Grafikkarte mit 2 GB oder mehr
+* DirectX 11 Grafikkarte mit 2 GB oder mehr
 * Bildschirmauflösung: 1920x1080 (Full-HD)
 * SSD Festplatte
 
@@ -84,6 +85,7 @@ VERSION 10.2.142
 * Quad Core CPU oder besser
 * SSD Festplatte
 * Image-Server (NAS) optional möglich
+---
 </details>
 
 <!--
@@ -103,7 +105,7 @@ VERSION 10.2.121
 * 4 GB Arbeitsspeicher
 * 2 GB freier Speicherplatz auf der Festplatte
 * Dual Core CPU
-* DX10 Grafikkarte mit 512 MB
+* DirectX 10 Grafikkarte mit 512 MB
 * **ATI/AMD:** Ab Radeon HD 4650 und höher
 * **NVIDIA:** ab 8000er Serie (ab 8400 GS), 9000er Serie (ab 9400 GT), oder höhere Serien
 * Bildschirmauflösung: 1280x720
@@ -116,7 +118,7 @@ VERSION 10.2.121
 ## Empfohlene Ausstattung:
 ### Client:
 * Quad Core CPU oder besser
-* DX11 Grafikkarte mit 2 GB oder mehr
+* DirectX 11 Grafikkarte mit 2 GB oder mehr
 * Bildschirmauflösung: 1920x1080 (Full-HD)
 * SSD Festplatte
 
@@ -124,6 +126,7 @@ VERSION 10.2.121
 * Quad Core CPU oder besser
 * SSD Festplatte
 * Image-Server (NAS) optional möglich
+---
 </details>
 
 <!--
@@ -148,7 +151,7 @@ VERSION 10.2.89
 * 4 GB Arbeitsspeicher
 * 2 GB freier Speicherplatz auf der Festplatte
 * Dual Core CPU
-* DX10 Grafikkarte mit 512 MB
+* DirectX 10 Grafikkarte mit 512 MB
 * **ATI/AMD:** Ab Radeon HD 4650 und höher
 * **NVIDIA:** ab 8000er Serie (ab 8400 GS), 9000er Serie (ab 9400 GT), oder höhere Serien
 * Bildschirmauflösung: 1280x720
@@ -161,7 +164,7 @@ VERSION 10.2.89
 ## Empfohlene Ausstattung:
 ### Client:
 * Quad Core CPU oder besser
-* DX11 Grafikkarte mit 2 GB oder mehr
+* DirectX 11 Grafikkarte mit 2 GB oder mehr
 * Bildschirmauflösung: 1920x1080 (Full-HD)
 * SSD Festplatte
 
