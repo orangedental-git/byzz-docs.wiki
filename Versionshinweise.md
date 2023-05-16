@@ -25,7 +25,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 # 10.2.144
 * Aktualisierungen der Datenbank während des Setups und im `Server Konfigurator` sollten jetzt deutlich seltener in Timeouts reinrennen.
 * Bestimmte, durch Patches ersetzte Dateien, wurden beim nächsten Update nicht korrekt ersetzt – dieser Fehler wurde behoben.
-* Es wurde ein neues Gerät hinzugefügt: Rayscan.
+* Es wurde ein neues Gerät hinzugefügt: `Rayscan`.
 * Es wurde ein Fehler behoben, durch den Röntgeneinrichtungen in den Bildeigenschaften nicht angezeigt wurden, wenn diese einer anderen Arbeitsstation zugeordnet sind.
 * DICOM-Bilder können jetzt auch trotz falscher Signatur importiert werden.
 * Gelöschte Bilder werden jetzt über VDDS als DELETED übertragen.
@@ -120,6 +120,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 
 # 10.2.130
 `Änderung der Patientendatenspeicherung`
+`Änderung der Lizenzierung`
 * Verzeichnisse der Patientendaten werden nicht länger über die Nummern der Patienten, sondern basierend auf dem Datum zum Zeitpunkt der ersten Speicherung erstellt.
 * Die Kontextsensitive Hilfe (F1) wurde überarbeitet.
 * In der Fernröntgen-Ansicht können jetzt auch Demo-Bilder aufgenommen werden.
@@ -490,6 +491,7 @@ Der Installationspfad (Standard: `C:\Program Files (x86)\byzz nxt`).
 * Weitere kleine Fehler wurden behoben.
 
 # 10.2.80
+`Änderungen hinsichtlich DSGVO`
 * Zahnauswahl mit Hilfe des Zahnschemas: Da sich für eine nicht unerhebliche Anzahl an Personen die korrekte Benutzung der Zahnauswahl nicht vollständig erschloss, wurde diese folgendermaßen angepasst:
   + Zahngruppen (Bissflügel, Quadranten, etc.) stehen weiterhin für sich alleine, d.h. diese können keine Nebenzähne haben oder selbst als Nebenzähne fungieren.
   + Die Zahnauswahl per Drag and Drop (aufziehen eines Rechtecks) über die Zähne wurde beibehalten. Dabei wird wie bisher versucht, den Hauptzahn (mit Orange markiert) über den Mittelpunkt des Rechtecks zu ermitteln.

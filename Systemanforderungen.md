@@ -6,8 +6,8 @@
 # Systemanforderungen für Version 11.0.0
 
 ## Betriebssystem:
-* Desktop-Betriebssytem: **Windows [10](https://de.wikipedia.org/wiki/Microsoft_Windows_10) (nur 64 Bit), [11](https://de.wikipedia.org/wiki/Microsoft_Windows_11)**
-* Server-Betriebssystem: **Windows [2016](https://de.wikipedia.org/wiki/Windows_Server_2016), [2019](https://de.wikipedia.org/wiki/Windows_Server_2019), [2022](https://de.wikipedia.org/wiki/Windows_Server_2022)**
+* Desktop-Betriebssytem: **[Windows 10](https://de.wikipedia.org/wiki/Microsoft_Windows_10) (nur 64 Bit), [11](https://de.wikipedia.org/wiki/Microsoft_Windows_11)**
+* Server-Betriebssystem: **[Windows 2016](https://de.wikipedia.org/wiki/Windows_Server_2016), [2019](https://de.wikipedia.org/wiki/Windows_Server_2019), [2022](https://de.wikipedia.org/wiki/Windows_Server_2022)**
 
 ## Minimalanforderungen:
 ### Client:
@@ -192,10 +192,10 @@ Wird geplant byzz nxt auf einem Terminalserver zu betreiben, müssen für den Be
 Anforderungen erfüllt sein:
 
 ### Voraussetzung Server:
-- Genügend Arbeitsspeicher für die mögliche Anzahl an Sessions (gleichzeitig verbundene PCʼs).
+- Genügend Arbeitsspeicher für die mögliche Anzahl an Sessions (gleichzeitig verbundene PCs).
 - Terminalserver-Rolle installiert und auch genügende Anzahl an möglichen Usern lizenziert (ACHTUNG! Hohe Kosten).
 - Freigaben und Erreichbarkeit im Netzwerk der Praxis vorhanden.
-- byzz nxt als Einzelplatzversion (Server+Client) installiert und genügend Benutzer lizenziert (sinnig ist die gleiche Anzahl wie die beim Terminalserver gekauften Sessions).
+- byzz nxt als Einzelplatzversion (Client + Server) installiert und genügend Benutzer lizenziert (sinnig ist die gleiche Anzahl wie die beim Terminalserver gekauften Sessions).
 - Wird eine terminalfähige PVS eingesetzt, muss kontrolliert werden, ob die Zugriffs-Berechtigungen auf die VDDS_MMI.ini im Windows-Verzeichnis des Terminalservers auch für den Remotedesktop-Betrieb richtig gesetzt sind.
 
 ### Voraussetzung Client:
