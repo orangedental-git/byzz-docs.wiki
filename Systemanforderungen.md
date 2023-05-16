@@ -1,8 +1,10 @@
 # Systemanforderungen
 
+<!--
 <style type="text/css">
     summary { font-size: 1.5em; }
 </style>
+-->
 
 # Inhaltsverzeichnis
 1. [Anforderungen nach Version](#Anforderungen-nach-Version)
