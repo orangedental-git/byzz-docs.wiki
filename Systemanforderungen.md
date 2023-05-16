@@ -1,11 +1,3 @@
-# Systemanforderungen
-
-<!--
-<style type="text/css">
-    summary { font-size: 1.5em; }
-</style>
--->
-
 # Inhaltsverzeichnis
 1. [Anforderungen nach Version](#Anforderungen-nach-Version)
 1. [Allgemeine Anforderungen und Hinweise](#Allgemeine-Anforderungen-und-Hinweise)
@@ -18,7 +10,7 @@ VERSION 11.0.0
 ===============================================================================
 -->
 <details>
-<summary>Systemanforderungen ab 11.0.0</summary>
+<summary>Systemanforderungen ab 11.0.0 (noch nicht veröffentlicht)</summary>
 
 ## Betriebssystem:
 * Desktop-Betriebssytem: **Windows 10 (nur 64 Bit), 11**
