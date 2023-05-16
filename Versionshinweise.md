@@ -499,10 +499,10 @@ Der Installationspfad (Standard: `C:\Program Files (x86)\byzz nxt`).
   + Ein Linksklick auf einen nicht markierten Zahn entfernt jedwede bisherige Markierungen und setzt den angeklickten Zahn als Hauptzahn.
   + Ein Rechtsklick auf einen markierten Nebenzahn hebt die Markierung des Nebenzahnes auf.
   + Ein Rechtsklick auf einen nicht markierten Zahn setzt die Markierung als Nebenzahn.
-* Änderungen hinsichtlich der kommenden DSGVO:
-Da Administratoren jegliche Rechte haben, können ab sofort Benutzer der Benutzergruppe Administrator nicht mehr für den Standard Login verwendet werden. Ist dies der Fall, gilt folgendes:
-  + Normaler Start: Der Standard Login wird zurückgesetzt und das Login Fenster erscheint.
-  + Start über VDDS: Der Benutzer wird auf die Benutzergruppe Arzt heruntergestuft und das Programm startet normal. Handelt es sich hierbei um den Administrator (was normalerweise nie der Fall sein sollte), muss der Benutzer in der PVS angepasst werden, ansonsten wird das Fenster jedes Mal erscheinen und im Anschluss das Login Fenster angezeigt.
+* Änderungen hinsichtlich der kommenden `DSGVO`:
+  + Da Administratoren jegliche Rechte haben, können ab sofort Benutzer der Benutzergruppe Administrator nicht mehr für den Standard Login verwendet werden. Ist dies der Fall, gilt folgendes:
+    * Normaler Start: Der Standard Login wird zurückgesetzt und das Login Fenster erscheint.
+    * Start über VDDS: Der Benutzer wird auf die Benutzergruppe Arzt heruntergestuft und das Programm startet normal. Handelt es sich hierbei um den Administrator (was normalerweise nie der Fall sein sollte), muss der Benutzer in der PVS angepasst werden, ansonsten wird das Fenster jedes Mal erscheinen und im Anschluss das Login Fenster angezeigt.
 In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 * Einstellungen:
   + Admin: Die Option „Kleinröntgenaufnahmen benötigen Aufnahmeparameter“ wurde hinzugefügt. Ist diese aktiviert, müssen nach der Aufnahme im Aufnahmebestätigungsfenster die Werte Spannung, Strom, Belichtungszeit sowie die Röntgeneinrichtung gesetzt sein, anderenfalls kann das Fenster nicht geschlossen werden (ein entsprechender Hinweis wird angezeigt, wenn versucht wird, das Fenster mit X zu schließen).
