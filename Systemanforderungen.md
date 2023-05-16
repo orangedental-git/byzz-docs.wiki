@@ -14,7 +14,7 @@
 * 4 GB Arbeitsspeicher
 * 2 GB freier Speicherplatz auf der Festplatte
 * Dual Core CPU
-* DirectX 11 Grafikkarte mit 1 GB
+* `DirectX 11` Grafikkarte mit 1 GB
 * **AMD:** Ab [Radeon HD 7000 Serie](https://de.wikipedia.org/wiki/AMD-Radeon-HD-7000-Serie) und höher
 * **NVIDIA:** ab [GeForce 500 Serie](https://de.wikipedia.org/wiki/Nvidia-GeForce-500-Serie) oder höher
 * Bildschirmauflösung: 1200x900
@@ -28,7 +28,7 @@
 ### Client:
 * 8 GB Arbeitsspeicher oder mehr
 * Quad Core CPU oder besser
-* DirectX 11 Grafikkarte mit 4 GB oder mehr
+* `DirectX 11` Grafikkarte mit 4 GB oder mehr
 * Bildschirmauflösung: 1920x1080 (Full-HD) oder mehr
 * SSD Festplatte
 
@@ -57,7 +57,7 @@ VERSION 10.2.142
 * 4 GB Arbeitsspeicher
 * 2 GB freier Speicherplatz auf der Festplatte
 * Dual Core CPU
-* DirectX 10 Grafikkarte mit 512 MB
+* `DirectX 10` Grafikkarte mit 512 MB
 * **ATI/AMD:** Ab Radeon HD 4650 und höher
 * **NVIDIA:** ab 8000er Serie (ab 8400 GS), 9000er Serie (ab 9400 GT), oder höhere Serien
 * Bildschirmauflösung: 1280x720
@@ -70,7 +70,7 @@ VERSION 10.2.142
 ## Empfohlene Ausstattung:
 ### Client:
 * Quad Core CPU oder besser
-* DirectX 11 Grafikkarte mit 2 GB oder mehr
+* `DirectX 11` Grafikkarte mit 2 GB oder mehr
 * Bildschirmauflösung: 1920x1080 (Full-HD)
 * SSD Festplatte
 
@@ -98,7 +98,7 @@ VERSION 10.2.121
 * 4 GB Arbeitsspeicher
 * 2 GB freier Speicherplatz auf der Festplatte
 * Dual Core CPU
-* DirectX 10 Grafikkarte mit 512 MB
+* `DirectX 10` Grafikkarte mit 512 MB
 * **ATI/AMD:** Ab Radeon HD 4650 und höher
 * **NVIDIA:** ab 8000er Serie (ab 8400 GS), 9000er Serie (ab 9400 GT), oder höhere Serien
 * Bildschirmauflösung: 1280x720
@@ -111,7 +111,7 @@ VERSION 10.2.121
 ## Empfohlene Ausstattung:
 ### Client:
 * Quad Core CPU oder besser
-* DirectX 11 Grafikkarte mit 2 GB oder mehr
+* `DirectX 11` Grafikkarte mit 2 GB oder mehr
 * Bildschirmauflösung: 1920x1080 (Full-HD)
 * SSD Festplatte
 
@@ -144,7 +144,7 @@ VERSION 10.2.89
 * 4 GB Arbeitsspeicher
 * 2 GB freier Speicherplatz auf der Festplatte
 * Dual Core CPU
-* DirectX 10 Grafikkarte mit 512 MB
+* `DirectX 10` Grafikkarte mit 512 MB
 * **ATI/AMD:** Ab Radeon HD 4650 und höher
 * **NVIDIA:** ab 8000er Serie (ab 8400 GS), 9000er Serie (ab 9400 GT), oder höhere Serien
 * Bildschirmauflösung: 1280x720
@@ -157,7 +157,7 @@ VERSION 10.2.89
 ## Empfohlene Ausstattung:
 ### Client:
 * Quad Core CPU oder besser
-* DirectX 11 Grafikkarte mit 2 GB oder mehr
+* `DirectX 11` Grafikkarte mit 2 GB oder mehr
 * Bildschirmauflösung: 1920x1080 (Full-HD)
 * SSD Festplatte
 
@@ -199,12 +199,12 @@ Anforderungen erfüllt sein:
 - Wird eine terminalfähige PVS eingesetzt, muss kontrolliert werden, ob die Zugriffs-Berechtigungen auf die VDDS_MMI.ini im Windows-Verzeichnis des Terminalservers auch für den Remotedesktop-Betrieb richtig gesetzt sind.
 
 ### Voraussetzung Client:
-- Terminalprogramm installiert - z.B. Remotedesktop-Verbindung (Standard bei Windows-Systemen).
+- Terminalprogramm installiert, z.B. Remotedesktop-Verbindung (Standard bei Windows-Systemen).
 - Zugang zum Netzwerk der Praxis und ausreichende Berechtigungen des angemeldeten Benutzers.
 
 ### Ablauf einer Terminalsitzung:
-Sie verbinden sich mit dem entsprechenden Terminalserver und bekommen über das Terminalprogramm Ihren Bildschirm der Serversession angezeigt. Hier können Sie nun ganz normal byzz nxt starten. Wenn Sie eine terminalfähige PVS einsetzen, können Sie, wie wenn es ein regulärer PC wäre, den Patienten via PVS in byzz nxt aufrufen.
+Sie verbinden sich mit dem entsprechenden Terminalserver und bekommen über das Terminalprogramm Ihren Bildschirm der Serversession angezeigt. Hier können Sie nun ganz normal byzz nxt starten. Wenn Sie eine terminalfähige PVS einsetzen, können Sie wie bei einem regulärern PC, den Patienten via PVS in byzz nxt aufrufen.
 
-Für jede Terminalverbindung wird im Server eine Session mit eigenem Arbeitsspeicher erstellt. Die Terminalfähigkeit erlaubt es byzz nxt, mehr als einmal auf dem gleichen PC gestartet zu werden. Die einzelnen Sessions sind getrennt, so dass man im  Idealfall gar nicht mitbekommt wie viele Benutzer gerade mit dem Programm arbeiten.
+Für jede Terminalverbindung wird im Server eine Session mit eigenem Arbeitsspeicher erstellt. Die Terminalfähigkeit erlaubt es byzz nxt, mehr als einmal auf dem gleichen PC gestartet zu werden. Die einzelnen Sessions sind getrennt, so dass man normalerweise gar nicht mitbekommt wie viele Benutzer gerade mit dem Programm arbeiten.
 
 Sollten extreme Verzögerungen beim Betrieb von byzz nxt und den Zusatzprogrammen auftreten, ist eventuell der Arbeitsspeicher oder die Kernanzahl der Prozessoren des Servers zu klein dimensioniert.

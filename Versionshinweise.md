@@ -154,7 +154,7 @@ Lizenzierungen basieren nicht länger auf konkreten Geräten, sondern auf den er
 
 # 10.2.121
 * Ein gelegentlich auftretender Fehler beim Laden der Einstellungen wurde behoben.
-* Die DICOMDIR Migration bietet jetzt Optionen zum Spiegeln von Kleinröntgen- und Kamerabildern sowie zum Eintragen ins Röntgenkontrollbuch an.
+* Die `DICOMDIR` Migration bietet jetzt Optionen zum Spiegeln von Kleinröntgen- und Kamerabildern sowie zum Eintragen ins Röntgenkontrollbuch an.
 
 # 10.2.120
 * Das Gerät `Green X` wird jetzt unterstützt.
@@ -167,7 +167,7 @@ Lizenzierungen basieren nicht länger auf konkreten Geräten, sondern auf den er
 * Ein Fehler in der patientenübergreifenden Suche wurde behoben.
 * Ein Fehler wurde behoben, durch den in der Historie manche Bilder nicht ermittelt werden konnten.
 * Linienbreiten in Bildern können jetzt als Standard gespeichert werden.
-* ibyzzFTP: Der Bildexport wurde optimiert.
+* `ibyzzFTP`: Der Bildexport wurde optimiert.
 * Externe Programme: Es kann jetzt ein Zielordner angegeben werden, in den die Dateien vor dem Programmaufruf exportiert werden.
 * Weitere kleinere Fehler wurden behoben.
 
@@ -181,7 +181,7 @@ Lizenzierungen basieren nicht länger auf konkreten Geräten, sondern auf den er
 
 # 10.2.117
 * Serien: Verschieben von Elementen einer Serie, lässt diese nach erneutem Laden der Ansicht nicht länger verschwinden.
-* Änderungen der VDDS_MMI.ini beachten jetzt die Kodierung korrekt.
+* Änderungen der `VDDS_MMI.ini` beachten jetzt die Kodierung korrekt.
 * Die `DenOptix` Scanner-Anbindung funktioniert jetzt korrekt.
 * Ein kleinerer Fehler in der Sirona Sivision Kamera Anbindung wurde behoben.
 * Weitere kleinere Fehler wurden behoben.
@@ -189,7 +189,7 @@ Lizenzierungen basieren nicht länger auf konkreten Geräten, sondern auf den er
 # 10.2.116
 * Monatliche Datensicherungen für Monate, die einen Tag ausgewählt haben, der außerhalb der Anzahl der Tage des Monats liegt, werden jetzt korrekt ausgeführt.
 * Geöffnete Bilder in der Serienansicht führen nach dem Schließen nicht länger zu einer falschen Darstellung.
-* Ein Fehler wurde behoben, durch den in bestimmten Fällen VDDS_MMI.ini Einträge nicht korrekt geschrieben wurden.
+* Ein Fehler wurde behoben, durch den in bestimmten Fällen `VDDS_MMI.ini` Einträge nicht korrekt geschrieben wurden.
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.115
@@ -247,13 +247,14 @@ Der Installationspfad (Standard: `C:\Program Files (x86)\byzz nxt`).
 * Die Modelldatenanzeige führt jetzt nicht mehr zum Absturz des Programmes, wenn das Programm über eine Remotedesktopverbindung verwendet wird.
 * TransCrypt: Ein Fehler beim Empfang von OPG- und DVT-Daten wurde behoben.
 * Bildanzeige: Die Darstellung der Werkzeugleiste kann jetzt über `Ansicht → Toolbars → Werkzeugleiste der Bildansicht` oder das Systemmenü der Bildansicht (das Icon links oben) aus-/eingeblendet werden. Diese Einstellung ist nicht Ansicht spezifisch und gilt für alle Ansichten.
-* Vorschaubilder werden jetzt wie die Bilddaten in einem Unterverzeichnis innerhalb des jeweiligen Patientenverzeichnisses gespeichert. Hierdurch ergibt sich eine drastische Reduzierung der Datenbankgröße, so dass Sicherungen kleiner sind und schneller ange-legt werden.
+* Vorschaubilder werden jetzt wie die Bilddaten in einem Unterverzeichnis innerhalb des jeweiligen Patientenverzeichnisses gespeichert. Hierdurch ergibt sich eine drastische Reduzierung der Datenbankgröße, so dass Sicherungen kleiner sind und schneller angelegt werden.
 * Das Neuanlegen und die Anzeige der Vorschaubilder der jeweiligen Ansichten wurde optimiert.
-* Tastenkürzel: Um den in Windows-Umgebungen üblichen Tastenkürzel mehr zu ent-sprechend wurden die Tastenkürzel Fernröntgen (F10) und DVT (F11) entfernt und sind jetzt über Strg + F10 bzw. Strg + F11 zu erreichen.
-Geändert wurden außerdem:
-Historie – war F8, jetzt Strg + F8.
-Suche – war F9, jetzt Strg + F9.
-Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen Fenster und Vollbildansicht mit Entfernung der Titelleiste verwendet.
+* Tastenkürzel
+  + Um den in Windows-Umgebungen üblichen Tastenkürzel mehr zu entsprechen, wurden die Tastenkürzel Fernröntgen `F10` und DVT `F11` entfernt und sind jetzt über `Strg + F10` bzw. `Strg + F11` zu erreichen.
+  + Geändert wurden außerdem
+    * Historie – war `F8`, jetzt `Strg + F8`.
+    * Suche – war `F9`, jetzt `Strg + F9`.
+  + Die Taste `F11` wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen Fenster und Vollbildansicht mit Entfernung der Titelleiste verwendet.
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.104
@@ -264,7 +265,7 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.103
-* Die VDDS_MMI.ini wird wieder korrekt aktualisiert.
+* Die `VDDS_MMI.ini` wird wieder korrekt aktualisiert.
 * Befundübergaben mit Implantat und Krone werden jetzt korrekt übernommen.
 * Im Röntgenkontrollbuch kann jetzt die Patientennummer auf Wunsch angezeigt und gedruckt werden.
 
@@ -290,7 +291,7 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
 
 # 10.2.99
 * Ein Fehler wurde behoben, durch den beim Drucken die zuschaltbaren Textinformationen wie beim Export in die Bilder gezeichnet wurden.
-* Gendex VisualiX eHD Sensoren werden jetzt unterstützt.
+* `Gendex VisualiX eHD` Sensoren werden jetzt unterstützt.
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.98
