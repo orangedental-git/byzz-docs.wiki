@@ -3,7 +3,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 
 ## Besondere Hinweise für Aktualisierungen
 ### von 10.2.89 oder älter auf eine neuere Version:
-* Beachten Sie bitte, dass Wartungsaufgaben von byzz Maintenance nach einem Update nicht länger funktionieren! Sie müssen diese daher über den Konfigurator neu anlegen.
+* Beachten Sie bitte, dass Wartungsaufgaben von `byzz Maintenance` nach einem Update nicht länger funktionieren! Sie müssen diese daher über den Konfigurator neu anlegen.
 
 <!-- commentstart -->
 # Hauptversionen
@@ -29,7 +29,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 * Es wurde ein Fehler behoben, durch den Röntgeneinrichtungen in den Bildeigenschaften nicht angezeigt wurden, wenn diese einer anderen Arbeitsstation zugeordnet sind.
 * DICOM-Bilder können jetzt auch trotz falscher Signatur importiert werden.
 * Gelöschte Bilder werden jetzt über VDDS als DELETED übertragen.
-* byzz Constancy: Alle für eine Prüfung relevanten Bilder und Dokumente können jetzt mit einem Klick exportiert werden.
+* `byzz Constancy`: Alle für eine Prüfung relevanten Bilder und Dokumente können jetzt mit einem Klick exportiert werden.
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.143
@@ -38,7 +38,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 * Ein Verbindungsfehler bei DICC-Sensoren wurde behoben.
 * Die Auswahl des EzSensors, wenn mehr als einer angeschlossen ist, funktioniert jetzt richtig.
 * EzRay-Werte werden jetzt über die serielle Schnittstelle ausgelesen.
-* Es wurden Optimierungen für byzz Constancy bezüglich der Strahlerbeschreibung vorgenommen.
+* Es wurden Optimierungen für `byzz Constancy` bezüglich der Strahlerbeschreibung vorgenommen.
 * Die globalen Schalter der externen Programme wurden um vorgefertigte Platzhalter erweitert:
   + [LN] Nachname des Patienten
   + [FN] Vorname des Patienten
@@ -54,7 +54,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.141
-* Es wurden weitere Anpassungen und Optimierungen in byzz Constancy vorgenommen.
+* Es wurden weitere Anpassungen und Optimierungen in `byzz Constancy` vorgenommen.
 * Ein Absturz wurde behoben, der in bestimmten Fällen auftreten konnte, wenn versucht wurde die Verwaltung der externen Programme zu öffnen, in den Einstellungen jedoch nur eine leere Liste vorhanden war.
 
 # 10.2.140
@@ -63,7 +63,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.139
-* Die DVT-Abnahmeprüfung wurde in byzz Constancy hinzugefügt.
+* Die DVT-Abnahmeprüfung wurde in `byzz Constancy` hinzugefügt.
 * Ein Fehler wurde behoben, durch den auf 32 Bit Systemen das mitgelieferte Postgres Setup nicht erkannt wurde.
 * Weitere kleinere Fehler wurden behoben.
 
@@ -92,7 +92,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 # 10.2.135
 * Gelöschte Patienten können jetzt von Administratoren in der Patientenliste auf Wunsch (ohne Bilder) wiederhergestellt werden.
 * Ein Fehler wurde behoben durch den im Dokumente-Modul keine Scanvorgänge mögliche waren.
-* In byzz Constancy können jetzt Teilabnahmen durchgeführt werden.
+* In `byzz Constancy` können jetzt Teilabnahmen durchgeführt werden.
 * Setup: Über den Kommandozeilenschalter –qu (quiet uninstallation) kann jetzt auch die Deinstallation ohne Benutzerinteraktion durchgeführt werden.
 * Weitere kleinere Fehler wurden behoben.
 
@@ -101,7 +101,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.133
-* byzz Constancy:
+* `byzz Constancy`:
   + Ein Fehler beim Import von Referenzaufnahmen wurde behoben.
   + Ein Fehler beim Abbruch von Uraufnahmen wurde behoben.
 * Im Info Dialog wird jetzt angezeigt, wenn ein Patch durchgeführt wurde.
@@ -205,16 +205,16 @@ Lizenzierungen basieren nicht länger auf konkreten Geräten, sondern auf den er
 * Die Suche über Patientenlisten, für deren Patienten noch keine Bilder erstellt wurden, führte zu langen Suchvorgängen – dies wurde behoben.
 * Clients werden jetzt korrekt beendet, wenn der Serverdienst angehalten wird.
 * byzz Setup: Bei angegebenem Hilfe-Kommandozeilenschalter wird das Setup jetzt korrekt beendet, wenn das Hilfefenster geschlossen wird.
-* byzz Migrator:
+* `byzz Migrator`:
   + Schlüsselwörter werden jetzt wieder korrekt übernommen.
   + Der Behandler wird jetzt korrekt als ausführender Arzt übernommen.
-* byzz Constancy: Röntgenparameter der Uraufnahme werden jetzt korrekt übernommen.
+* `byzz Constancy`: Röntgenparameter der Uraufnahme werden jetzt korrekt übernommen.
 
 # 10.2.113
-* byzz Maintenance zeigt beim Schließen keine Fehlermeldung mehr an.
+* `byzz Maintenance` zeigt beim Schließen keine Fehlermeldung mehr an.
 * Die Röntgenkontrollbuch-Druckausgabe wurde optimiert.
 * Bildexporte zeigen jetzt auch Titel der Patienten an, wenn diese angegeben wurden.
-* byzz Constancy:
+* `byzz Constancy`:
   + Die Konstanzliste kann wieder gedruckt werden.
   + Das Löschen von Röntgeneinrichtungen führt nicht länger zu einem Absturz.
 * Weitere kleinere Fehler wurden behoben.
@@ -295,11 +295,11 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
 
 # 10.2.98
 * Aufnahmen, die über Aufnahmeaufträge erstellt werden, übernehmen jetzt anstatt des angemeldeten den ausführenden Arzt des Auftrages.
-* byzz Constancy: Ist ein Benutzer der Gruppe Benutzer angemeldet, wird Konstanzaufnahmen jetzt anstatt des angemeldeten Benutzers immer ein Benutzer der Gruppe Arzt zugewiesen.
+* `byzz Constancy`: Ist ein Benutzer der Gruppe Benutzer angemeldet, wird Konstanzaufnahmen jetzt anstatt des angemeldeten Benutzers immer ein Benutzer der Gruppe Arzt zugewiesen.
 
 # 10.2.97
-* Server Konfigurator - Wartung: Es können jetzt beliebig viele Sicherungsverzeichnisse angegeben und über einen Alias in byzz Maintenance zur Verfügung gestellt werden. Sicherungen können bei Bedarf somit wieder in verschiedenen Speicherorten abgelegt werden.
-* byzz Maintenance:
+* Server Konfigurator - Wartung: Es können jetzt beliebig viele Sicherungsverzeichnisse angegeben und über einen Alias in `byzz Maintenance` zur Verfügung gestellt werden. Sicherungen können bei Bedarf somit wieder in verschiedenen Speicherorten abgelegt werden.
+* `byzz Maintenance`:
   + Die Ablage der Sicherung wird jetzt über die Angabe eines Speicherortes (= ein Alias für ein Verzeichnis) definiert.
   + Sicherungen als auch die Wiederherstellung werden jetzt auch nach Speicherorten getrennt.
 * Weitere kleinere Fehler wurden behoben.
@@ -308,7 +308,7 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
 * Im Login Dialog wird die Darstellung von zu langen Namen jetzt begrenzt.
 * Geöffnete Bildparameter werden jetzt nicht mehr bei jedem Ansichtswechsel geschlossen, stattdessen bleiben diese geöffnet, sofern es sich bei der neuen Ansicht ebenfalls um eine Bildansicht handelt.
 * Im Vollbildmodus konnte es vorkommen, dass das Fenster an den Rändern etwas abgeschnitten war – dies wurde behoben.
-* Byzz Constancy: Die Zeiteinheiten im Hauptfenster werden jetzt wieder korrekt dargestellt.
+* `byzz Constancy`: Die Zeiteinheiten im Hauptfenster werden jetzt wieder korrekt dargestellt.
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.95
@@ -325,7 +325,7 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
 * Der Aufnahmebestätigungsdialog kann jetzt in den Admin-Einstellungen deaktiviert werden.
 * Geöffnete Bilder können jetzt in die Zwischenablage kopiert werden.
 * Ein Fehler wurde behoben, der Dokumente immer mit einer Größe von 1KB anzeigte, wenn der Client nicht in derselben Domäne war, wie der Server.
-* byzz Constancy
+* `byzz Constancy`
   + Uraufnahmen können unmittelbar nach der Erstellung wieder korrekt bearbeitet werden.
   + Ein Fehler beim Kopieren einer Aufnahme der zur Unbedienbarkeit der Oberfläche führte wurde behoben.
   + Der Druckdialog zum Drucken der Konstanzliste wurde überarbeitet.
@@ -359,7 +359,7 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
 * Aktualisierung des Setups
   + Installation und Update: Falls vorhanden werden jetzt alle Datenbankverbindungen beachtet und alle zugreifbaren Datenbanken aktualisiert. Hierbei findet eine Validierung statt, die online überprüft, ob ein Wartungsvertrag vorliegt oder nicht. Falls dies nicht der Fall ist oder keine Internetverbindung möglich ist, muss für jede zu aktualisierende Datenbank (außer Demo Datenbanken) ein Aktualisierungscode eingegeben werden. Für die zur jeweiligen Datenbank zugehörige Postgres Administrationsdatenbank kann jetzt bei Bedarf das Passwort angegeben werden.
   + Deinstallation: Anmeldeinformationen für den Server Dienst werden jetzt korrekt aus dem System entfernt.
-* byzz Constancy
+* `byzz Constancy`
   + Ein Fehler wurde behoben durch den Abweichungen zwischen Aufnahme und Zulassungsaufnahme trotzdem als gültig angenommen wurden.
   + Eine nachträgliche Gerätetypänderung ist jetzt nach Eingabe des Kennworts möglich.
 * Erinnerungen zur Konstanzprüfung für inaktive Einrichtungen werden nicht länger angezeigt.
@@ -378,7 +378,7 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
   + Bei Neuinstallationen wird PostgreSQL in einer aktuellen Version verwendet.
   + Neues Konfigurationstool: byzz nxt Server Konfigurator
     * Serverseitige administrative Aufgaben wie Server Adresse und Port, Freigabe im Netzwerk, Datenbankverwaltung sowie die Festlegung des Sicherungsverzeichnisses werden hier durchgeführt. Zum Starten des Programms werden gehobene Rechte benötigt.
-  + byzz Maintenance
+  + `byzz Maintenance`
     * Durch die Bereitstellung des Konfigurationstools entfällt die Angabe des Sicherungsverzeichnisses.
     * Für die Wiederherstellung werden jetzt alle gefundenen bisherigen Sicherungen in einer Liste angeboten.
 * Im Zuge der Architekturumstellung wurden viele Oberflächenaktualisierungen und -anpassungen vorgenommen. Auf manchen Dialogen (z.B. Export) befinden sich daher Schaltflächen möglicherweise an einer anderen Position.
@@ -387,7 +387,7 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
 * Administratoren können jetzt im Control Center eine Vorlage erstellen, die von jedem Benutzer verwendet werden kann.
 * Auf Multimonitorsystemen kann jetzt für die Funktionen Bilder vergleichen, Lichttisch und Testbild der Zielmonitor angegeben werden.
 * Die geöffnete Patientenschnellauswahl zeigt jetzt beim Überfahren mit der Maus dieselben Informationen, wie in der Patientenliste.
-* byzz Constancy: Ein Fehler wurde behoben, durch den beim Drucken der Konstanzliste der Monat als nicht bestanden markiert wurde, obwohl die Aufnahmen als bestanden gekennzeichnet waren.
+* `byzz Constancy`: Ein Fehler wurde behoben, durch den beim Drucken der Konstanzliste der Monat als nicht bestanden markiert wurde, obwohl die Aufnahmen als bestanden gekennzeichnet waren.
 * x-on Scan Einstellungen: Es wurde eine Auswahl der Sensorauflösung zwischen 600 und 1200 DPI bereitgestellt.
 * Änderungen der Logout Einstelllungen werden jetzt ohne Neustart übernommen.
 * Export:
@@ -450,7 +450,7 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
     * Es wurde ein Schalter eingebaut, der das Verstecken von Patientennamen in den Hauptfenstern ermöglicht.
   + Buttons der pa-on Ansicht können jetzt ausgeblendet werden (auch wenn nicht mehr sichtbar, bleibt die 01-Ansicht derzeit die Standardansicht).
 * Ein Fehler verursachte eine zusätzliche Speicherung von Dokumenten in der Datenbank – dies wurde behoben.
-* byzz Maintenance: Ein Fehler beim Wiederherstellen von Datenbanken deren Name Großbuchstaben enthielt wurde behoben.
+* `byzz Maintenance`: Ein Fehler beim Wiederherstellen von Datenbanken deren Name Großbuchstaben enthielt wurde behoben.
 * Suche:
   + Suchvorgänge erfordern jetzt immer mindestens ein Kriterium.
   + Werden mehr als 250 Bilder gefunden, werden nur die ersten 250 Ergebnisse angezeigt.
@@ -460,7 +460,7 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
 # 10.2.83
 * Bildüberlagerung: Zusätzlich zur Möglichkeit per Doppelklick (links – Position; rechts – Skalierung) die Transformation zurückzusetzen, wurde ein Zurücksetzen-Button eingefügt.
 * Ein Fehler wurde behoben, der beim Öffnen mehrerer Bilder gleichzeitig einige der Bilder in falscher Größe anzeigte.
-byzz Constancy: Ein Fehler beim Ändern von Helligkeit und Kontrast wurde behoben.
+`byzz Constancy`: Ein Fehler beim Ändern von Helligkeit und Kontrast wurde behoben.
 * Aufnahmeparameter: Nach Eingabe eines Wertes öffnet sich das Eingabefenster des nächsten Parameters (dies gilt nicht für das DAP).
 * Aufnahmebestätigungsfenster: Ein Tooltip erscheint jetzt, wenn sich der Mauszeiger über dem OK-Button befindet und dieser deaktiviert ist.
 * Ein Fehler wurde behoben, der aus dem alten byzz migrierte Bilder verzerrt darstellte.
@@ -508,7 +508,7 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
   + Kamera - Live Import: Die Option „Nicht importierte Bilder nach Importvorgang löschen“ wurde hinzugefügt. Ist diese aktiviert werden nach dem Importvorgang alle angezeigten Elemente des Import-Fensters gelöscht, sofern diese nicht für den Import markiert wurden.
 * FrameViewer: Wird während der Benutzung des FrameViewer-Tools die rechte Maustaste gedrückt, wird ein Auswahldialog angezeigt, der Optionen zum Speichern des gesamten Bildes inklusive der sichtbaren FrameViewer Elemente, oder lediglich des Inhalts des FrameViewers anbietet.
 * Wurde byzz nxt während einer Serienbearbeitung geschlossen, kam es zu einem Absturz – dies wurde behoben.
-* byzz Maintenance:
+* `byzz Maintenance`:
   + Die Wiederherstellung verwendet jetzt die aktuellen Standard-Verbindungseinstellungen und nicht mehr generell den Namen „byzz“ als Datenbank.
   + Zwei Fehler, die automatische Inkrementelle und vollständige Backups verhinderten wurden behoben.
 * Die innerhalb von byzz nxt vorgenommenen Druckereinstellungen überschreiben jetzt nicht mehr die Windows-Druckereinstellungen des aktuellen Benutzers.
@@ -553,7 +553,7 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 # 10.2.76
 * Weitere kleine Fehler bezüglich Morita Geräten wurden behoben.
 * In sehr seltenen Fällen, in denen auf einem Server bereits eine Zwischenversion von Postgres installiert war, wurde die Postgres Installation nicht korrekt erkannt – dies wurde behoben.
-* byzz Maintenance: Sicherungsaufgaben können jetzt wieder erstellt werden.
+* `byzz Maintenance`: Sicherungsaufgaben können jetzt wieder erstellt werden.
 * Das FrameViewer Tool enthält jetzt eine schematische Visualisierung (Fortschrittsbalken) der Bukkal-Lingual Position des aktuell sichtbaren Bildes.
 * Ein Aktualisierungsproblem mit Thumbnails von neu aufgenommen Bilder wurde behoben.
 
@@ -597,7 +597,7 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 * Ein Fehler beim Aktivieren des Scanvorgangs in der Dokumentenansicht wurde behoben.
 * Es wird jetzt eine Option zum Drehen von x-on Scan Aufnahmen angeboten.
 * Schrift- und Liniengrößen von Messungen werden jetzt richtig skaliert.
-* byzz Constancy: Aufnahmeparameter werden jetzt auch für Konstanzaufnahmen angezeigt.
+* `byzz Constancy`: Aufnahmeparameter werden jetzt auch für Konstanzaufnahmen angezeigt.
 * Alle Zähne inklusive Bissflügel (nicht nur der Hauptzahn) werden jetzt per VDDS übergeben.
 * Die Datenpfade für neue Vatech Geräte wurden aktualisiert.
 
@@ -632,7 +632,7 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 * Das Neueinfügen von Bildern in Ansichten wurde überarbeitet.
 * Es wird jetzt auch ein Hinweis angezeigt, wenn Dokumente und Modelldateien nicht gefunden werden können.
 * Einige Fehler der Milchzahnansicht wurden behoben.
-* Ein Exportfehler in byzz Constancy wurde behoben.
+* Ein Exportfehler in `byzz Constancy` wurde behoben.
 * Ein Anzeigefehler in den VDDS-Optionen wurde behoben.
 * Ein kleinerer Fehler in den DVT-Optionen wurde behoben.
 
@@ -706,7 +706,7 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 * Setup:
   + Das Erscheinungsbild des Setups wurde überarbeitet.
   + Adobe Acrobat Reader kann jetzt am Ende des Setup-Vorgangs installiert werden, wenn dieser auf dem Zielsystem nicht gefunden wurde.
-  + Die byzz Deinstallation bietet jetzt am Ende die Option zum Löschen aller Einstellungen. Dies betrifft jedoch nicht die mit byzz Maintenance gemachten Sicherungseinstellungen.
+  + Die byzz Deinstallation bietet jetzt am Ende die Option zum Löschen aller Einstellungen. Dies betrifft jedoch nicht die mit `byzz Maintenance` gemachten Sicherungseinstellungen.
 * Patientenmaske:
   + Der Darstellungsfehler des Kalenders wurde behoben.
   + Ein händisch eingegebenes Geburtsdatum kann jetzt nicht mehr weiter in der Vergangenheit als 01.01.1900 oder in der Zukunft liegen.
@@ -745,8 +745,8 @@ Mit einem Klick auf den Vergleichsbutton im Fenstermenü kann wieder zum Bildver
   + Dokumente können jetzt ebenfalls zu anderen Patienten kopiert und verschoben werden.
   + Analog wie im Control Center werden auch hier in der Kachelansicht entsprechend dem Dateityp Vorschaubilder angezeigt.
   + Die Kachelansicht erlaubt jetzt ebenfalls die Größeneinstellung über den Slider in der Statusbar am unteren Bildschirmrand.
-* byzz Maintenance, byzz Migrator und byzz Constancy zeigen jetzt einen Button, von dem aus der TeamViewer direkt gestartet werden kann.
-* byzz Constancy:
+* `byzz Maintenance`, `byzz Migrator` und `byzz Constancy` zeigen jetzt einen Button, von dem aus der TeamViewer direkt gestartet werden kann.
+* `byzz Constancy`:
   + Der Ausdruck der Konstanzliste enthält jetzt alle Werte.
   + Nicht mehr aktive Röntgeneinrichtungen können jetzt ausgeblendet werden.
 * Das Röntgenkontrollbuch enthält jetzt einen Button zum Filtern auf Elemente mit leeren Einträgen, d.h. wenn entweder die Spannung, der Strom oder die Belichtungszeit 0 ist.
