@@ -1,12 +1,11 @@
-# Versionshinweise zu byzz nxt
-
 ## Allgemeine Hinweise
-Nicht alle der hier aufgelisteten Versionen sind erschienen. Neben den Hauptversionen wurden zahlreiche Zwischenversionen erstellt, die ebenso die Versionsnnummer erhöht haben.
+Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Hauptversionen wurden zahlreiche Zwischenversionen erstellt, die ebenso die Versionsnnummer erhöht haben.
 
 ## Besondere Hinweise für Aktualisierungen
 ### von 10.2.89 oder älter auf eine neuere Version:
 * Beachten Sie bitte, dass Wartungsaufgaben von byzz Maintenance nach einem Update nicht länger funktionieren! Sie müssen diese daher über den Konfigurator neu anlegen.
-<!-- tocstart -->
+
+<!-- commentstart -->
 # Hauptversionen
 1. [10.2.144](#102144)
 1. [10.2.142](#102142)
@@ -21,10 +20,11 @@ Nicht alle der hier aufgelisteten Versionen sind erschienen. Neben den Hauptvers
 1. [10.2.78](#10278)
 1. [10.2.65](#10265)
 1. [10.2.41](#10241)
-<!-- tocend -->
+<!-- commentend -->
+
 # 10.2.144
 * Aktualisierungen der Datenbank während des Setups und im Konfigurator sollten jetzt deutlich seltener in Timeouts reinrennen.
-* Bestimmte durch Patches ersetzte Dateien wurden beim nächsten Update nicht korrekt ersetzt – dieser Fehler wurde behoben.
+* Bestimmte, durch Patches ersetzte Dateien, wurden beim nächsten Update nicht korrekt ersetzt – dieser Fehler wurde behoben.
 * Es wurde ein neues Gerät hinzugefügt: Rayscan.
 * Es wurde ein Fehler behoben, durch den Röntgeneinrichtungen in den Bildeigenschaften nicht angezeigt wurden, wenn diese einer anderen Arbeitsstation zugeordnet sind.
 * DICOM-Bilder können jetzt auch trotz falscher Signatur importiert werden.
@@ -118,9 +118,8 @@ Nicht alle der hier aufgelisteten Versionen sind erschienen. Neben den Hauptvers
 * Die Röntgenabnahme wurde an einigen Stellen stark überarbeitet und optimiert.
 * Weitere kleinere Fehler wurden behoben.
 
-# Änderung der Patientendatenspeicherung
-
 # 10.2.130
+`Änderung der Patientendatenspeicherung`
 * Verzeichnisse der Patientendaten werden nicht länger über die Nummern der Patienten, sondern basierend auf dem Datum zum Zeitpunkt der ersten Speicherung erstellt.
 * Die Kontextsensitive Hilfe (F1) wurde überarbeitet.
 * In der Fernröntgen-Ansicht können jetzt auch Demo-Bilder aufgenommen werden.
@@ -371,10 +370,8 @@ Die Taste F11 wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen
 * Metadaten: In den Einstellungen können jetzt beliebige Schlüsselwortlisten für die Rechtfertigende Indikation verwendet werden. Ist keine Liste hierfür gesetzt, ist eine Schaltfläche sichtbar, die das Laden einer mitgelieferten Vorlage erlaubt.
 * Weitere kleinere Fehler wurden behoben.
 
-# Umstellung auf Client-Server Architektur
-
 # 10.2.91
-
+`Umstellung auf Client-Server Architektur`
 * Umstellung der Softwarearchitektur
   + byzz nxt Server arbeiten jetzt als Hintergrunddienst mit alleinigem Zugriff auf die Datenbank und dienen als zentrale Verbindungsstelle aller Clients.
   + byzz nxt Clients verbinden sich nur noch mit dem Server Dienst und benötigen nicht länger Kenntnis der Datenbank.
