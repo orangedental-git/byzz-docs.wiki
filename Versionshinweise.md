@@ -1,8 +1,8 @@
-## Allgemeine Hinweise
+# Allgemeine Hinweise
 Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Hauptversionen wurden zahlreiche Zwischenversionen erstellt, die ebenso die Versionsnnummer erhöht haben.
 
-## Besondere Hinweise für Aktualisierungen
-### von 10.2.89 oder älter auf eine neuere Version:
+# Besondere Hinweise für Aktualisierungen
+## von 10.2.89 oder älter auf eine neuere Version:
 * Beachten Sie bitte, dass Wartungsaufgaben von `byzz Maintenance` nach einem Update nicht länger funktionieren! Sie müssen diese daher über den Konfigurator neu anlegen.
 
 <!-- commentstart -->
