@@ -52,7 +52,7 @@ Not all of the versions listed here have been released. In addition to the major
 * Migration duration could differ between log output and result display - this has been fixed.
 * Mouse-over tooltip now includes resolution for camera images.
 * External programs: The position of the global object switches can now be determined (in front of or behind the object switches).
-* Import: Multiple directories with DVT series can now be imported via drag & drop.
+* Import: Multiple directories with CBCT series can now be imported via drag & drop.
 * Documents can now also be imported in the document view via the menu.
 * Recording orders
   + It is now possible to specify from when the order is valid.
@@ -115,7 +115,7 @@ Not all of the versions listed here have been released. In addition to the major
 * Other minor bugs have been fixed.
 
 # 10.2.139
-* Added DVT acceptance testing to `byzz Constancy`.
+* Added CBCT acceptance testing to `byzz Constancy`.
 * Fixed a bug where the included Postgres setup was not recognized on 32 bit systems.
 * Other minor bugs were fixed.
 
@@ -201,7 +201,7 @@ Server services can now be connected together as "remote servers" via the `Serve
 Licensing is no longer based on specific devices, but on purchased modules. Devices of a module-related category (e.g. OPG) can be de-/activated at will without having to change the license.
 * An acceptance test for X-ray devices has been implemented.
 * A functionality to apply patches has been implemented.
-* Fixed a bug where screenshots could be imported into the DVT view.
+* Fixed a bug where screenshots could be imported into the CBCT view.
 * Fixed a bug where navigation with arrow keys in the patient view did not work as intended.
 * Other minor bugs have been fixed.
 
@@ -225,7 +225,7 @@ Licensing is no longer based on specific devices, but on purchased modules. Devi
 * Other minor bugs have been fixed.
 
 # 10.2.118
-* An error in writing the DICOM header of the middle layer of DVT series was fixed.
+* An error in writing the DICOM header of the middle layer of CBCT series was fixed.
 * An error while waiting for new images via VDDS was fixed.
 * Model and video files now use the file name without extension as title when imported.
 * Slida connection now works correctly again.
@@ -298,12 +298,12 @@ Install in the background. Only valid for a client-only or upgrade installation.
   + -i[nstallpath]
 The installation path (default: `C:\Program Files (x86)\byzz nxt`).
 * The model data display now no longer causes the program to crash when the program is used via a remote desktop connection.
-* TransCrypt: An error when receiving OPG and DVT data has been fixed.
+* TransCrypt: An error when receiving OPG and CBCT data has been fixed.
 * Image display: The toolbar display can now be hidden/shown via `View → Toolbars → Image View Toolbar` or the Image View system menu (the icon in the upper left corner). This setting is not view specific and applies to all views.
 * Preview images are now stored in a subdirectory within the respective patient directory, just like the image data. This results in a drastic reduction of the database size, so that backups are smaller and created faster.
 * The creation and display of preview images of the respective views has been optimized.
 * Keyboard shortcuts
-  + To be more consistent with the keyboard shortcuts commonly used in Windows environments, the teleradiography `F10` and DVT `F11` shortcuts have been removed and are now accessible via `Ctrl + F10` and `Ctrl + F11` respectively.
+  + To be more consistent with the keyboard shortcuts commonly used in Windows environments, the teleradiography `F10` and CBCT `F11` shortcuts have been removed and are now accessible via `Ctrl + F10` and `Ctrl + F11` respectively.
   + The following have also been changed
     * History - was `F8`, now `Ctrl + F8`.
     * Search - was `F9`, now `Ctrl + F9`.
@@ -400,7 +400,7 @@ The installation path (default: `C:\Program Files (x86)\byzz nxt`).
 * X-ray control book:
   + The patient number can now be optionally added.
   + When printing, the current column sorting is now respected.
-* DVT data without corresponding file extension are now correctly imported and corrected.
+* CBCT data without corresponding file extension are now correctly imported and corrected.
 * In the login dialog, the user group is now additionally displayed behind each name.
 * Other minor bugs have been fixed.
 
@@ -464,11 +464,11 @@ The installation path (default: `C:\Program Files (x86)\byzz nxt`).
 # 10.2.88
 * The new functionality dentflow has been added. This guided workflow allows encrypted online data exchange of model and freecorder survey data between customers and a laboratory.
 * X-ray control book:
-  + The Location column again displays the designations DVT, OPG, cephalometric and bitewing.
+  + The Location column again displays the designations CBCT, OPG, cephalometric and bitewing.
   + Patient images from another practice are no longer displayed.
 * VDDS: Fixed a bug where a warning message appeared every time the practitioner was not transferred as well.
 * Height and width of camera images are now displayed in the properties.
-* The absolute size of images (but not DVTs) can now be reset via the system menu (via the icon of the upper left corner) of the opened image window.
+* The absolute size of images (but not CBCTs) can now be reset via the system menu (via the icon of the upper left corner) of the opened image window.
 * Images from the old byzz can be transferred back to the PVS after migration.
 * Searching for documents brought no result despite existing documents - this has been fixed.
 * Other minor bugs were fixed.
@@ -578,7 +578,7 @@ In all cases, a note will also be displayed.
 * Model data: If no changes have been made, the preview image is no longer regenerated.
 * X-ray control book: The OPG/Ternography option has been separated into two individual options.
 * The options for importing and exporting the catalog have been added.
-* The preview image information now shows the volume size rather than the image size for DVT images under FoV.
+* The preview image information now shows the volume size rather than the image size for CBCT images under FoV.
 * The "Relative Density" tool now works correctly on rotated images.
 * The context menu of the image processing has been rearranged and now also offers the possibility to save the working position.
 * Other small bugs have been fixed.
@@ -646,7 +646,7 @@ In all cases, a note will also be displayed.
 * The transfer of licenses at migration start now works correctly again.
 * Implant sizes can now be changed with the mouse.
 * If external storage is activated during import, it is now checked whether the storage path is set correctly.
-* New DVTs are no longer placed behind existing ones in the view.
+* New CBCTs are no longer placed behind existing ones in the view.
 * Sorting of the patient list is now saved correctly.
 * Burning in byzz nxt 3D caused a crash in some cases when the "Eject after burning" option was enabled - this has been fixed.
 * Fixed an error when activating scanning in the document view.
@@ -689,7 +689,7 @@ In all cases, a note will also be displayed.
 * Some bugs in the milk tooth view have been fixed.
 * An export error in `byzz Constancy` has been fixed.
 * A display error in the VDDS options has been fixed.
-* A minor bug in the DVT options has been fixed.
+* A minor bug in the CBCT options has been fixed.
 
 # 10.2.68
 * An error in saving small X-ray images (rotation by 90°) has been fixed.
@@ -716,8 +716,8 @@ In all cases, a note will also be displayed.
 
 # 10.2.66
 * Fixed a crash of the advanced search when using the patient criterion.
-* Fixed an error related to right-clicking on DVT images.
-* Copying DVTs to other patients now also copies non-series elements correctly.
+* Fixed an error related to right-clicking on CBCT images.
+* Copying CBCTs to other patients now also copies non-series elements correctly.
 * Fixed a data transfer error related to Z1.
 * PayPerUse settings are now correctly applied during migration.
 * pa-on view:
@@ -823,7 +823,7 @@ In all cases, a note will also be displayed.
   + Different practices with the same patient numbers are now handled correctly.
   + VDDS settings:
     * It can now optionally be specified that colored X-ray images are transferred as analysis results.
-    * It is now possible to optionally specify that DVT series are not transferred.
+    * It is now possible to optionally specify that CBCT series are not transferred.
   + Administration settings:
     * It can now optionally be specified that a default login is used when starting via VDDS.
 
