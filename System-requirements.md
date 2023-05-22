@@ -128,11 +128,11 @@ VERSION 10.2.89
 ===============================================================================
 -->
 <details>
-<summary>System requirements as of 10.2.89</summary>.
+<summary>System requirements as of 10.2.89</summary>
 
 ## Operating System:
 * Desktop Operating System: **Windows 7 Service Pack 1, 8.1, 10** (32 and 64 bit) - Please note: under 64 bit, `not` all hardware drives are possible.
-* Server operating system: **Windows Server 2008 R2, 2012, 2016**.
+* Server operating system: **Windows Server 2008 R2, 2012, 2016**
 
 **Caution**: Certain functionalities in Windows 7 / Server 2008 R2 are limited with respect to newer processors. This concerns in particular Windows Update as well as newer .NET installations as also required by byzz nxt. Therefore, byzz nxt cannot be installed under Windows 7 / Server R2 if processors of the following type were used:
   + Intel processor "Intel Core" seventh generation (or newer).
