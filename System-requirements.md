@@ -1,6 +1,6 @@
 # Table of contents
-1. [System requirements for version 11.0.0](#Systemrequirements-for-version-1100)
-1. [System requirements for older versions](#Systemrequirements-for-older-versions)
+1. [System requirements for version 11.0.0](#System-requirements-for-version-1100)
+1. [System requirements for older versions](#System-requirements-for-older-versions)
 1. [General-Requirements-and-Notes](#General-Requirements-and-Notes)
 
 # System requirements for version 11.0.0

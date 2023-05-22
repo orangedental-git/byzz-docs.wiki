@@ -1,6 +1,6 @@
 # Inhaltsverzeichnis
 1. [Systemanforderungen für Version 11.0.0](#Systemanforderungen-für-Version-1100)
-1. [Systemanforderungen ältere Versionen](#Systemanforderungen-ältere-Versionen)
+1. [Systemanforderungen ältere Versionen](#Systemanforderungen-für-ältere-Versionen)
 1. [Allgemeine Anforderungen und Hinweise](#Allgemeine-Anforderungen-und-Hinweise)
 
 # Systemanforderungen für Version 11.0.0
@@ -38,7 +38,7 @@
 * SSD Festplatte
 * Image-Server (NAS) optional möglich
 
-# Systemanforderungen ältere Versionen
+# Systemanforderungen für ältere Versionen
 
 <!--
 ===============================================================================
