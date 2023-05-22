@@ -43,7 +43,7 @@ Not all of the versions listed here have been released. In addition to the major
 * Images can now be dragged and dropped from the `Control Center` into custom views.
 * X-ray control book
   + The list can now also be sorted by the practitioner.
-  + The `Description` field can now be displayed optionally.
+  + The "Description" field can now be displayed optionally.
   + A double right click can now be used to open the selected image.
   + Test patients (if explicitly marked as such) can now be hidden.
   + Deleted elements can be shown if desired.
@@ -81,7 +81,7 @@ Not all of the versions listed here have been released. In addition to the major
 * Fixed a bug where X-ray devices were not displayed in the image properties if they were assigned to another workstation.
 * DICOM images can now be imported even if they have an incorrect signature.
 * Deleted images are now transferred via VDDS as DELETED.
-* `byzz Constancy': All images and documents relevant for an exam can now be exported with one click.
+* `byzz Constancy`: All images and documents relevant for an exam can now be exported with one click.
 * Other minor bugs have been fixed.
 
 # 10.2.143
@@ -162,7 +162,7 @@ Not all of the versions listed here have been released. In addition to the major
 
 # 10.2.132
 * Patch functionality now works correctly on single user systems.
-* `Server Configurator': For multi-practice support, the option "Make this database server available to servers on other networks" has been introduced to allow other server services to access the database on this computer.
+* `Server Configurator`c: For multi-practice support, the option "Make this database server available to servers on other networks" has been introduced to allow other server services to access the database on this computer.
 * A new image annotation has been implemented, which can be used to display the angle between two straight lines.
 * Other minor bugs were fixed.
 
@@ -192,7 +192,7 @@ Not all of the versions listed here have been released. In addition to the major
   + For similar recurring filter applications, all applied filters can now be saved as standard filters via the context menu (cross-view). Already saved standard filters will be overwritten. The application of standard filters can also be performed via an icon in the toolbar.
   + For annotations, the line color and width can now be saved as default settings.
 * Data backup:
-  + The settings for data backup can now also be made in the `Server Configurator'.
+  + The settings for data backup can now also be made in the `Server Configurator`.
   + Deletion automation has been added in the `Server Configurator`, which performs deletion of backups in the specified locations based on the number and age criteria.
   + Automatic database backups are now stored in the `C:\ProgramData\<program name>\AutoBackups\<connection name>` directory. The number of backups is limited. Backups are deleted if they are older than 7 days, but at least 3 are kept.
 * Multi-practice support:
@@ -216,7 +216,7 @@ Licensing is no longer based on specific devices, but on purchased modules. Devi
 # 10.2.119
 * Device settings: Camera switches can now emulate keyboard keys.
 * Added a program (byzz.Clinic.Migrator) to migrate SQL Server data.
-* Migrator: Migration can now be performed via `DICOMDIR'.
+* Migrator: Migration can now be performed via `DICOMDIR`.
 * A bug in the cross-patient search has been fixed.
 * Fixed a bug where some images could not be determined in the history.
 * Line widths in images can now be saved as default.
@@ -279,7 +279,7 @@ Licensing is no longer based on specific devices, but on purchased modules. Devi
 
 # 10.2.111
 * Integration of clinic functionalities:
-  + Practice administration: In the course of adjustments to use the software system in clinics, the administration was extended accordingly. The original hierarchy `practice → user` has been replaced by the hierarchy `practice → department → user group → user`. For more information, please refer to the manual.
+  + Practice administration: In the course of adjustments to use the software system in clinics, the administration was extended accordingly. The original hierarchy `Practice → user` has been replaced by the hierarchy `Practice → Department → User group → User`. For more information, please refer to the manual.
   + Support of PACS/RIS: Appropriate settings can now be made via the `Server Configurator`.
   + When using RIS, the acquisition orders are replaced by RIS orders.
 * External image management: In the course of implementing the clinic functionalities, images acquired via third-party software can now be handled and displayed separately. Please refer to the manual for more information.
@@ -318,7 +318,7 @@ The installation path (default: `C:\Program Files (x86)\byzz nxt`).
 * Other minor bugs have been fixed.
 
 # 10.2.103
-* The `DVDDS_MMI.ini` is updated correctly again.
+* The `VDDS_MMI.ini` is updated correctly again.
 * Findings transfers with implant and crown are now correctly transferred.
 * In the X-ray control book, the patient number can now be displayed and printed on request.
 
@@ -337,7 +337,7 @@ The installation path (default: `C:\Program Files (x86)\byzz nxt`).
 
 # 10.2.100
 * Minor bugs were fixed during data migration from the old byzz software.
-* Notes regarding access to network drives (UNC) have been added to the `Server Configurator'.
+* Notes regarding access to network drives (UNC) have been added to the `Server Configurator`.
 * During x-on scan the default values are set correctly.
 * The default path to the Ez3D-i is entered correctly.
 * Image transfer of X-ray images between X-ray scanner and byzz nxt has been revised.
@@ -362,7 +362,7 @@ The installation path (default: `C:\Program Files (x86)\byzz nxt`).
 * In the login dialog the display of too long names is now limited.
 * Open image parameters are now no longer closed on every view change, instead they remain open if the new view is also an image view.
 * In full screen mode it could happen that the window was slightly cut off at the edges - this has been fixed.
-* `byzz Constancy': The time units in the main window are now displayed correctly again.
+* `byzz Constancy`: The time units in the main window are now displayed correctly again.
 * Other minor bugs have been fixed.
 
 # 10.2.95
@@ -430,7 +430,7 @@ The installation path (default: `C:\Program Files (x86)\byzz nxt`).
   + byzz nxt servers now operate as a background service with sole access to the database and serve as the central connection point for all clients.
   + byzz nxt clients now only connect to the server service and no longer require knowledge of the database.
   + New installations use PostgreSQL in a current version.
-  + New configuration tool: `byzz nxt server configurator'.
+  + New configuration tool: `byzz nxt server configurator`.
     * Server-side administrative tasks such as server address and port, sharing on the network, database administration and backup directory definition are performed here. To start the program elevated rights are required.
   + `byzz Maintenance`
     * By providing the configuration tool, the specification of the backup directory is no longer required.
@@ -441,7 +441,7 @@ The installation path (default: `C:\Program Files (x86)\byzz nxt`).
 * Administrators can now create a template in the `Control Center` that can be used by any user.
 * On multi-monitor systems, the target monitor can now be specified for the Compare Images, Light Table and Test Image functions.
 * The opened patient quick selection now shows the same information when hovering over it as in the patient list.
-* `byzz Constancy': fixed an error where the month was marked as failed when printing the constancy list, even though the images were marked as passed.
+* `byzz Constancy`: fixed an error where the month was marked as failed when printing the constancy list, even though the images were marked as passed.
 * x-on Scan settings: Provided a choice of sensor resolution between 600 and 1200 DPI.
 * Changes to logout settings are now applied without restarting.
 * Export:
@@ -635,11 +635,11 @@ In all cases, a note will also be displayed.
 * Other minor bugs have been fixed.
 
 # 10.2.74
-* Slight performance optimizations were made in the image views and in the `Control Center'.
+* Slight performance optimizations were made in the image views and in the `Control Center`.
 * Some controls have been revised.
 * Images marked with as image type teleradiograph are now taken over correctly during migration.
 * Loading of images is now limited to a maximum image size of 32 megapixels for the time being (corresponds to maximum resolutions of e.g. 7000 * 4793 or 6000 * 5592). When trying to import larger images, a corresponding note is displayed.
-* Users can now log out ('File → Log out'). Additionally, in the admin settings, the possibility has been added for the program to automatically log out the current user in case of prolonged inactivity (after one to max. 720 minutes).
+* Users can now log out (`File → Log out`). Additionally, in the admin settings, the possibility has been added for the program to automatically log out the current user in case of prolonged inactivity (after one to max. 720 minutes).
 * An information system has been implemented that makes messages from byzz nxt visible in the status bar (appears as "i" in the status bar). A distinction is made between permanent and deletable messages, whereby the number of deletable messages is limited to 10. Currently there is only a permanent message if there are hidden images in a view. Deletable messages are for example information that images have been copied, moved, deleted or imported. These messages are currently very simple and will be specified at a later date.
 * Acceptance protocols for Vatech devices have been added. These can be called from within the program (`Help → Protocols → Acceptance xxx`).
 * Starting the scan process from the document view now works correctly again.
@@ -652,7 +652,7 @@ In all cases, a note will also be displayed.
 * Fixed an error when activating scanning in the document view.
 * An option to rotate x-on scan recordings is now provided.
 * Font and line sizes of measurements are now scaled correctly.
-* `byzz Constancy': Acquisition parameters are now also displayed for constancy acquisitions.
+* `byzz Constancy`: Acquisition parameters are now also displayed for constancy acquisitions.
 * All teeth including bitewings (not only the main tooth) are now transferred via VDDS.
 * Data paths for new Vatech devices have been updated.
 
@@ -696,7 +696,7 @@ In all cases, a note will also be displayed.
 * Bite wings now display their index in the order of exposures in exposure mode.
 
 # 10.2.67
-* `Control Center
+* `Control Center`
   + "Refresh View" (F5) now updates correctly.
   + Upper and lower jaw placements now appear in the correct tile.
 * Fixed a bug in the Trophy implementation.
@@ -797,7 +797,7 @@ In all cases, a note will also be displayed.
 * Escape no longer closes an image window if it is not in full screen mode. Instead, this function has been adjusted so that windows in full screen or maximized now switch back to window mode.
 * Document view:
   + Documents can now also be copied and moved to other patients.
-  + Analogous to the `Control Center', thumbnails are also displayed here in the tile view according to the file type.
+  + Analogous to the `Control Center`, thumbnails are also displayed here in the tile view according to the file type.
   + The tile view now also allows resizing via the slider in the status bar at the bottom of the screen.
 * `byzz Maintenance`, `byzz Migrator` and `byzz Constancy` now show a button from which TeamViewer can be launched directly.
 * `byzz Constancy`:
