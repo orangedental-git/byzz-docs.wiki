@@ -191,14 +191,14 @@ byzz nxt unterstützt alle Microsoft Windows kompatiblen Drucker und DICOM-Druck
 Wird geplant byzz nxt auf einem Terminalserver zu betreiben, müssen für den Betrieb zusätzlich folgende
 Anforderungen erfüllt sein:
 
-### Voraussetzung Server:
+### Voraussetzungen Server:
 - Genügend Arbeitsspeicher für die mögliche Anzahl an Sessions (gleichzeitig verbundene PCs).
 - Terminalserver-Rolle installiert und auch genügende Anzahl an möglichen Usern lizenziert (ACHTUNG! Hohe Kosten).
 - Freigaben und Erreichbarkeit im Netzwerk der Praxis vorhanden.
 - byzz nxt als Einzelplatzversion (Client + Server) installiert und genügend Benutzer lizenziert (sinnig ist die gleiche Anzahl wie die beim Terminalserver gekauften Sessions).
 - Wird eine terminalfähige PVS eingesetzt, muss kontrolliert werden, ob die Zugriffs-Berechtigungen auf die VDDS_MMI.ini im Windows-Verzeichnis des Terminalservers auch für den Remotedesktop-Betrieb richtig gesetzt sind.
 
-### Voraussetzung Client:
+### Voraussetzungen Client:
 - Terminalprogramm installiert, z.B. Remotedesktop-Verbindung (Standard bei Windows-Systemen).
 - Zugang zum Netzwerk der Praxis und ausreichende Berechtigungen des angemeldeten Benutzers.
 
