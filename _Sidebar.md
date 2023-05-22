@@ -5,4 +5,4 @@
   * [byzz-Wiki-en](byzz-Wiki-en)
     * [System Requirements](System-Requirements)
     * [Release Notes](Release-Notes)
-  * [byzz-Wiki-fr](byzz-Wiki-fr)
+  <!-- * [byzz-Wiki-fr](byzz-Wiki-fr) -->
