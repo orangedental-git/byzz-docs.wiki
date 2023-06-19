@@ -22,7 +22,7 @@
 ## Recommended equipment:
 * 16 GB RAM or more
 * Quad Core CPU or better
-* `DirectX 11` graphics card with 4 GB or more
+* `DirectX 11.1` graphics card with 4 GB or more
 * Screen resolution: 1920x1080 (Full-HD) or more
 * SSD hard disk
 * Client-Server installation: Image server ([NAS](https://en.wikipedia.org/wiki/Network-attached_storage)) optional
