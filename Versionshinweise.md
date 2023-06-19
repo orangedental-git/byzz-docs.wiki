@@ -77,6 +77,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
   + Die Darstellung der letzten Patienten in der Werkzeugleiste wurde optimiert.
   + Rahmen wurden an vielen Stellen entfernt.
   + Die Icons der Werkzeugleiste des Hauptfensters wurden etwas verkleinert.
+* Die Patientenstatistik kann jetzt im .csv Format exportiert werden.
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.144

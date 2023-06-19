@@ -6,8 +6,8 @@
 # System requirements for version 11.0.0
 
 ## Operating system:
-* Desktop operating system: **[Windows 10](https://de.wikipedia.org/wiki/Microsoft_Windows_10) (64 bit only), [11](https://de.wikipedia.org/wiki/Microsoft_Windows_11)**
-* Server operating system: **[Windows 2016](https://de.wikipedia.org/wiki/Windows_Server_2016), [2019](https://de.wikipedia.org/wiki/Windows_Server_2019), [2022](https://de.wikipedia.org/wiki/Windows_Server_2022)**
+* Desktop operating system: **[Windows 10](https://en.wikipedia.org/wiki/Windows_10) (64 bit only), [11](https://en.wikipedia.org/wiki/Windows_11)**
+* Server operating system: **[Windows 2016](https://en.wikipedia.org/wiki/Windows_Server_2016), [2019](https://en.wikipedia.org/wiki/Windows_Server_2019), [2022](https://en.wikipedia.org/wiki/Windows_Server_2022)**
 
 ## Minimum Requirements:
 ### Client:
@@ -15,9 +15,9 @@
 * 2 GB free hard disk space
 * Dual Core CPU
 * `DirectX 11` graphics card with 1 GB
-* **AMD:** from [Radeon HD 7000 series](https://de.wikipedia.org/wiki/AMD-Radeon-HD-7000-Serie) and higher
-* **NVIDIA:** from [GeForce 500 series](https://de.wikipedia.org/wiki/Nvidia-GeForce-500-Serie) or higher
-* Screen resolution: 1200x900
+* **AMD:** from [Radeon HD 7000 series](https://en.wikipedia.org/wiki/Radeon_HD_7000_series) and higher
+* **NVIDIA:** from [GeForce 600 series](https://en.wikipedia.org/wiki/GeForce_600_series) or higher
+* Screen resolution: 1600x1200
 
 ### Server:
 * 4 GB RAM

@@ -77,6 +77,7 @@ Not all of the versions listed here have been released. In addition to the major
   + The display of the last patients in the toolbar has been optimized.
   + Frames have been removed in many places.
   + The icons of the toolbar of the main window have been slightly reduced in size.
+* Patient statics can now be exported in .csv format.
 * Other minor bugs have been fixed.
 
 # 10.2.144
