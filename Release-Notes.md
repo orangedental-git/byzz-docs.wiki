@@ -35,10 +35,14 @@ Not all of the versions listed here have been released. In addition to the major
 * Image view
   + Icons can now be displayed smaller via the system menu.
   + A new tool has been added: `EzOrtho`.
+  + A new tool has been added: Export. This allows the displayed image to be exported immediately.
   + A new tool has been added: Line. This allows a simple line to be drawn. Furthermore, this can be aligned in 90° steps during creation by holding the Shift key.
 * Patient list
+  + The display of the patient list has been revised.
   + Constant and test patients can now be displayed separately (using the 3 dots on the right side of the search bar). Administrators also get more options regarding deleted patients.
   + Fixed a bug where letters entered in the search disappear when typing.
+  + The patient list can now be exported in .csv instead of .txt.
+  + Patients can now be pxported as .zip.
 * Fixed a bug where deleted users could still be used as the default login.
 * Images can now be dragged and dropped from the `Control Center` into custom views.
 * X-ray control book
@@ -70,8 +74,9 @@ Not all of the versions listed here have been released. In addition to the major
 * Global History: The popup menu that appears when right-clicking on selected images now includes the option to open the corresponding patient as the first item.
 * EzRay parameters are now read out even if the device is connected to another workstation.
 * Surface adjustments
-  + Frames have been removed in many places.
   + The display of the last patients in the toolbar has been optimized.
+  + Frames have been removed in many places.
+  + The icons of the toolbar of the main window have been slightly reduced in size.
 * Other minor bugs have been fixed.
 
 # 10.2.144

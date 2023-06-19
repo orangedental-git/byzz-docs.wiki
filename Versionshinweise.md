@@ -35,10 +35,14 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 * Bildansicht
   + Die Icons können jetzt über das Systemmenü kleiner angezeigt werden.
   + Ein neues Werkzeug wurde hinzugefügt: `EzOrtho`.
+  + Ein neues Werkzeug wurde hinzugefügt: Export. Hierdurch kann das dargestellte Bild sofort exportiert werden.
   + Ein neues Werkzeug wurde hinzugefügt: Linie. Hierdurch kann eine einfache Linie gezeichnet werden. Weiterhin kann diese während der Erstellung durch Halten der Umschalten-Taste in 90° Schritten ausgerichtet werden.
 * Patientenliste
+  + Die Darstellung der Patientenliste wurde überarbeitet.
   + Konstanz- und Testpatienten können jetzt (über die 3 Punkte auf der rechten Seite der Suchleiste) gesondert angezeigt werden. Administratoren erhalten außerdem weitere Optionen bezüglich gelöschter Patienten.
   + Ein Fehler wurde behoben, durch den bei der Eingabe in der Suche eingegebene Buchstaben verschwinden.
+  + Die Patientenliste kann jetzt anstatt im .txt im .csv Format exportiert werden.
+  + Patienten können jetzt als .zip exportiert werden.
 * Ein Fehler wurde behoben, durch den gelöschte Benutzer noch als Standard-Login genutzt werden konnten.
 * Bilder können jetzt per Drag & Drop auch aus dem `Control Center` in die eigenen Ansichten gezogen werden.
 * Röntgenkontrollbuch
@@ -70,8 +74,9 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 * Globale Historie: Das über Rechtsklick auf selektierten Bildern erscheinende Popup-Menü enthält jetzt als ersten Punkt die Möglichkeit den zugehörigen Patienten zu öffnen.
 * EzRay Parameter werden jetzt auch ausgelesen, wenn das Gerät an einer anderen Arbeitsstation angeschlossen ist.
 * Oberflächenanpassungen
-  + Rahmen wurden an vielen Stellen entfernt.
   + Die Darstellung der letzten Patienten in der Werkzeugleiste wurde optimiert.
+  + Rahmen wurden an vielen Stellen entfernt.
+  + Die Icons der Werkzeugleiste des Hauptfensters wurden etwas verkleinert.
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.144
@@ -174,7 +179,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 `Änderung der Patientendatenspeicherung`
 `Änderung der Lizenzierung`
 * Verzeichnisse der Patientendaten werden nicht länger über die Nummern der Patienten, sondern basierend auf dem Datum zum Zeitpunkt der ersten Speicherung erstellt.
-* Die Kontextsensitive Hilfe (F1) wurde überarbeitet.
+* Die kontextsensitive Hilfe (F1) wurde überarbeitet.
 * In der Fernröntgen-Ansicht können jetzt auch Demo-Bilder aufgenommen werden.
 * Für Untermenüs, die Aktionen auf einem Zielbildschirm anbieten (z.B. Bildvergleich), wurde die „Zeige Bildschirminformationen“ Option hinzugefügt, um die aktuellen Monitorreihenfolge anzuzeigen.
 * Für Vorschaubilder kann jetzt über das Menü Ansicht - Zeige Thumbnail Erstellungsdatum und –zeit das Erstellungsdatum angezeigt werden.
