@@ -10,7 +10,6 @@
 * Server operating system: **[Windows 2016](https://en.wikipedia.org/wiki/Windows_Server_2016), [2019](https://en.wikipedia.org/wiki/Windows_Server_2019), [2022](https://en.wikipedia.org/wiki/Windows_Server_2022)**
 
 ## Minimum Requirements:
-### Client:
 * 8 GB of RAM
 * Dual Core CPU
 * `DirectX 11` graphics card with 1 GB
@@ -26,7 +25,7 @@
 * `DirectX 11` graphics card with 4 GB or more
 * Screen resolution: 1920x1080 (Full-HD) or more
 * SSD hard disk
-* Client-Server installation: Image server (NAS) optional
+* Client-Server installation: Image server ([NAS](https://en.wikipedia.org/wiki/Network-attached_storage) optional
 
 # System requirements for older versions
 

@@ -25,7 +25,7 @@
 * `DirectX 11.1` Grafikkarte mit 4 GB oder mehr
 * Bildschirmauflösung: 1920x1080 (Full-HD) oder mehr
 * SSD Festplatte
-* Client-Server-Installation: Image-Server (NAS) optional möglich
+* Client-Server-Installation: Image-Server ([NAS](https://de.wikipedia.org/wiki/Network_Attached_Storage)) optional möglich
 
 # Systemanforderungen für ältere Versionen
 
