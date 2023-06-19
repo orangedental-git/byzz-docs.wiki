@@ -11,32 +11,22 @@
 
 ## Minimum Requirements:
 ### Client:
-* 4 GB of RAM
-* 2 GB free hard disk space
+* 8 GB of RAM
 * Dual Core CPU
 * `DirectX 11` graphics card with 1 GB
 * **AMD:** from [Radeon HD 7000 series](https://en.wikipedia.org/wiki/Radeon_HD_7000_series) and higher
 * **NVIDIA:** from [GeForce 600 series](https://en.wikipedia.org/wiki/GeForce_600_series) or higher
 * Screen resolution: 1600x1200
-
-### Server:
-* 4 GB RAM
-* 500 GB of free disk space (depends on the size of the byzz nxt package purchased, the number of patients, and the type of data). If the patient data is outsourced to another storage system (e.g. NAS), the server requires a minimum of 4 GB of free disk space.
-* Dual Core CPU
+* Client installation: 2 GB free hard disk space
+* Client-Server installation: 500 GB of free disk space (depends on the size of the byzz nxt package purchased, the number of patients, and the type of data). If the patient data is outsourced to another storage system (e.g. NAS), the server requires a minimum of 4 GB of free disk space.
 
 ## Recommended equipment:
-### Client:
-* 8 GB RAM or more
+* 16 GB RAM or more
 * Quad Core CPU or better
 * `DirectX 11` graphics card with 4 GB or more
 * Screen resolution: 1920x1080 (Full-HD) or more
 * SSD hard disk
-
-### Server:
-* 8 GB RAM or more
-* Quad Core CPU or better
-* SSD hard disk
-* Image server (NAS) optional
+* Client-Server installation: Image server (NAS) optional
 
 # System requirements for older versions
 

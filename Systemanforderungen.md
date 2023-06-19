@@ -10,33 +10,22 @@
 * Server-Betriebssystem: **[Windows 2016](https://de.wikipedia.org/wiki/Windows_Server_2016), [2019](https://de.wikipedia.org/wiki/Windows_Server_2019), [2022](https://de.wikipedia.org/wiki/Windows_Server_2022)**
 
 ## Minimalanforderungen:
-### Client:
-* 4 GB Arbeitsspeicher
-* 2 GB freier Speicherplatz auf der Festplatte
+* 8 GB Arbeitsspeicher
 * Dual Core CPU
 * `DirectX 11` Grafikkarte mit 1 GB
 * **AMD:** Ab [Radeon HD 7000 Serie](https://de.wikipedia.org/wiki/AMD-Radeon-HD-7000-Serie) und höher
 * **NVIDIA:** ab [GeForce 600 Serie](https://de.wikipedia.org/wiki/Nvidia-GeForce-600-Serie) oder höher
 * Bildschirmauflösung: 1600x1200
-
-### Server:
-* 4 GB Arbeitsspeicher
-* 500 GB freier Speicherplatz auf der Festplatte (hängt ab von dem Umfang des erworbenen byzz nxt Pakets, der Anzahl der Patienten und der Art der Daten). Werden die Patienten-Daten auf einem anderen Speichersystem (z.B. NAS) ausgelagert, benötigt der Server ein Minimum von 4 GB freien Speicherplatz auf der Festplatte.
-* Dual Core CPU
+* Client-Installation: 2 GB freier Speicherplatz auf der Festplatte
+* Client-Server-Installation: 500 GB freier Speicherplatz auf der Festplatte (hängt ab von dem Umfang des erworbenen byzz nxt Pakets, der Anzahl der Patienten und der Art der Daten). Werden die Patienten-Daten auf einem anderen Speichersystem (z.B. NAS) ausgelagert, benötigt der Server ein Minimum von 4 GB freien Speicherplatz auf der Festplatte
 
 ## Empfohlene Ausstattung:
-### Client:
-* 8 GB Arbeitsspeicher oder mehr
+* 16 GB Arbeitsspeicher oder mehr
 * Quad Core CPU oder besser
-* `DirectX 11` Grafikkarte mit 4 GB oder mehr
+* `DirectX 11.1` Grafikkarte mit 4 GB oder mehr
 * Bildschirmauflösung: 1920x1080 (Full-HD) oder mehr
 * SSD Festplatte
-
-### Server:
-* 8 GB Arbeitsspeicher oder mehr
-* Quad Core CPU oder besser
-* SSD Festplatte
-* Image-Server (NAS) optional möglich
+* Client-Server-Installation: Image-Server (NAS) optional möglich
 
 # Systemanforderungen für ältere Versionen
 
