@@ -8,6 +8,7 @@ Not all of the versions listed here have been released. In addition to the major
 <!-- commentstart -->
 # Major versions
 1. [11.0.0](#1100)
+1. [10.2.145](#102145)
 1. [10.2.144](#102144)
 1. [10.2.142](#102142)
 1. [10.2.121](#102121)
@@ -80,6 +81,12 @@ Not all of the versions listed here have been released. In addition to the major
 * Patient statics can now be exported in .csv format.
 * Other minor bugs have been fixed.
 
+# 10.2.145
+* Minor bug fixes and optimizations were made in byzz Constancy.
+* Fixed a crash that occurred when creating thumbnails for extremely small images.
+* 16 bit images are now converted back to 8 bit when copying with Ctrl+C, Ctrl+V.
+* Fixed a rarely occurring error when querying the data path.
+ 
 # 10.2.144
 * Updates of the database during setup and in the `Server Configurator` should now run into timeouts much less often.
 * Certain files replaced by patches were not replaced correctly on the next update - this bug has been fixed.

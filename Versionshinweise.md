@@ -8,6 +8,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 <!-- commentstart -->
 # Hauptversionen
 1. [11.0.0](#1100)
+1. [10.2.145](#102145)
 1. [10.2.144](#102144)
 1. [10.2.142](#102142)
 1. [10.2.121](#102121)
@@ -79,6 +80,12 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
   + Die Icons der Werkzeugleiste des Hauptfensters wurden etwas verkleinert.
 * Die Patientenstatistik kann jetzt im .csv Format exportiert werden.
 * Weitere kleinere Fehler wurden behoben.
+
+# 10.2.145
+* Es wurden kleinere Fehlerbehebungen und Optimierungen in byzz Constancy vorgenommen.
+* Es wurde ein Absturz behoben, der auftrat, wenn für extrem kleine Bilder Thumbnails erstellt wurden.
+* 16 Bit Bilder werden jetzt bei Kopiervorgängen mit Strg+C, Strg+V wieder in 8 Bit umgewandelt.
+* Ein selten auftretender Fehler bei der Abfrage des Datenpfades wurde behoben.
 
 # 10.2.144
 * Aktualisierungen der Datenbank während des Setups und im `Server Konfigurator` sollten jetzt deutlich seltener in Timeouts reinrennen.
