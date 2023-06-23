@@ -17,7 +17,7 @@
 * **NVIDIA:** from [GeForce 600 series](https://en.wikipedia.org/wiki/GeForce_600_series) or higher
 * Screen resolution: 1280x1024
 * Client installation: 2 GB free hard disk space
-* Client-Server installation: 500 GB of free disk space (depends on the size of the byzz nxt package purchased, the number of patients, and the type of data). If the patient data is outsourced to another storage system (e.g. NAS), the server requires a minimum of 4 GB of free disk space.
+* Client-Server installation: 500 GB of free disk space (depends on the size of the byzz nxt package purchased, the number of patients, and the type of data). If the patient data is outsourced to another storage system (e.g. [NAS](https://en.wikipedia.org/wiki/Network-attached_storage)), the server requires a minimum of 4 GB of free disk space.
 
 ## Recommended equipment:
 * 16 GB RAM or more
@@ -25,7 +25,6 @@
 * `DirectX 11.1` graphics card with 4 GB or more
 * Screen resolution: 1920x1080 (Full-HD) or more
 * SSD hard disk
-* Client-Server installation: Image server ([NAS](https://en.wikipedia.org/wiki/Network-attached_storage)) optional
 
 # System requirements for older versions
 
