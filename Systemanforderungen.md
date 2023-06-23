@@ -12,9 +12,9 @@
 ## Minimalanforderungen:
 * 8 GB Arbeitsspeicher
 * Dual Core CPU
-* `DirectX 11` Grafikkarte mit 1 GB
-* **AMD:** Ab [Radeon HD 7000 Serie](https://de.wikipedia.org/wiki/AMD-Radeon-HD-7000-Serie) und höher
-* **NVIDIA:** ab [GeForce 600 Serie](https://de.wikipedia.org/wiki/Nvidia-GeForce-600-Serie) oder höher
+* `DirectX 11` Grafikkarte mit `2 GB`
+  * **AMD:** Ab [Radeon HD 7000 Serie](https://de.wikipedia.org/wiki/AMD-Radeon-HD-7000-Serie) und höher
+  * **NVIDIA:** ab [GeForce 600 Serie](https://de.wikipedia.org/wiki/Nvidia-GeForce-600-Serie) oder höher
 * Bildschirmauflösung: 1280x1024
 * Client-Installation: 2 GB freier Speicherplatz auf der Festplatte
 * Client-Server-Installation: 500 GB freier Speicherplatz auf der Festplatte (hängt ab von dem Umfang des erworbenen byzz nxt Pakets, der Anzahl der Patienten und der Art der Daten). Werden die Patienten-Daten auf einem anderen Speichersystem (z.B. NAS) ausgelagert, benötigt der Server ein Minimum von 4 GB freien Speicherplatz auf der Festplatte
