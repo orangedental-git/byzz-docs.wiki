@@ -17,7 +17,7 @@
   * **NVIDIA:** ab [GeForce 600 Serie](https://de.wikipedia.org/wiki/Nvidia-GeForce-600-Serie) oder höher
 * Bildschirmauflösung: 1280x1024
 * Client-Installation: 2 GB freier Speicherplatz auf der Festplatte
-* Client-Server-Installation: 500 GB freier Speicherplatz auf der Festplatte (hängt ab von dem Umfang des erworbenen byzz nxt Pakets, der Anzahl der Patienten und der Art der Daten). Werden die Patienten-Daten auf einem anderen Speichersystem (z.B. NAS) ausgelagert, benötigt der Server ein Minimum von 4 GB freien Speicherplatz auf der Festplatte
+* Client-Server-Installation: 500 GB freier Speicherplatz auf der Festplatte (hängt von dem Umfang des erworbenen byzz Pakets, der Anzahl der Patienten und der Art der Daten ab). Werden die Patienten-Daten auf einem anderen Speichersystem (z.B. [NAS](https://de.wikipedia.org/wiki/Network_Attached_Storage)) ausgelagert, benötigt der Server ein Minimum von 4 GB freien Speicherplatz auf der Festplatte
 
 ## Empfohlene Ausstattung:
 * 16 GB Arbeitsspeicher oder mehr
@@ -25,7 +25,6 @@
 * `DirectX 11.1` Grafikkarte mit 4 GB oder mehr
 * Bildschirmauflösung: 1920x1080 (Full-HD) oder mehr
 * SSD Festplatte
-* Client-Server-Installation: Image-Server ([NAS](https://de.wikipedia.org/wiki/Network_Attached_Storage)) optional möglich
 
 # Systemanforderungen für ältere Versionen
 
