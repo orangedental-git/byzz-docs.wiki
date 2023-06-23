@@ -12,7 +12,7 @@
 ## Minimum Requirements:
 * 8 GB of RAM
 * Dual Core CPU
-* `DirectX 11` graphics card with 1 GB
+* `DirectX 11` graphics card with `2 GB`
 * **AMD:** from [Radeon HD 7000 series](https://en.wikipedia.org/wiki/Radeon_HD_7000_series) and higher
 * **NVIDIA:** from [GeForce 600 series](https://en.wikipedia.org/wiki/GeForce_600_series) or higher
 * Screen resolution: 1280x1024
