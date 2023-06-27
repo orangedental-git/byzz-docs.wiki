@@ -9,7 +9,6 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 # Hauptversionen
 1. [11.0.0](#1100)
 1. [10.2.145](#102145)
-1. [10.2.144](#102144)
 1. [10.2.142](#102142)
 1. [10.2.121](#102121)
 1. [10.2.118](#102118)
