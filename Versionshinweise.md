@@ -113,7 +113,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.142
-* Im Rahmen normativer Änderungen zum `01.01.2023` wurden Änderungen an der Speicherung und Verarbeitung des Dosenflächenproduktes vorgenommen.
+* Im Rahmen normativer Änderungen zum `01.01.2023` wurden Änderungen an der Speicherung und Verarbeitung des Dosisflächenproduktes vorgenommen.
 * Die `Vatech VSP Scanner` Installation wurde in das Setup integriert.
 * Waren in den Server-Einstellungen mehrere Datenbanken angegeben, wurde während des Setups nur die erste Datenbank aktualisiert - dieser Fehler wurde behoben.
 * Weitere kleinere Fehler wurden behoben.
@@ -211,7 +211,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 * Multi-Praxen Unterstützung:
 Server-Dienste können jetzt über den `Server Konfigurator` als „Remote Server“ miteinander verbunden werden. Näheres hierzu entnehmen Sie bitte dem Handbuch.
 * Änderung der Lizenzierung:
-Lizenzierungen basieren nicht länger auf konkreten Geräten, sondern auf den erworbenen Modulen. Geräte einer Modul-zugehörigen Kategorie (z.B. OPG) können hierdurch nach Belieben de-/aktiviert werden, ohne das hierzu die Lizenz geändert werden muss.
+Lizenzierungen basieren nicht länger auf konkreten Geräten, sondern auf den erworbenen Modulen. Geräte einer Modul-zugehörigen Kategorie (z.B. OPG) können hierdurch nach Belieben de-/aktiviert werden, ohne dass hierzu die Lizenz geändert werden muss.
 * Es wurde eine Abnahmeprüfung für Röntgengeräte implementiert.
 * Eine Funktionalität zum Einspielen von Patches wurde implementiert.
 * Es wurde ein Fehler behoben, durch den Screenshots in die DVT-Ansicht importiert werden konnten.
