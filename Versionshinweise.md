@@ -92,7 +92,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 * Bestimmte, durch Patches ersetzte Dateien, wurden beim nächsten Update nicht korrekt ersetzt – dieser Fehler wurde behoben.
 * Es wurde ein neues Gerät hinzugefügt: `Rayscan`.
 * Es wurde ein Fehler behoben, durch den Röntgeneinrichtungen in den Bildeigenschaften nicht angezeigt wurden, wenn diese einer anderen Arbeitsstation zugeordnet sind.
-* DICOM-Bilder können jetzt auch trotz falscher Signatur importiert werden.
+* Der Import von DICOM-Bildern mit falscher Signatur ist jetzt möglich.
 * Gelöschte Bilder werden jetzt über VDDS als DELETED übertragen.
 * `byzz Constancy`: Alle für eine Prüfung relevanten Bilder und Dokumente können jetzt mit einem Klick exportiert werden.
 * Weitere kleinere Fehler wurden behoben.
