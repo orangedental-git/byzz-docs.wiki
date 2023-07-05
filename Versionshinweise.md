@@ -55,11 +55,11 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 * Stichwörter können jetzt auch aus den Bildparametern heraus angepasst werden (Stichwörter öffnen - Button an der Unterseite des Fensters).
 * Die Dauer der Migration konnte sich zwischen der Log-Ausgabe und der Ergebnis-Darstellung unterscheiden - dies wurde behoben.
 * Der Mouse-Over-Tooltip enthält jetzt bei Kamerabildern auch die Auflösung.
-* Externe Programme: Die Position der globalen Objektschaltern kann jetzt bestimmt werden (vor oder hinter den Objektschaltern).
+* Externe Programme: Die Position der globalen Schalter kann jetzt bestimmt werden (vor oder hinter den Objektschaltern).
 * Import: Es können jetzt mehrere Verzeichnisse mit DVT-Serien per Drag & Drop importiert werden.
 * Dokumente können jetzt auch in der Dokumentenansicht über das Menü importiert werden.
 * Aufnahmeaufträge
-  + Es kann jetzt angegeben ab wann der Auftrag gültig ist.
+  + Es kann jetzt angegeben werden, ab wann der Auftrag gültig ist.
   + Es kann jetzt angegeben werden, dass auch andere Arbeitsstationen informiert werden.
 * Export
   + Es wurden neue Export Einstellungen für Dateinamen bereitgestellt
