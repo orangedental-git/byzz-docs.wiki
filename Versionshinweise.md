@@ -73,10 +73,11 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 * In den allgemeinen Einstellungen kann jetzt unter "Beim Öffnen des Patienten" festgelegt werden, welche Bildansichten sichtbar sein sollen. Hierdurch können nicht benötigte Schaltflächen der Seiten- und Werkzeugleiste sowie des Menüs ausgeblendet werden.
 * Globale Historie: Das über Rechtsklick auf selektierten Bildern erscheinende Popup-Menü enthält jetzt als ersten Punkt die Möglichkeit den zugehörigen Patienten zu öffnen.
 * EzRay Parameter werden jetzt auch ausgelesen, wenn das Gerät an einer anderen Arbeitsstation angeschlossen ist.
-* Oberflächenanpassungen
+* Weitere Oberflächenanpassungen
   + Die Darstellung der letzten Patienten in der Werkzeugleiste wurde optimiert.
   + Rahmen wurden an vielen Stellen entfernt.
   + Die Icons der Werkzeugleiste des Hauptfensters wurden etwas verkleinert.
+  + Der Login-Dialog wurde überarbeitet.
 * Die Patientenstatistik kann jetzt im .csv Format exportiert werden.
 * Weitere kleinere Fehler wurden behoben.
 
