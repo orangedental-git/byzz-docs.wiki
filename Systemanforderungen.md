@@ -1,7 +1,7 @@
 # Inhaltsverzeichnis
-1. [Systemanforderungen für Version 11.0.0](#Systemanforderungen-für-Version-1100)
-1. [Systemanforderungen ältere Versionen](#Systemanforderungen-für-ältere-Versionen)
-1. [Allgemeine Anforderungen und Hinweise](#Allgemeine-Anforderungen-und-Hinweise)
+1. [Systemanforderungen für Version 11.0.0](#systemanforderungen-für-version-1100)
+1. [Systemanforderungen ältere Versionen](#systemanforderungen-für-ältere-versionen)
+1. [Allgemeine Anforderungen und Hinweise](#allgemeine-anforderungen-und-hinweise)
 
 # Systemanforderungen für Version 11.0.0
 
