@@ -8,6 +8,7 @@ Not all of the versions listed here have been released. In addition to the major
 <!-- commentstart -->
 # Major versions
 1. [11.0.0](#1100)
+1. [10.2.146](#102146)
 1. [10.2.145](#102145)
 1. [10.2.144](#102144)
 1. [10.2.142](#102142)
@@ -79,6 +80,13 @@ Not all of the versions listed here have been released. In addition to the major
   + Frames have been removed in many places.
   + The icons of the toolbar of the main window have been slightly reduced in size.
 * Patient statics can now be exported in .csv format.
+* Other minor bugs have been fixed.
+
+# 10.2.146
+* Export:
+  + The wording of the export option for converting 16 bit images has been adjusted. In previous versions, this option was not saved and had to be set explicitly each time, as this entailed a loss of important image information. This has been changed by popular user request.
+  + The export option "Record parameters" could lead to an incorrect display of the exposure time - this has been fixed.
+* A rarely occurring error when moving measured values on images has been fixed.
 * Other minor bugs have been fixed.
 
 # 10.2.145
