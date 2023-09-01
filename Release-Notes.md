@@ -39,6 +39,7 @@ Not all of the versions listed here have been released. In addition to the major
   + A new tool has been added: `EzOrtho`.
   + A new tool has been added: Export. This allows the displayed image to be exported immediately.
   + A new tool has been added: Line. This allows a simple line to be drawn. Furthermore, this can be aligned in 90° steps during creation by holding the Shift key.
+  + A new tool has been added: Print to PDF. This selects the default PDF printer in the printer settings.
 * Patient list
   + The display of the patient list has been revised.
   + Constant and test patients can now be displayed separately (using the 3 dots on the right side of the search bar). Administrators also get more options regarding deleted patients.
@@ -71,6 +72,7 @@ Not all of the versions listed here have been released. In addition to the major
   + In the Export dialog, the Export directories setting has been extended to include.
     * First and last name of the patient.
     * Last and first name of the patient.
+    * no subdirectory - no subdirectory is created for single files. Elements with multiple files (like model data, CBCTs) are still exported to subdirectories.
 * Setup: Server installations can now be made without specifying a database.
 * In the general settings, under "When opening the patient", it is now possible to specify which image views should be visible. This allows to hide unneeded buttons of the sidebar, toolbar and menu.
 * Global History: The popup menu that appears when right-clicking on selected images now includes the option to open the corresponding patient as the first item.
