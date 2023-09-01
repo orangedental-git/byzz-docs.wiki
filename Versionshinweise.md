@@ -8,6 +8,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 <!-- commentstart -->
 # Hauptversionen
 1. [11.0.0](#1100)
+1. [10.2.146](#102146)
 1. [10.2.145](#102145)
 1. [10.2.142](#102142)
 1. [10.2.121](#102121)
@@ -79,6 +80,14 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
   + Die Icons der Werkzeugleiste des Hauptfensters wurden etwas verkleinert.
   + Der Login-Dialog wurde überarbeitet.
 * Die Patientenstatistik kann jetzt im .csv Format exportiert werden.
+* Weitere kleinere Fehler wurden behoben.
+
+# 10.2.146
+* Export:
++ Die Formulierung der Export-Option zum Konvertieren von 16 Bit Bildern wurde angepasst. In vorherigen Versionen wurde diese Option nicht gespei-chert und musste jedes Mal explizit gesetzt werden, da dies mit einem Verlust wichtiger Bildinformationen einhergeht. Dies wurde auf vielfachen Benutzer-wunsch geändert.
++ Die Export-Option „Aufnahmeparameter“ konnte zu einer falschen Darstel-lung der Belichtungszeit führen – dies wurde behoben.
+* Ein selten auftretender Fehler beim Verschieben von Messwerten auf Bildern wurde behoben.
+* Gedrehte/gespiegelte Bilder werden jetzt über VDDS entsprechend übergeben.
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.145
