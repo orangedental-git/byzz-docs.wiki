@@ -84,8 +84,8 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 
 # 10.2.146
 * Export:
-  + Die Formulierung der Export-Option zum Konvertieren von 16 Bit Bildern wurde angepasst. In vorherigen Versionen wurde diese Option nicht gespei-chert und musste jedes Mal explizit gesetzt werden, da dies mit einem Verlust wichtiger Bildinformationen einhergeht. Dies wurde auf vielfachen Benutzer-wunsch geändert.
-  + Die Export-Option „Aufnahmeparameter“ konnte zu einer falschen Darstel-lung der Belichtungszeit führen – dies wurde behoben.
+  + Die Formulierung der Export-Option zum Konvertieren von 16 Bit Bildern wurde angepasst. In vorherigen Versionen wurde diese Option nicht gespeichert und musste jedes Mal explizit gesetzt werden, da dies mit einem Verlust wichtiger Bildinformationen einhergeht. Dies wurde auf vielfachen Benutzerwunsch geändert.
+  + Die Export-Option „Aufnahmeparameter“ konnte zu einer falschen Darstellung der Belichtungszeit führen – dies wurde behoben.
 * Ein selten auftretender Fehler beim Verschieben von Messwerten auf Bildern wurde behoben.
 * Gedrehte/gespiegelte Bilder werden jetzt über VDDS entsprechend übergeben.
 * Weitere kleinere Fehler wurden behoben.
