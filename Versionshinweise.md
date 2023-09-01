@@ -38,6 +38,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
   + Ein neues Werkzeug wurde hinzugefügt: `EzOrtho`.
   + Ein neues Werkzeug wurde hinzugefügt: Export. Hierdurch kann das dargestellte Bild sofort exportiert werden.
   + Ein neues Werkzeug wurde hinzugefügt: Linie. Hierdurch kann eine einfache Linie gezeichnet werden. Weiterhin kann diese während der Erstellung durch Halten der Umschalten-Taste in 90° Schritten ausgerichtet werden.
+  + Ein neues Werkzeug wurde hinzugefügt: Drucken in PDF. Hierdurch wird in den Druckereinstellungen der Standard-PDF-Drucker ausgewählt.
 * Patientenliste
   + Die Darstellung der Patientenliste wurde überarbeitet.
   + Konstanz- und Testpatienten können jetzt (über die 3 Punkte auf der rechten Seite der Suchleiste) gesondert angezeigt werden. Administratoren erhalten außerdem weitere Optionen bezüglich gelöschter Patienten.
@@ -70,6 +71,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
   + Im Export Dialog wurde die Einstellung Exportverzeichnisse erweitert um
     * Vor- und Nachname des Patienten.
     * Nach- und Vorname des Patienten.
+    * kein Unterverzeichnis - hierbei wird bei einzelnen Dateien kein Unterverzeichnis angelegt. Elemente mit mehreren Dateien (wie Modelldaten, DVTs) werden nach wie vor in Unterverzeichnisse exportiert.
 * Setup: Server Installationen können jetzt auch ohne Angabe einer Datenbank vorgenommen werden.
 * In den allgemeinen Einstellungen kann jetzt unter "Beim Öffnen des Patienten" festgelegt werden, welche Bildansichten sichtbar sein sollen. Hierdurch können nicht benötigte Schaltflächen der Seiten- und Werkzeugleiste sowie des Menüs ausgeblendet werden.
 * Globale Historie: Das über Rechtsklick auf selektierten Bildern erscheinende Popup-Menü enthält jetzt als ersten Punkt die Möglichkeit den zugehörigen Patienten zu öffnen.
