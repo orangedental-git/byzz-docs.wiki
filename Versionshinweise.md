@@ -89,7 +89,11 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
   + Die Formulierung der Export-Option zum Konvertieren von 16 Bit Bildern wurde angepasst. In vorherigen Versionen wurde diese Option nicht gespeichert und musste jedes Mal explizit gesetzt werden, da dies mit einem Verlust wichtiger Bildinformationen einhergeht. Dies wurde auf vielfachen Benutzerwunsch geändert.
   + Die Export-Option „Aufnahmeparameter“ konnte zu einer falschen Darstellung der Belichtungszeit führen – dies wurde behoben.
 * Ein selten auftretender Fehler beim Verschieben von Messwerten auf Bildern wurde behoben.
-* Gedrehte/gespiegelte Bilder werden jetzt über VDDS entsprechend übergeben.
+* Ein Fehler wurde behoben, durch den eingegebene Buchstaben im Suchfeld der Patientenliste verschwinden konnten.
+* Ein Fehler wurde behoben, durch den die Lizenzierung des Moduls „practice“ nicht korrekt überprüft wurde.
+* VDDS:
+  + Gedrehte/gespiegelte Bilder werden jetzt entsprechend übergeben.
+  + Für Patientenübergaben, bei denen der Patient in einer anderen Praxis bereits vorhanden ist, wird jetzt ein entsprechender Auswahldialog angezeigt.
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.145
