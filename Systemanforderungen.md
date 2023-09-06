@@ -191,7 +191,7 @@ Anforderungen erfüllt sein:
 - Zugang zum Netzwerk der Praxis und ausreichende Berechtigungen des angemeldeten Benutzers.
 
 ### Ablauf einer Terminalsitzung:
-Sie verbinden sich mit dem entsprechenden Terminalserver und bekommen über das Terminalprogramm Ihren Bildschirm der Serversession angezeigt. Hier können Sie nun ganz normal byzz nxt starten. Wenn Sie eine terminalfähige PVS einsetzen, können Sie wie bei einem regulärern PC, den Patienten via PVS in byzz nxt aufrufen.
+Sie verbinden sich mit dem entsprechenden Terminalserver und bekommen über das Terminalprogramm Ihren Bildschirm der Serversession angezeigt. Hier können Sie nun ganz normal byzz nxt starten. Wenn Sie eine terminalfähige PVS einsetzen, können Sie wie bei einem regulären PC, den Patienten via PVS in byzz nxt aufrufen.
 
 Für jede Terminalverbindung wird im Server eine Session mit eigenem Arbeitsspeicher erstellt. Die Terminalfähigkeit erlaubt es byzz nxt, mehr als einmal auf dem gleichen PC gestartet zu werden. Die einzelnen Sessions sind getrennt, so dass man normalerweise gar nicht mitbekommt wie viele Benutzer gerade mit dem Programm arbeiten.
 
