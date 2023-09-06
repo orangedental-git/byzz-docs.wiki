@@ -89,6 +89,11 @@ Not all of the versions listed here have been released. In addition to the major
   + The wording of the export option for converting 16 bit images has been adjusted. In previous versions, this option was not saved and had to be set explicitly each time, as this entailed a loss of important image information. This has been changed by popular user request.
   + The export option "Record parameters" could lead to an incorrect display of the exposure time - this has been fixed.
 * A rarely occurring error when moving measured values on images has been fixed.
+* Fixed an error that could cause entered letters to disappear in the patient list search field.
+* Fixed an error that caused the licensing of the "practice" module to be processed incorrectly.
+* VDDS:
+  + Rotated/mirrored images are now transferred accordingly.
+  + For patient transfers where the patient already exists in another practice, a corresponding selection dialog is now displayed.
 * Other minor bugs have been fixed.
 
 # 10.2.145
