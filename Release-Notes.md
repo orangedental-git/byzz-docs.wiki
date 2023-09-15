@@ -69,8 +69,8 @@ Not all of the versions listed here have been released. In addition to the major
     * The format of the creation date can now be selected.
     * The format of the date of birth can now be selected.
     * The specification `OPT` can now be selected alternatively for OPGs.
-  + Up to now, the currently loaded patient was always selected for the email dispatch, provided that an email address was stored for this patient. Instead of only this defined possibility, further options have been added. The following can now be selected.
-    * Currently loaded patient (corresponds to the previous behavior, but is now also selected if no email address is stored)
+  + Up to now, the currently loaded patient was always selected for the email dispatch, provided that an email address was stored for this patient. Instead of only this defined possibility, further options have been added. The following can now be selected:
+    * Currently loaded patient (corresponds to the previous behavior, but is now also selected if no email address is available)
     * Last selected partner
     * No preselection
   + In the Export dialog, the Export directories setting has been extended to include.
