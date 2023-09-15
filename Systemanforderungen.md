@@ -166,7 +166,7 @@ Common
 Bitte beachten Sie, dass wir einen ordnungsgemäßen Betrieb von byzz nxt auf einem Arbeitsplatz nur auf nativ installierten Microsoft Windows-Betriebssystemen gewährleisten können [Beispiele für nicht native Systeme: virtuelle Maschinen, Parallels, Virtualbox, Wine, Boot Camp, etc.].
 
 # Betriebssystem
-* **Wichtig:** byzz nxt kann nicht auf einem Betriebssystem installiert werden, auf dem nur Anwendungen aus dem Microsoft/Windows Store hinzugefügt werden können (z.B. [Windows 10 S](https://support.microsoft.com/de-de/windows/h%C3%A4ufig-gestellte-fragen-zu-windows-10-und-windows-11-im-s-modus-851057d6-1ee9-b9e5-c30b-93baebeebc85#WindowsVersion=Windows_10) welches beispielsweise auf dem Microsoft Surface Go eingesetzt wird).
+* **Wichtig:** byzz nxt kann nicht auf einem Betriebssystem installiert werden, auf dem nur Anwendungen aus dem Microsoft/Windows Store hinzugefügt werden können (z.B. [Windows 10 S](https://support.microsoft.com/de-de/windows/h%C3%A4ufig-gestellte-fragen-zu-windows-10-und-windows-11-im-s-modus-851057d6-1ee9-b9e5-c30b-93baebeebc85#WindowsVersion=Windows_10) welches auf dem Microsoft Surface Go eingesetzt wird).
 * Betriebssysteme müssen aktuell gepflegt sein (neueste veröffentlichte Patches/Updates). Weitere Informationen: https://docs.microsoft.com/de-de/windows/release-information/
 
 ## Netzwerk im Server- / Clientbetrieb
