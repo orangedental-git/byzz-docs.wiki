@@ -68,6 +68,10 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
     * Das Format des Erstellungsdatums kann jetzt ausgewählt werden.
     * Das Format des Geburtsdatums kann jetzt ausgewählt werden.
     * Die Angabe `OPT` kann jetzt alternativ für OPGs ausgewählt werden.
+  + Für den Email-Versand wurde bisher immer der aktuell geladene Patient ausgewählt, sofern bei diesem eine Email-Adresse hinterleg war. Anstatt nur dieser Möglichkeit wurden weitere Optionen hinzugefügt. Aus folgenden kann jetzt ausgewählt werden.
+    * Derzeitig geladener Patient (entspricht dem früheren Verhalten - wird jetzt allerdings auch ausgewählt, wenn keine Email-Adresse hinterlegt ist)
+    * Zuletzt ausgewählter Partner 
+    * Keine Vorauswahl
   + Im Export Dialog wurde die Einstellung Exportverzeichnisse erweitert um
     * Vor- und Nachname des Patienten.
     * Nach- und Vorname des Patienten.
