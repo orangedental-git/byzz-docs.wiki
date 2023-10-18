@@ -247,7 +247,7 @@ Lizenzierungen basieren nicht länger auf konkreten Geräten, sondern auf den er
 
 # 10.2.119
 * Geräteeinstellungen: Kameraschalter können jetzt Tastatur-Tasten emulieren.
-* Es wurde ein Programm (byzz.Clinic.Migrator) zum Migrieren von SQL Server Daten hinzugefügt.
+* Das Programm `byzz.Clinic.Migrator` zum Migrieren von SQL Server Daten hinzugefügt.
 * Migrator: Die Migration kann jetzt auch über `DICOMDIR` ausgeführt werden.
 * Ein Fehler in der patientenübergreifenden Suche wurde behoben.
 * Ein Fehler wurde behoben, durch den in der Historie manche Bilder nicht ermittelt werden konnten.
