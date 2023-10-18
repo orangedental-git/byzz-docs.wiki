@@ -247,7 +247,7 @@ Licensing is no longer based on specific devices, but on purchased modules. Devi
 
 # 10.2.119
 * Device settings: Camera switches can now emulate keyboard keys.
-* Added a program (byzz.Clinic.Migrator) to migrate SQL Server data.
+* The program `byzz.Clinic.Migrator` to migrate SQL Server data has been added.
 * Migrator: Migration can now be performed via `DICOMDIR`.
 * A bug in the cross-patient search has been fixed.
 * Fixed a bug where some images could not be determined in the history.
