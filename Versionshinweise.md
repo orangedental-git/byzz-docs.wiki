@@ -81,6 +81,9 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 * Globale Historie: Das über Rechtsklick auf selektierten Bildern erscheinende Popup-Menü enthält jetzt als ersten Punkt die Möglichkeit den zugehörigen Patienten zu öffnen.
 * EzRay Parameter werden jetzt auch ausgelesen, wenn das Gerät an einer anderen Arbeitsstation angeschlossen ist.
 * Weitere Oberflächenanpassungen
+  + Die Dokumenten-Ansicht wurde überarbeitet.
+  + Die Suche-Ansicht wurde überarbeitet.
+  + Die Serien-Ansicht wurde überarbeitet.
   + Die Oberfläche zur Eingabe der Patientendaten wurde überarbeitet.
   + Die Darstellung der letzten Patienten in der Werkzeugleiste wurde optimiert.
   + Rahmen wurden an vielen Stellen entfernt.
