@@ -81,6 +81,9 @@ Not all of the versions listed here have been released. In addition to the major
 * Global History: The popup menu that appears when right-clicking on selected images now includes the option to open the corresponding patient as the first item.
 * EzRay parameters are now read out even if the device is connected to another workstation.
 * Surface adjustments
+  + The document view has been revised.
+  + The search view has been revised.
+  + The series view has been revised.
   + The interface for entering patient data has been revised.
   + The display of the last patients in the toolbar has been optimized.
   + Frames have been removed in many places.
