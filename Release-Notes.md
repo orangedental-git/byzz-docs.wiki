@@ -8,9 +8,8 @@ Not all of the versions listed here have been released. In addition to the major
 <!-- commentstart -->
 # Major versions
 1. [11.0.0](#1100)
+1. [10.2.147](#102147)
 1. [10.2.146](#102146)
-1. [10.2.145](#102145)
-1. [10.2.142](#102142)
 1. [10.2.121](#102121)
 1. [10.2.118](#102118)
 1. [10.2.116](#102116)
@@ -91,6 +90,10 @@ Not all of the versions listed here have been released. In addition to the major
   + Frames have been removed in many places.
   + The icons of the toolbar of the main window have been slightly reduced in size.
 * Patient statics can now be exported in .csv format.
+* Other minor bugs have been fixed.
+
+# 10.2.147
+* A new device has been added: `XPectVision`.
 * Other minor bugs have been fixed.
 
 # 10.2.146
