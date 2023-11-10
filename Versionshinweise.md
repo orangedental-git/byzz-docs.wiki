@@ -47,7 +47,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
   + Patienten können jetzt als .zip exportiert werden.
 * Suche
   + Die Darstellung der Suche wurde überarbeitet.
-  + Die Liste der Besuche der einfachen Suche kann jetzt gefiltert werden.
+  + Die Liste der Besuche kann jetzt gefiltert werden.
 * Ein Fehler wurde behoben, durch den gelöschte Benutzer noch als Standard-Login genutzt werden konnten.
 * Bilder können jetzt per Drag & Drop auch aus dem `Control Center` in die eigenen Ansichten gezogen werden.
 * Röntgenkontrollbuch
