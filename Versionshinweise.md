@@ -45,6 +45,9 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
   + Ein Fehler wurde behoben, durch den bei der Eingabe in der Suche eingegebene Buchstaben verschwinden.
   + Die Patientenliste kann jetzt anstatt im .txt im .csv Format exportiert werden.
   + Patienten können jetzt als .zip exportiert werden.
+* Suche
+  + Die Darstellung der Suche wurde überarbeitet.
+  + Die Liste der Besuche der einfachen Suche kann jetzt gefiltert werden.
 * Ein Fehler wurde behoben, durch den gelöschte Benutzer noch als Standard-Login genutzt werden konnten.
 * Bilder können jetzt per Drag & Drop auch aus dem `Control Center` in die eigenen Ansichten gezogen werden.
 * Röntgenkontrollbuch
@@ -82,7 +85,6 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 * EzRay Parameter werden jetzt auch ausgelesen, wenn das Gerät an einer anderen Arbeitsstation angeschlossen ist.
 * Weitere Oberflächenanpassungen
   + Die Dokumenten-Ansicht wurde überarbeitet.
-  + Die Suche-Ansicht wurde überarbeitet.
   + Die Serien-Ansicht wurde überarbeitet.
   + Die Oberfläche zur Eingabe der Patientendaten wurde überarbeitet.
   + Die Darstellung der letzten Patienten in der Werkzeugleiste wurde optimiert.
