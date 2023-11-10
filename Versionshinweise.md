@@ -8,6 +8,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 <!-- commentstart -->
 # Hauptversionen
 1. [11.0.0](#1100)
+1. [10.2.147](#102147)
 1. [10.2.146](#102146)
 1. [10.2.145](#102145)
 1. [10.2.142](#102142)
@@ -92,6 +93,10 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
   + Die Icons der Werkzeugleiste des Hauptfensters wurden etwas verkleinert.
   + Der Login-Dialog wurde überarbeitet.
 * Die Patientenstatistik kann jetzt im .csv Format exportiert werden.
+* Weitere kleinere Fehler wurden behoben.
+
+# 10.2.147
+* Es wurde ein neues Gerät hinzugefügt: `XPectVision`.
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.146
