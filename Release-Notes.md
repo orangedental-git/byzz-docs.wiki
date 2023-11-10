@@ -45,6 +45,9 @@ Not all of the versions listed here have been released. In addition to the major
   + Fixed a bug where letters entered in the search disappear when typing.
   + The patient list can now be exported in .csv instead of .txt.
   + Patients can now be pxported as .zip.
+* Search
+  + The search display has been revised.
+  + The list of visits can now be filtered.
 * Fixed a bug where deleted users could still be used as the default login.
 * Images can now be dragged and dropped from the `Control Center` into custom views.
 * X-ray control book
@@ -82,7 +85,6 @@ Not all of the versions listed here have been released. In addition to the major
 * EzRay parameters are now read out even if the device is connected to another workstation.
 * Surface adjustments
   + The document view has been revised.
-  + The search view has been revised.
   + The series view has been revised.
   + The interface for entering patient data has been revised.
   + The display of the last patients in the toolbar has been optimized.
