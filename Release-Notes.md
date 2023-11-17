@@ -93,7 +93,7 @@ Not all of the versions listed here have been released. In addition to the major
 * Other minor bugs have been fixed.
 
 # 10.2.147
-* A new device has been added: `XPectVision`.
+* A new device has been added: `Xpect Vision`.
 * Other minor bugs have been fixed.
 
 # 10.2.146
