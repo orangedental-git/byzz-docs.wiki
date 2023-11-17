@@ -95,7 +95,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.147
-* Es wurde ein neues Gerät hinzugefügt: `XPectVision`.
+* Es wurde ein neues Gerät hinzugefügt: `Xpect Vision`.
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.146
