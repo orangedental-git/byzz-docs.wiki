@@ -93,7 +93,8 @@ Not all of the versions listed here have been released. In addition to the major
 * Other minor bugs have been fixed.
 
 # 10.2.147
-* A new device has been added: `Xpect Vision`.
+* A new device has been added: `x-on vision`.
+* Export: When generating file names with custom patterns, the option $t (location or type of image) is now used if an empty text results (e.g. for the case $t, if the title is empty).
 * Other minor bugs have been fixed.
 
 # 10.2.146
