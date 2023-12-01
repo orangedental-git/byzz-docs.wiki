@@ -95,7 +95,8 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.147
-* Es wurde ein neues Gerät hinzugefügt: `Xpect Vision`.
+* Ein neues Gerät wurde hinzugefügt: `x-on vision`.
+* Export: Beim Erzeugen von Dateinamen mit benutzerdefinierten Mustern wird jetzt die Option $t (Ort oder Typ des Bildes) verwendet, wenn sich ein leerer Text ergibt (z.B. für den Fall $t, wenn der Titel leer ist).
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.146
@@ -119,7 +120,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 # 10.2.144
 * Aktualisierungen der Datenbank während des Setups und im `Server Konfigurator` sollten jetzt deutlich seltener in Timeouts reinrennen.
 * Bestimmte, durch Patches ersetzte Dateien, wurden beim nächsten Update nicht korrekt ersetzt – dieser Fehler wurde behoben.
-* Es wurde ein neues Gerät hinzugefügt: `Rayscan`.
+* Ein neues Gerät wurde hinzugefügt: `Rayscan`.
 * Es wurde ein Fehler behoben, durch den Röntgeneinrichtungen in den Bildeigenschaften nicht angezeigt wurden, wenn diese einer anderen Arbeitsstation zugeordnet sind.
 * Der Import von DICOM-Bildern mit falscher Signatur ist jetzt möglich.
 * Gelöschte Bilder werden jetzt über VDDS als DELETED übertragen.
