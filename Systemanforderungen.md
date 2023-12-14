@@ -2,7 +2,7 @@
 1. [Systemanforderungen für Version 11.0.0](#systemanforderungen-für-version-1100)
 1. [Systemanforderungen ältere Versionen](#systemanforderungen-für-ältere-versionen)
 1. [Allgemeine Anforderungen und Hinweise](#allgemeine-anforderungen-und-hinweise)
-1. [Voraussetzungen für Klinik Installationen](#voraussetzungen-für-klinik-installationen)
+1. [Voraussetzungen für Installationen in Kliniken](#voraussetzungen-für-installationen-in-kliniken)
 
 <!--
 ===============================================================================
@@ -209,7 +209,7 @@ Sollten extreme Verzögerungen beim Betrieb von byzz nxt und den Zusatzprogramme
 Clinic
 ===============================================================================
 -->
-# Voraussetzungen für Klinik Installationen
+# Voraussetzungen für Installationen in Kliniken
 
 ## Betriebssystem
 [Microsoft Windows Server 2019](https://de.wikipedia.org/wiki/Windows_Server_2019) oder höher

@@ -1,8 +1,8 @@
 # Table of contents
 1. [System requirements for version 11.0.0](#system-requirements-for-version-1100)
 1. [System requirements for older versions](#system-requirements-for-older-versions)
-1. [General-Requirements-and-Notes](#general-requirements-and-notes)
-1. [Requirements-for-clinic-installations](#requirements-for-clinic-installations)
+1. [General requirements and notes](#general-requirements-and-notes)
+1. [Requirements for clinic installations](#requirements-for-clinic-installations)
 
 <!--
 ===============================================================================
