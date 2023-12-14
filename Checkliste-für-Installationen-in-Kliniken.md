@@ -17,5 +17,5 @@ Administratoren müssen entweder vor Ort oder telefonisch erreichbar sein **(Tel
 
 ## Sonstiges
 * Alle installierten Betriebssysteme müssen aktuell gepflegt sein (neueste veröffentlichte Patches/Updates).
-* Die [Systemanforderungen](Systemanforderungen) für byzz clinic wurden zur Kenntnis genommen und sind am Tag der Installation erfüllt.
+* Die [Systemanforderungen](Systemanforderungen) für byzz wurden zur Kenntnis genommen und sind am Tag der Installation erfüllt.
 * Bei Upgrade einer vorhandenen byzz Version die Klinik darüber informieren, dass am Tag der Installation keine Röntgenaufnahmen möglich sind.
