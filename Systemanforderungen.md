@@ -19,7 +19,7 @@ VERSION 11.1.0
 * 8 GB Arbeitsspeicher
 * Dual Core CPU
 * `DirectX 11.1` Grafikkarte mit `2 GB`
-  * **AMD:** [Radeon R300 Serie](https://de.wikipedia.org/wiki/AMD-Radeon-R300-Serie) und höher
+  * **AMD:** [Radeon R300 Serie](https://de.wikipedia.org/wiki/AMD-Radeon-R300-Serie) oder höher
   * **NVIDIA:** [GeForce 900 Serie](https://de.wikipedia.org/wiki/Nvidia-GeForce-900-Serie) oder höher
   * **Intel:** [Skylake Mikroarchitektur](https://de.wikipedia.org/wiki/Intel-Skylake-Mikroarchitektur) oder höher (siehe auch [Intel-Core-i-Serie](https://de.wikipedia.org/wiki/Intel-Core-i-Serie))
 * Bildschirmauflösung: 1280x1024
@@ -53,7 +53,7 @@ VERSION 10.2.142
 * 2 GB freier Speicherplatz auf der Festplatte
 * Dual Core CPU
 * `DirectX 10` Grafikkarte mit 512 MB
-* **ATI/AMD:** Ab Radeon HD 4650 und höher
+* **ATI/AMD:** Ab Radeon HD 4650 oder höher
 * **NVIDIA:** ab 8000er Serie (ab 8400 GS), 9000er Serie (ab 9400 GT), oder höhere Serien
 * Bildschirmauflösung: 1280x720
 
@@ -94,7 +94,7 @@ VERSION 10.2.121
 * 2 GB freier Speicherplatz auf der Festplatte
 * Dual Core CPU
 * `DirectX 10` Grafikkarte mit 512 MB
-* **ATI/AMD:** Ab Radeon HD 4650 und höher
+* **ATI/AMD:** Ab Radeon HD 4650 oder höher
 * **NVIDIA:** ab 8000er Serie (ab 8400 GS), 9000er Serie (ab 9400 GT), oder höhere Serien
 * Bildschirmauflösung: 1280x720
 
@@ -140,7 +140,7 @@ VERSION 10.2.89
 * 2 GB freier Speicherplatz auf der Festplatte
 * Dual Core CPU
 * `DirectX 10` Grafikkarte mit 512 MB
-* **ATI/AMD:** Ab Radeon HD 4650 und höher
+* **ATI/AMD:** Ab Radeon HD 4650 oder höher
 * **NVIDIA:** ab 8000er Serie (ab 8400 GS), 9000er Serie (ab 9400 GT), oder höhere Serien
 * Bildschirmauflösung: 1280x720
 
