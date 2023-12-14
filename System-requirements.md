@@ -2,8 +2,14 @@
 1. [System requirements for version 11.0.0](#system-requirements-for-version-1100)
 1. [System requirements for older versions](#system-requirements-for-older-versions)
 1. [General-Requirements-and-Notes](#general-requirements-and-notes)
+1. [Requirements-for-clinic-installations](#requirements-for-clinic-installations)
 
-# System requirements for version 11.0.0
+<!--
+===============================================================================
+VERSION 11.1.0
+===============================================================================
+-->
+# System requirements for version 11.1.0
 
 ## Operating system:
 * Desktop operating system: **[Windows 10](https://en.wikipedia.org/wiki/Windows_10) (64 bit only), [11](https://en.wikipedia.org/wiki/Windows_11)**
@@ -12,9 +18,10 @@
 ## Minimum Requirements:
 * 8 GB of RAM
 * Dual Core CPU
-* `DirectX 11` graphics card with `2 GB`
-* **AMD:** from [Radeon HD 7000 series](https://en.wikipedia.org/wiki/Radeon_HD_7000_series) and higher
-* **NVIDIA:** from [GeForce 600 series](https://en.wikipedia.org/wiki/GeForce_600_series) or higher
+* `DirectX 11.1` graphics card with `2 GB`
+  * **AMD:** [Radeon R300 series](https://en.wikipedia.org/wiki/Radeon_300_series) or higher
+  * **NVIDIA:** [GeForce 900 series](https://en.wikipedia.org/wiki/GeForce_900_series) or higher
+  * **Intel:** [Skylake microrchitecture](https://en.wikipedia.org/wiki/Skylake_(microarchitecture)) or higher
 * Screen resolution: 1280x1024
 * Client installation: 2 GB free hard disk space
 * Client-Server installation: 500 GB of free disk space (depends on the size of the byzz nxt package purchased, the number of patients, and the type of data). If the patient data is outsourced to another storage system (e.g. [NAS](https://en.wikipedia.org/wiki/Network-attached_storage)), the server requires a minimum of 4 GB of free disk space.
@@ -22,7 +29,7 @@
 ## Recommended equipment:
 * 16 GB RAM or more
 * Quad Core CPU or better
-* `DirectX 11.1` graphics card with 4 GB or more
+* `DirectX 11.2` graphics card with 4 GB or more
 * Screen resolution: 1920x1080 (Full-HD) or more
 * SSD hard disk
 
@@ -196,3 +203,18 @@ You connect to the corresponding terminal server and your server session screen 
 For each terminal connection, a session with its own memory is created in the server. The terminal capability allows byzz nxt to be started more than once on the same PC. The individual sessions are separated, so that one normally does not notice how many users are currently working with the program.
 
 If there are extreme delays in the operation of byzz nxt and the additional programs, the main memory or the core number of the processors of the server may be too small.
+
+<!--
+===============================================================================
+Clinic
+===============================================================================
+-->
+# Requirements for clinic installations
+
+## Operating system
+[Microsoft Windows Server 2019](https://en.wikipedia.org/wiki/Windows_Server_2019) or higher
+
+## Database
+If Microsoft SQL is to be used instead of the supplied PostgreSQL:
+
+[Microsoft SQL Server 2019](https://en.wikipedia.org/wiki/Microsoft_SQL_Server) or higher
