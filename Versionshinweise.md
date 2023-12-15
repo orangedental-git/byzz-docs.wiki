@@ -95,6 +95,9 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.147
+* Migrator: Die Migration kann jetzt auch über PACS ausgeführt werden.
+* byzz Constancy: Konstanzbilder werden jetzt schneller geladen.
+* VDDS: In den Optionen kann jetzt angegeben werden, dass die übergebene Praxis-nummer ignoriert werden soll (nur möglich, wenn genau eine Praxis vorhanden ist).
 * Ein neues Gerät wurde hinzugefügt: `x-on vision`.
 * Export: Beim Erzeugen von Dateinamen mit benutzerdefinierten Mustern wird jetzt die Option $t (Ort oder Typ des Bildes) verwendet, wenn sich ein leerer Text ergibt (z.B. für den Fall $t, wenn der Titel leer ist).
 * Weitere kleinere Fehler wurden behoben.
