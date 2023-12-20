@@ -5,7 +5,7 @@ Not all of the versions listed here have been released. In addition to the major
 ## from 10.2.89 or older to a newer version:
 * Please note that maintenance tasks from `byzz Maintenance` will no longer work after an update! Therefore you have to create them again via the configurator.
 
-<!-- commentstart -->
+<!-- ignoreareastart -->
 # Major versions
 1. [11.0.0](#1100)
 1. [10.2.147](#102147)
@@ -21,7 +21,7 @@ Not all of the versions listed here have been released. In addition to the major
 1. [10.2.78](#10278)
 1. [10.2.65](#10265)
 1. [10.2.41](#10241)
-<!-- commentend -->
+<!-- ignoreareaend -->
 
 # 11.0.0
 `Change of client-server communication`

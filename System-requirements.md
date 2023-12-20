@@ -1,8 +1,10 @@
+<!-- ignoreareastart -->
 # Table of contents
 1. [System requirements as of version 11.0.0](#system-requirements-as-of-version-1100)
 1. [System requirements for older versions](#system-requirements-for-older-versions)
 1. [General requirements and notes](#general-requirements-and-notes)
 1. [Requirements for clinic installations](#requirements-for-clinic-installations)
+<!-- ignoreareaend -->
 
 <!--
 ===============================================================================
@@ -174,7 +176,7 @@ Please note that we can only guarantee proper operation of byzz nxt on a worksta
 
 # Operating system
 * **Important:** byzz nxt cannot be installed on an operating system where only applications from the Microsoft/Windows Store can be added (e.g. [Windows 10 S](https://support.microsoft.com/en-us/windows/windows-10-and-windows-11-in-s-mode-faq-851057d6-1ee9-b9e5-c30b-93baebeebc85) which is used on the Microsoft Surface Go for example).
-* Operating systems must be currently maintained (latest released patches/updates). More information: https://learn.microsoft.com/en-us/windows/release-health//
+* Operating systems must be currently maintained (latest released patches/updates). More information: [https://learn.microsoft.com/en-us/windows/release-health/](https://learn.microsoft.com/en-us/windows/release-health/).
 
 ## Network in server / client operation.
 1 GBit or higher.

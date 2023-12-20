@@ -5,7 +5,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 ## von 10.2.89 oder älter auf eine neuere Version:
 * Beachten Sie bitte, dass Wartungsaufgaben von `byzz Maintenance` nach einem Update nicht länger funktionieren! Sie müssen diese daher über den Konfigurator neu anlegen.
 
-<!-- commentstart -->
+<!-- ignoreareastart -->
 # Hauptversionen
 1. [11.0.0](#1100)
 1. [10.2.147](#102147)
@@ -22,7 +22,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 1. [10.2.78](#10278)
 1. [10.2.65](#10265)
 1. [10.2.41](#10241)
-<!-- commentend -->
+<!-- ignoreareaend -->
 
 # 11.0.0
 `Änderung der Client-Server-Kommunikation`

@@ -1,8 +1,10 @@
+<!-- ignoreareastart -->
 # Inhaltsverzeichnis
 1. [Systemanforderungen ab Version 11.0.0](#systemanforderungen-ab-version-1100)
 1. [Systemanforderungen ältere Versionen](#systemanforderungen-für-ältere-versionen)
 1. [Allgemeine Anforderungen und Hinweise](#allgemeine-anforderungen-und-hinweise)
 1. [Voraussetzungen für Installationen in Kliniken](#voraussetzungen-für-installationen-in-kliniken)
+<!-- ignoreareaend -->
 
 <!--
 ===============================================================================
@@ -174,7 +176,7 @@ Bitte beachten Sie, dass wir einen ordnungsgemäßen Betrieb von byzz nxt auf ei
 
 # Betriebssystem
 * **Wichtig:** byzz nxt kann nicht auf einem Betriebssystem installiert werden, auf dem nur Anwendungen aus dem Microsoft/Windows Store hinzugefügt werden können (z.B. [Windows 10 S](https://support.microsoft.com/de-de/windows/h%C3%A4ufig-gestellte-fragen-zu-windows-10-und-windows-11-im-s-modus-851057d6-1ee9-b9e5-c30b-93baebeebc85#WindowsVersion=Windows_10) welches auf dem Microsoft Surface Go eingesetzt wird).
-* Betriebssysteme müssen aktuell gepflegt sein (neueste veröffentlichte Patches/Updates). Weitere Informationen: https://docs.microsoft.com/de-de/windows/release-information/
+* Betriebssysteme müssen aktuell gepflegt sein (neueste veröffentlichte Patches/Updates). Weitere Informationen: [https://docs.microsoft.com/de-de/windows/release-information/](https://docs.microsoft.com/de-de/windows/release-information/.)
 
 ## Netzwerk im Server- / Clientbetrieb
 1 GBit oder höher.
