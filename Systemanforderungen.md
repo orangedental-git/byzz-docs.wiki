@@ -1,5 +1,5 @@
 # Inhaltsverzeichnis
-1. [Systemanforderungen für Version 11.0.0](#systemanforderungen-für-version-1100)
+1. [Systemanforderungen ab Version 11.0.0](#systemanforderungen-ab-version-1100)
 1. [Systemanforderungen ältere Versionen](#systemanforderungen-für-ältere-versionen)
 1. [Allgemeine Anforderungen und Hinweise](#allgemeine-anforderungen-und-hinweise)
 1. [Voraussetzungen für Installationen in Kliniken](#voraussetzungen-für-installationen-in-kliniken)
@@ -9,7 +9,7 @@
 VERSION 11.1.0
 ===============================================================================
 -->
-# Systemanforderungen für Version 11.1.0
+# Systemanforderungen ab Version 11.0.0
 
 ## Betriebssystem:
 * Desktop-Betriebssytem: **[Windows 10](https://de.wikipedia.org/wiki/Microsoft_Windows_10) (nur 64 Bit), [11](https://de.wikipedia.org/wiki/Microsoft_Windows_11)**
