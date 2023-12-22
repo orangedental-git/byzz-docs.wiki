@@ -14,9 +14,6 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 1. [10.2.121](#102121)
 1. [10.2.118](#102118)
 1. [10.2.116](#102116)
-1. [10.2.104](#102104)
-1. [10.2.103](#102103)
-1. [10.2.102](#102102)
 1. [10.2.89](#10289)
 1. [10.2.87](#10287)
 1. [10.2.78](#10278)
@@ -42,7 +39,6 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 * Patientenliste
   + Die Darstellung der Patientenliste wurde überarbeitet.
   + Konstanz- und Testpatienten können jetzt (über die 3 Punkte auf der rechten Seite der Suchleiste) gesondert angezeigt werden. Administratoren erhalten außerdem weitere Optionen bezüglich gelöschter Patienten.
-  + Ein Fehler wurde behoben, durch den bei der Eingabe in der Suche eingegebene Buchstaben verschwinden.
   + Die Patientenliste kann jetzt anstatt im .txt im .csv Format exportiert werden.
   + Patienten können jetzt als .zip exportiert werden.
 * Suche
@@ -86,6 +82,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 * Weitere Oberflächenanpassungen
   + Die Dokumenten-Ansicht wurde überarbeitet.
   + Die Serien-Ansicht wurde überarbeitet.
+  + Die Modell-Ansicht wurde überarbeitet.
   + Die Oberfläche zur Eingabe der Patientendaten wurde überarbeitet.
   + Die Darstellung der letzten Patienten in der Werkzeugleiste wurde optimiert.
   + Rahmen wurden an vielen Stellen entfernt.

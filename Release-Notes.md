@@ -13,9 +13,6 @@ Not all of the versions listed here have been released. In addition to the major
 1. [10.2.121](#102121)
 1. [10.2.118](#102118)
 1. [10.2.116](#102116)
-1. [10.2.104](#102104)
-1. [10.2.103](#102103)
-1. [10.2.102](#102102)
 1. [10.2.89](#10289)
 1. [10.2.87](#10287)
 1. [10.2.78](#10278)
@@ -41,7 +38,6 @@ Not all of the versions listed here have been released. In addition to the major
 * Patient list
   + The display of the patient list has been revised.
   + Constant and test patients can now be displayed separately (using the 3 dots on the right side of the search bar). Administrators also get more options regarding deleted patients.
-  + Fixed a bug where letters entered in the search disappear when typing.
   + The patient list can now be exported in .csv instead of .txt.
   + Patients can now be pxported as .zip.
 * Search
@@ -85,6 +81,7 @@ Not all of the versions listed here have been released. In addition to the major
 * Surface adjustments
   + The document view has been revised.
   + The series view has been revised.
+  + The model data view has been revised.
   + The interface for entering patient data has been revised.
   + The display of the last patients in the toolbar has been optimized.
   + Frames have been removed in many places.
