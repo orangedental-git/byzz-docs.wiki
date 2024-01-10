@@ -20,7 +20,7 @@ VERSION 11.0.0
 **Hinweise**
 * Bitte beachten Sie, dass wir einen ordnungsgemäßen Betrieb von byzz nxt auf einem Arbeitsplatz nur auf nativ installierten Microsoft Windows-Betriebssystemen gewährleisten können [Beispiele für nicht native Systeme: virtuelle Maschinen, Parallels, Virtualbox, Wine, Boot Camp, etc.].
 * byzz nxt kann nicht auf einem Betriebssystem installiert werden, auf dem nur Anwendungen aus dem Microsoft/Windows Store hinzugefügt werden können (z.B. [Windows 10 S](https://support.microsoft.com/de-de/windows/h%C3%A4ufig-gestellte-fragen-zu-windows-10-und-windows-11-im-s-modus-851057d6-1ee9-b9e5-c30b-93baebeebc85#WindowsVersion=Windows_10) welches auf dem Microsoft Surface Go eingesetzt wird).
-* Betriebssysteme müssen aktuell gepflegt sein (neueste veröffentlichte Patches/Updates). Weitere Informationen: [https://docs.microsoft.com/de-de/windows/release-information/](https://docs.microsoft.com/de-de/windows/release-information/.)
+* Betriebssysteme sollten weitestgehend aktuell gepflegt sein (neueste veröffentlichte Patches/Updates). Weitere Informationen: [https://docs.microsoft.com/de-de/windows/release-information/](https://docs.microsoft.com/de-de/windows/release-information/.)
 
 ## Minimalanforderungen
 * 8 GB Arbeitsspeicher
