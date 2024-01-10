@@ -13,11 +13,16 @@ VERSION 11.0.0
 -->
 # Systemanforderungen ab Version 11.0.0
 
-## Betriebssystem:
+## Betriebssystem
 * Desktop-Betriebssystem: [Windows 10](https://de.wikipedia.org/wiki/Microsoft_Windows_10) (nur 64 Bit), [11](https://de.wikipedia.org/wiki/Microsoft_Windows_11)
 * Server-Betriebssystem: [Windows 2016](https://de.wikipedia.org/wiki/Windows_Server_2016), [2019](https://de.wikipedia.org/wiki/Windows_Server_2019), [2022](https://de.wikipedia.org/wiki/Windows_Server_2022)
 
-## Minimalanforderungen:
+**Hinweise**
+* Bitte beachten Sie, dass wir einen ordnungsgemäßen Betrieb von byzz nxt auf einem Arbeitsplatz nur auf nativ installierten Microsoft Windows-Betriebssystemen gewährleisten können [Beispiele für nicht native Systeme: virtuelle Maschinen, Parallels, Virtualbox, Wine, Boot Camp, etc.].
+* byzz nxt kann nicht auf einem Betriebssystem installiert werden, auf dem nur Anwendungen aus dem Microsoft/Windows Store hinzugefügt werden können (z.B. [Windows 10 S](https://support.microsoft.com/de-de/windows/h%C3%A4ufig-gestellte-fragen-zu-windows-10-und-windows-11-im-s-modus-851057d6-1ee9-b9e5-c30b-93baebeebc85#WindowsVersion=Windows_10) welches auf dem Microsoft Surface Go eingesetzt wird).
+* Betriebssysteme müssen aktuell gepflegt sein (neueste veröffentlichte Patches/Updates). Weitere Informationen: [https://docs.microsoft.com/de-de/windows/release-information/](https://docs.microsoft.com/de-de/windows/release-information/.)
+
+## Minimalanforderungen
 * 8 GB Arbeitsspeicher
 * Dual Core CPU
 * `DirectX 11.1` Grafikkarte mit `2 GB`
@@ -28,7 +33,7 @@ VERSION 11.0.0
 * Client-Installation: 2 GB freier Speicherplatz auf der Festplatte
 * Client-Server-Installation: 500 GB freier Speicherplatz auf der Festplatte (hängt von dem Umfang des erworbenen byzz Pakets, der Anzahl der Patienten und der Art der Daten ab). Werden die Patienten-Daten auf einem anderen Speichersystem (z.B. [NAS](https://de.wikipedia.org/wiki/Network_Attached_Storage)) ausgelagert, benötigt der Server ein Minimum von 4 GB freien Speicherplatz auf der Festplatte
 
-## Empfohlene Ausstattung:
+## Empfohlene Ausstattung
 * 16 GB Arbeitsspeicher oder mehr
 * Quad Core CPU oder besser
 * `DirectX 11.2` Grafikkarte mit 4 GB oder mehr
@@ -45,12 +50,12 @@ VERSION 10.2.142
 <details>
 <summary>Systemanforderungen ab 10.2.142</summary>
 
-## Betriebssystem:
+## Betriebssystem
 * Desktop-Betriebssytem: **Windows 8.1, 10, 11** (32 und 64 Bit) – Bitte beachten: unter 64 Bit sind `nicht` alle Hardwareansteuerungen möglich.
 * Server-Betriebssystem: **Windows Server 2012, 2016, 2019, 2022**
 
-## Minimalanforderungen:
-### Client:
+## Minimalanforderungen
+### Client
 * 4 GB Arbeitsspeicher
 * 2 GB freier Speicherplatz auf der Festplatte
 * Dual Core CPU
@@ -59,19 +64,19 @@ VERSION 10.2.142
 * **NVIDIA:** ab 8000er Serie (ab 8400 GS), 9000er Serie (ab 9400 GT), oder höhere Serien
 * Bildschirmauflösung: 1280x720
 
-### Server:
+### Server
 * 4 GB Arbeitsspeicher
 * 500 GB freier Speicherplatz auf der Festplatte (hängt ab von dem Umfang des erworbenen byzz nxt Pakets, der Anzahl der Patienten und der Art der Daten). Werden die Patienten-Daten auf einem anderen Speichersystem (z.B. NAS) ausgelagert, benötigt der Server ein Minimum von 4 GB freien Speicherplatz auf der Festplatte.
 * Dual Core CPU
 
-## Empfohlene Ausstattung:
-### Client:
+## Empfohlene Ausstattung
+### Client
 * Quad Core CPU oder besser
 * `DirectX 11` Grafikkarte mit 2 GB oder mehr
 * Bildschirmauflösung: 1920x1080 (Full-HD)
 * SSD Festplatte
 
-### Server:
+### Server
 * Quad Core CPU oder besser
 * SSD Festplatte
 * Image-Server (NAS) optional möglich
@@ -86,12 +91,12 @@ VERSION 10.2.121
 <details>
 <summary>Systemanforderungen ab 10.2.121</summary>
 
-## Betriebssystem:
+## Betriebssystem
 * Desktop-Betriebssytem: **Windows 8.1, 10** (32 und 64 Bit) – Bitte beachten: unter 64 Bit sind `nicht` alle Hardwareansteuerungen möglich.
 * Server-Betriebssystem: **Windows Server 2012, 2016, 2019**
 
-## Minimalanforderungen:
-### Client:
+## Minimalanforderungen
+### Client
 * 4 GB Arbeitsspeicher
 * 2 GB freier Speicherplatz auf der Festplatte
 * Dual Core CPU
@@ -100,19 +105,19 @@ VERSION 10.2.121
 * **NVIDIA:** ab 8000er Serie (ab 8400 GS), 9000er Serie (ab 9400 GT), oder höhere Serien
 * Bildschirmauflösung: 1280x720
 
-### Server:
+### Server
 * 4 GB Arbeitsspeicher
 * 500 GB freier Speicherplatz auf der Festplatte (hängt ab von dem Umfang des erworbenen byzz nxt Pakets, der Anzahl der Patienten und der Art der Daten). Werden die Patienten-Daten auf einem anderen Speichersystem (z.B. NAS) ausgelagert, benötigt der Server ein Minimum von 4 GB freien Speicherplatz auf der Festplatte.
 * Dual Core CPU
 
-## Empfohlene Ausstattung:
-### Client:
+## Empfohlene Ausstattung
+### Client
 * Quad Core CPU oder besser
 * `DirectX 11` Grafikkarte mit 2 GB oder mehr
 * Bildschirmauflösung: 1920x1080 (Full-HD)
 * SSD Festplatte
 
-### Server:
+### Server
 * Quad Core CPU oder besser
 * SSD Festplatte
 * Image-Server (NAS) optional möglich
@@ -127,7 +132,7 @@ VERSION 10.2.89
 <details>
 <summary>Systemanforderungen ab 10.2.89</summary>
 
-## Betriebssystem:
+## Betriebssystem
 * Desktop-Betriebssytem: **Windows 7 Service Pack 1, 8.1, 10** (32 und 64 Bit) – Bitte beachten: unter 64 Bit sind `nicht` alle Hardwareansteuerungen möglich.
 * Server-Betriebssystem: **Windows Server 2008 R2, 2012, 2016**
 
@@ -136,8 +141,8 @@ VERSION 10.2.89
   + AMD-Prozessor „Bristol Ridge“ der siebten Generation (oder neuer)
   + Qualcomm-Prozessor „8996“ oder eine neuere Generation
 
-## Minimalanforderungen:
-### Client:
+## Minimalanforderungen
+### Client
 * 4 GB Arbeitsspeicher
 * 2 GB freier Speicherplatz auf der Festplatte
 * Dual Core CPU
@@ -146,19 +151,19 @@ VERSION 10.2.89
 * **NVIDIA:** ab 8000er Serie (ab 8400 GS), 9000er Serie (ab 9400 GT), oder höhere Serien
 * Bildschirmauflösung: 1280x720
 
-### Server:
+### Server
 * 4 GB Arbeitsspeicher
 * 500 GB freier Speicherplatz auf der Festplatte (hängt ab von dem Umfang des erworbenen byzz nxt Pakets, der Anzahl der Patienten und der Art der Daten). Werden die Patienten-Daten auf einem anderen Speichersystem (z.B. NAS) ausgelagert, benötigt der Server ein Minimum von 4 GB freien Speicherplatz auf der Festplatte.
 * Dual Core CPU
 
-## Empfohlene Ausstattung:
-### Client:
+## Empfohlene Ausstattung
+### Client
 * Quad Core CPU oder besser
 * `DirectX 11` Grafikkarte mit 2 GB oder mehr
 * Bildschirmauflösung: 1920x1080 (Full-HD)
 * SSD Festplatte
 
-### Server:
+### Server
 * Quad Core CPU oder besser
 * SSD Festplatte
 * Image-Server (NAS) optional möglich
@@ -172,34 +177,29 @@ Common
 ===============================================================================
 -->
 # Allgemeine Anforderungen und Hinweise
-Bitte beachten Sie, dass wir einen ordnungsgemäßen Betrieb von byzz nxt auf einem Arbeitsplatz nur auf nativ installierten Microsoft Windows-Betriebssystemen gewährleisten können [Beispiele für nicht native Systeme: virtuelle Maschinen, Parallels, Virtualbox, Wine, Boot Camp, etc.].
-
-## Betriebssystem
-* **Wichtig:** byzz nxt kann nicht auf einem Betriebssystem installiert werden, auf dem nur Anwendungen aus dem Microsoft/Windows Store hinzugefügt werden können (z.B. [Windows 10 S](https://support.microsoft.com/de-de/windows/h%C3%A4ufig-gestellte-fragen-zu-windows-10-und-windows-11-im-s-modus-851057d6-1ee9-b9e5-c30b-93baebeebc85#WindowsVersion=Windows_10) welches auf dem Microsoft Surface Go eingesetzt wird).
-* Betriebssysteme müssen aktuell gepflegt sein (neueste veröffentlichte Patches/Updates). Weitere Informationen: [https://docs.microsoft.com/de-de/windows/release-information/](https://docs.microsoft.com/de-de/windows/release-information/.)
 
 ## Netzwerk im Server- / Clientbetrieb
 1 GBit oder höher.
 
-## Drucker:
+## Drucker
 byzz nxt unterstützt alle Microsoft Windows kompatiblen Drucker und DICOM-Drucker.
 
 ## Anforderungen Terminalserver
 Wird geplant byzz nxt auf einem Terminalserver zu betreiben, müssen für den Betrieb zusätzlich folgende
 Anforderungen erfüllt sein:
 
-### Voraussetzungen Server:
+### Voraussetzungen Server
 - Genügend Arbeitsspeicher für die mögliche Anzahl an Sessions (gleichzeitig verbundene PCs).
 - Terminalserver-Rolle installiert und auch genügende Anzahl an möglichen Usern lizenziert (ACHTUNG! Hohe Kosten).
 - Freigaben und Erreichbarkeit im Netzwerk der Praxis vorhanden.
 - byzz nxt als Einzelplatzversion (Client + Server) installiert und genügend Benutzer lizenziert (sinnig ist die gleiche Anzahl wie die beim Terminalserver gekauften Sessions).
 - Wird eine terminalfähige PVS eingesetzt, muss kontrolliert werden, ob die Zugriffs-Berechtigungen auf die VDDS_MMI.ini im Windows-Verzeichnis des Terminalservers auch für den Remotedesktop-Betrieb richtig gesetzt sind.
 
-### Voraussetzungen Client:
+### Voraussetzungen Client
 - Terminalprogramm installiert, z.B. Remotedesktop-Verbindung (Standard bei Windows-Systemen).
 - Zugang zum Netzwerk der Praxis und ausreichende Berechtigungen des angemeldeten Benutzers.
 
-### Ablauf einer Terminalsitzung:
+### Ablauf einer Terminalsitzung
 Sie verbinden sich mit dem entsprechenden Terminalserver und bekommen über das Terminalprogramm Ihren Bildschirm der Serversession angezeigt. Hier können Sie nun ganz normal byzz nxt starten. Wenn Sie eine terminalfähige PVS einsetzen, können Sie wie bei einem regulären PC, den Patienten via PVS in byzz nxt aufrufen.
 
 Für jede Terminalverbindung wird im Server eine Session mit eigenem Arbeitsspeicher erstellt. Die Terminalfähigkeit erlaubt es byzz nxt, mehr als einmal auf dem gleichen PC gestartet zu werden. Die einzelnen Sessions sind getrennt, so dass man normalerweise gar nicht mitbekommt wie viele Benutzer gerade mit dem Programm arbeiten.
