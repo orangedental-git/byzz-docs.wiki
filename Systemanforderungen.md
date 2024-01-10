@@ -14,7 +14,7 @@ VERSION 11.0.0
 # Systemanforderungen ab Version 11.0.0
 
 ## Betriebssystem:
-* Desktop-Betriebssytem: [Windows 10](https://de.wikipedia.org/wiki/Microsoft_Windows_10) (nur 64 Bit), [11](https://de.wikipedia.org/wiki/Microsoft_Windows_11)
+* Desktop-Betriebssystem: [Windows 10](https://de.wikipedia.org/wiki/Microsoft_Windows_10) (nur 64 Bit), [11](https://de.wikipedia.org/wiki/Microsoft_Windows_11)
 * Server-Betriebssystem: [Windows 2016](https://de.wikipedia.org/wiki/Windows_Server_2016), [2019](https://de.wikipedia.org/wiki/Windows_Server_2019), [2022](https://de.wikipedia.org/wiki/Windows_Server_2022)
 
 ## Minimalanforderungen:
