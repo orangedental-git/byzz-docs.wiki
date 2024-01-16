@@ -3,7 +3,9 @@
 1. [Systemanforderungen ab Version 11.0.0](#systemanforderungen-ab-version-1100)
 1. [Systemanforderungen ältere Versionen](#systemanforderungen-für-ältere-versionen)
 1. [Allgemeine Anforderungen und Hinweise](#allgemeine-anforderungen-und-hinweise)
+1. [Anforderungen Terminalserver](#anforderungen-terminalserver)
 1. [Voraussetzungen für Installationen in Kliniken](#voraussetzungen-für-installationen-in-kliniken)
+1. [Allgemeine Hinweise für Systemadministratoren](#allgemeine-hinweise-für-systemadministratoren)
 <!-- ignoreareaend -->
 
 <!--
@@ -18,7 +20,7 @@ VERSION 11.0.0
 * Server-Betriebssystem: [Windows 2016](https://de.wikipedia.org/wiki/Windows_Server_2016), [2019](https://de.wikipedia.org/wiki/Windows_Server_2019), [2022](https://de.wikipedia.org/wiki/Windows_Server_2022)
 
 **Hinweise**
-* Bitte beachten Sie, dass wir einen ordnungsgemäßen Betrieb von byzz nxt auf einem Arbeitsplatz nur auf nativ installierten Microsoft Windows-Betriebssystemen gewährleisten können [Beispiele für nicht native Systeme: virtuelle Maschinen, Parallels, Virtualbox, Wine, Boot Camp, etc.].
+* Bitte beachten Sie, dass wir einen ordnungsgemäßen Betrieb von byzz nxt nur auf nativ installierten Microsoft Windows-Betriebssystemen gewährleisten können [Beispiele für nicht native Systeme: virtuelle Maschinen, Parallels, Virtualbox, Wine, Boot Camp, etc.].
 * byzz nxt kann nicht auf einem Betriebssystem installiert werden, auf dem nur Anwendungen aus dem Microsoft/Windows Store hinzugefügt werden können (z.B. [Windows 10 S](https://support.microsoft.com/de-de/windows/h%C3%A4ufig-gestellte-fragen-zu-windows-10-und-windows-11-im-s-modus-851057d6-1ee9-b9e5-c30b-93baebeebc85#WindowsVersion=Windows_10) welches auf dem Microsoft Surface Go eingesetzt wird).
 * Betriebssysteme sollten weitestgehend aktuell gepflegt sein (neueste veröffentlichte Patches/Updates). Weitere Informationen: [https://docs.microsoft.com/de-de/windows/release-information/](https://docs.microsoft.com/de-de/windows/release-information/.)
 
@@ -184,22 +186,27 @@ Common
 ## Drucker
 byzz nxt unterstützt alle Microsoft Windows kompatiblen Drucker und DICOM-Drucker.
 
-## Anforderungen Terminalserver
+<!--
+===============================================================================
+Terminalserver
+===============================================================================
+-->
+# Anforderungen Terminalserver
 Wird geplant byzz nxt auf einem Terminalserver zu betreiben, müssen für den Betrieb zusätzlich folgende
 Anforderungen erfüllt sein:
 
-### Voraussetzungen Server
-- Genügend Arbeitsspeicher für die mögliche Anzahl an Sessions (gleichzeitig verbundene PCs).
-- Terminalserver-Rolle installiert und auch genügende Anzahl an möglichen Usern lizenziert (ACHTUNG! Hohe Kosten).
-- Freigaben und Erreichbarkeit im Netzwerk der Praxis vorhanden.
-- byzz nxt als Einzelplatzversion (Client + Server) installiert und genügend Benutzer lizenziert (sinnig ist die gleiche Anzahl wie die beim Terminalserver gekauften Sessions).
-- Wird eine terminalfähige PVS eingesetzt, muss kontrolliert werden, ob die Zugriffs-Berechtigungen auf die VDDS_MMI.ini im Windows-Verzeichnis des Terminalservers auch für den Remotedesktop-Betrieb richtig gesetzt sind.
+## Voraussetzungen Server
+* Genügend Arbeitsspeicher für die mögliche Anzahl an Sessions (gleichzeitig verbundene PCs).
+* Terminalserver-Rolle installiert und auch genügende Anzahl an möglichen Usern lizenziert (ACHTUNG! Möglicherweise hohe Kosten).
+* Freigaben und Erreichbarkeit im Netzwerk der Praxis vorhanden.
+* byzz nxt als Einzelplatzversion (Client + Server) installiert und genügend Benutzer lizenziert (sinnig ist die gleiche Anzahl wie die beim Terminalserver gekauften Sessions).
+* Wird eine terminalfähige PVS eingesetzt, muss kontrolliert werden, ob die Zugriffs-Berechtigungen auf die VDDS_MMI.ini im Windows-Verzeichnis des Terminalservers auch für den Remotedesktop-Betrieb richtig gesetzt sind.
 
-### Voraussetzungen Client
-- Terminalprogramm installiert, z.B. Remotedesktop-Verbindung (Standard bei Windows-Systemen).
-- Zugang zum Netzwerk der Praxis und ausreichende Berechtigungen des angemeldeten Benutzers.
+## Voraussetzungen Client
+* Terminalprogramm installiert, z.B. Remotedesktop-Verbindung (Standard bei Windows-Systemen).
+* Zugang zum Netzwerk der Praxis und ausreichende Berechtigungen des angemeldeten Benutzers.
 
-### Ablauf einer Terminalsitzung
+## Ablauf einer Terminalsitzung
 Sie verbinden sich mit dem entsprechenden Terminalserver und bekommen über das Terminalprogramm Ihren Bildschirm der Serversession angezeigt. Hier können Sie nun ganz normal byzz nxt starten. Wenn Sie eine terminalfähige PVS einsetzen, können Sie wie bei einem regulären PC, den Patienten via PVS in byzz nxt aufrufen.
 
 Für jede Terminalverbindung wird im Server eine Session mit eigenem Arbeitsspeicher erstellt. Die Terminalfähigkeit erlaubt es byzz nxt, mehr als einmal auf dem gleichen PC gestartet zu werden. Die einzelnen Sessions sind getrennt, so dass man normalerweise gar nicht mitbekommt wie viele Benutzer gerade mit dem Programm arbeiten.
@@ -220,3 +227,19 @@ Clinic
 Falls statt der mitgelieferten PostgreSQL Microsoft SQL verwendet werden soll:
 
 [Microsoft SQL Server 2019](https://de.wikipedia.org/wiki/Microsoft_SQL_Server#SQL_Server_2019) oder höher
+
+<!--
+===============================================================================
+Allgemeine Hinweise für Systemadministratoren
+===============================================================================
+-->
+# Allgemeine Hinweise für Systemadministratoren
+Anti-Viren Programme können manchmal sehr agressiv vorgehen. Es kann daher leider nicht immer ausgeschlossen werden, dass sogar Dateien der Datenbank oder des Programmes nicht doch einmal in Quarantäne verschoben werden. Weiterhin kann, je nach Virenscanner, auch die Performance beeinträchtigt sein. Wir empfehlen daher folgende Verzeichnisse mit Ausnahmen zu versehen:
+* **C:\Program Files\byzz nxt**  
+Enthält die Programdateien von byzz
+* **C:\Program Files\PostgreSQL\15\bin**  
+Enthält alle ausführbaren Dateien der Postgres Datenbank
+* **C:\PostgresDB\15\Data**  
+Enthält die Datenbank Dateien der Postgres Datenbank (nur für die Installationsart Client + Server relevant).
+
+Beachten sie bitte, dass es sich hierbei um die Standardpfade handelt und sie diese gegebenenfalls für ihr System anpassen müssen.

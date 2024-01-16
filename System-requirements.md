@@ -3,7 +3,9 @@
 1. [System requirements as of version 11.0.0](#system-requirements-as-of-version-1100)
 1. [System requirements for older versions](#system-requirements-for-older-versions)
 1. [General requirements and notes](#general-requirements-and-notes)
+1. [Terminal server requirements](#terminal-server-requirements)
 1. [Requirements for clinic installations](#requirements-for-clinic-installations)
+1. [General information for system administrators](#general-information-for-system-administrators)
 <!-- ignoreareaend -->
 
 <!--
@@ -18,7 +20,7 @@ VERSION 11.0.0
 * Server operating system: **[Windows 2016](https://en.wikipedia.org/wiki/Windows_Server_2016), [2019](https://en.wikipedia.org/wiki/Windows_Server_2019), [2022](https://en.wikipedia.org/wiki/Windows_Server_2022)**
 
 **Notes**
-* Please note that we can only guarantee proper operation of byzz nxt on a workstation on natively installed Microsoft Windows operating systems [examples of non-native systems: virtual machines, Parallels, Virtualbox, Wine, Boot Camp, etc.].
+* Please note that we can only guarantee proper operation of byzz nxt on natively installed Microsoft Windows operating systems (examples of non-native systems: virtual machines, Parallels, Virtualbox, Wine, Boot Camp, etc.).
 * byzz nxt cannot be installed on an operating system where only applications from the Microsoft/Windows Store can be added (e.g. [Windows 10 S](https://support.microsoft.com/en-us/windows/windows-10-and-windows-11-in-s-mode-faq-851057d6-1ee9-b9e5-c30b-93baebeebc85) which is used on the Microsoft Surface Go for example).
 * Operating system should be kept up to date as far as possible (latest released patches/updates). More information: [https://learn.microsoft.com/en-us/windows/release-health/](https://learn.microsoft.com/en-us/windows/release-health/).
 
@@ -184,22 +186,27 @@ Common
 ## Printers
 byzz nxt supports all Microsoft Windows compatible printers and DICOM printers.
 
-## Terminal server requirements
+<!--
+===============================================================================
+Terminal server
+===============================================================================
+-->
+# Terminal server requirements
 If you plan to run byzz nxt on a terminal server, the following additional requirements must be met for operation
 requirements must be met for operation:
 
-### Server requirements
+## Server requirements
 - Sufficient memory for the possible number of sessions (PCs connected simultaneously).
 - Terminal server role installed and also sufficient number of possible users licensed (CAUTION! High costs).
 - Shares and accessibility in the network of the practice available.
 - byzz nxt installed as a single-user version (client + server) and sufficient users licensed (it makes sense to have the same number of sessions as purchased from the terminal server).
 - If a terminal-capable PVS is used, it must be checked whether the access permissions to the VDDS_MMI.ini in the Windows directory of the terminal server are also set correctly for remote desktop operation.
 
-### Prerequisites client
+## Prerequisites client
 - Terminal program installed, e.g. Remote Desktop Connection (standard for Windows systems).
 - Access to the network of the practice and sufficient authorizations of the logged-in user.
 
-### Procedure for a terminal session
+## Procedure for a terminal session
 You connect to the corresponding terminal server and your server session screen is displayed via the terminal program. Here you can now start byzz nxt as normal. If you are using a terminal-capable PVS, you can call the patient via PVS in byzz nxt just as you would with a regular PC.
 
 For each terminal connection, a session with its own memory is created in the server. The terminal capability allows byzz nxt to be started more than once on the same PC. The individual sessions are separated, so that one normally does not notice how many users are currently working with the program.
@@ -220,3 +227,19 @@ Clinic
 If Microsoft SQL is to be used instead of the supplied PostgreSQL:
 
 [Microsoft SQL Server 2019](https://en.wikipedia.org/wiki/Microsoft_SQL_Server) or higher
+
+<!--
+===============================================================================
+General information for system administrators
+===============================================================================
+-->
+# General information for system administrators
+Anti-virus programs can sometimes be very aggressive. Unfortunately, it can therefore not always be ruled out that even files of the database or the program are not moved to quarantine. Furthermore, depending on the virus scanner, performance may also be impaired. We therefore recommend adding exceptions to the following directories
+* **C:\Program Files\byzz nxt**  
+Contains the program files from byzz
+* **C:\Program Files\PostgreSQL\15\bin**  
+Contains all executable files of the Postgres database
+* **C:\PostgresDB\15\Data**  
+Contains the database files of the Postgres database (only relevant for the installation type Client + Server).
+
+Please note that these are the default paths and you may have to adapt them for your system.
