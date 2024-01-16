@@ -234,12 +234,25 @@ Allgemeine Hinweise für Systemadministratoren
 ===============================================================================
 -->
 # Allgemeine Hinweise für Systemadministratoren
-Anti-Viren Programme können manchmal sehr agressiv vorgehen. Es kann daher leider nicht immer ausgeschlossen werden, dass sogar Dateien der Datenbank oder des Programmes nicht doch einmal in Quarantäne verschoben werden. Weiterhin kann, je nach Virenscanner, auch die Performance beeinträchtigt sein. Wir empfehlen daher folgende Verzeichnisse mit Ausnahmen zu versehen:
-* **C:\Program Files\byzz nxt**  
-Enthält die Programdateien von byzz
-* **C:\Program Files\PostgreSQL\15\bin**  
-Enthält alle ausführbaren Dateien der Postgres Datenbank
-* **C:\PostgresDB\15\Data**  
-Enthält die Datenbank Dateien der Postgres Datenbank (nur für die Installationsart Client + Server relevant).
+Anti-Viren Programme können manchmal sehr agressiv vorgehen. Es kann daher leider nicht immer ausgeschlossen werden, dass sogar Dateien der Datenbank oder des Programmes nicht doch einmal in Quarantäne verschoben werden. Weiterhin kann, je nach Virenscanner, auch die Performance beeinträchtigt sein.
+
+## Ausnahmen
+Wir empfehlen nach Bedarf folgende Verzeichnisse mit Ausnahmen zu versehen:
+
+| Verzeichnis | Inhalt | Client | Server
+| - | - | :-: | :-: |
+| **C:\Program Files\byzz nxt** | Programdateien von byzz | x |  |
+| **C:\Program Files\PostgreSQL\15\bin** | Programdateien von Postgres |  | x |
+| **C:\PostgresDB\15\Data** | Enthält die Datenbank Dateien von Postgres |  | x |
+| **C:\byzznxtData** | Dokumente und Bilder von byzz |  | x |
 
 Beachten sie bitte, dass es sich hierbei um die Standardpfade handelt und sie diese gegebenenfalls für ihr System anpassen müssen.
+
+## Datensicherung
+
+Mit byzz Maintenance können sie Datensicherungen aller relevanten byzz Daten vornehmen. Falls sie Sicherungen selber vornehmen wollen gehören die beiden letztgenannten Verzeichnisse der oberen Tabelle in den Sicherungsprozess:
+
+| Verzeichnis | Inhalt |
+| - | - |
+| **C:\PostgresDB\15\Data** | Enthält die Datenbank Dateien von Postgres. Diese enthalten ihrerseits u.a. alle Patientendaten, Informationen zu allen Dokumenten (Bilder) und deren Zuordnungen, Informationen zu den Ansichten, etc...  |
+| **C:\byzznxtData** | Dokumente und Bilder von byzz. Auch Thumbnails werden hier gespeichert (werden neu erzeugt, wenn nicht vorhanden). |

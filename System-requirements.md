@@ -234,12 +234,24 @@ General information for system administrators
 ===============================================================================
 -->
 # General information for system administrators
-Anti-virus programs can sometimes be very aggressive. Unfortunately, it can therefore not always be ruled out that even files of the database or the program are not moved to quarantine. Furthermore, depending on the virus scanner, performance may also be impaired. We therefore recommend adding exceptions to the following directories
-* **C:\Program Files\byzz nxt**  
-Contains the program files from byzz
-* **C:\Program Files\PostgreSQL\15\bin**  
-Contains all executable files of the Postgres database
-* **C:\PostgresDB\15\Data**  
-Contains the database files of the Postgres database (only relevant for the installation type Client + Server).
+Anti-virus programs can sometimes be very aggressive. Unfortunately, it can therefore not always be ruled out that even files of the database or the program are not moved to quarantine. Furthermore, depending on the virus scanner, performance may also be impaired.
+
+## Exceptions
+We recommend adding exceptions to the following directories
+
+| Folder | Content | Client | Server
+| - | - | :-: | :-: |
+| **C:\Program Files\byzz nxt** | Program files of byzz | x |  |
+| **C:\Program Files\PostgreSQL\15\bin** | Program files of Postgres |  | x |
+| **C:\PostgresDB\15\Data** | Database files of Postgres |  | x |
+| **C:\byzznxtData** | Documents and images of byzz |  | x |
 
 Please note that these are the default paths and you may have to adapt them for your system.
+
+## Data backup
+With byzz Maintenance you can make backups of all relevant byzz data. If you want to make backups yourself, the last two directories in the table above belong in the backup process:
+
+| Directory | Contents |
+| - | - |
+| **C:\PostgresDB\15\Data** | Database files of Postgres. These in turn contain, among other things, all patient data, information on all documents (images) and their assignments, information on the views, etc...  |
+**C:\byzznxtData** | Documents and images of byzz. Thumbnails are also saved here (are newly created if not available). |
