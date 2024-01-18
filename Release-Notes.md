@@ -56,7 +56,9 @@ Not all of the versions listed here have been released. In addition to the major
 * Migration duration could differ between log output and result display - this has been fixed.
 * Mouse-over tooltip now includes resolution for camera images.
 * External programs: The position of the global object switches can now be determined (in front of or behind the object switches).
-* Import: Multiple directories with CBCT series can now be imported via drag & drop.
+* Import
+  * Multiple directories with CBCT series can now be imported via drag & drop.
+  * It is now possible to import from zip files. Nested files (zip files in zip files) and contained subdirectories are not taken into account.
 * Documents can now also be imported in the document view via the menu.
 * Recording orders
   + It is now possible to specify from when the order is valid.
