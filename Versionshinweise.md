@@ -59,7 +59,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 * Externe Programme: Die Position der globalen Schalter kann jetzt bestimmt werden (vor oder hinter den Objektschaltern).
 * Import
   * Es können jetzt mehrere Verzeichnisse mit DVT-Serien per Drag & Drop importiert werden.
-  * Es kann jetzt aus zip-Dateien importiert werden. Geschachtelte Dateien (zip Dateien in zip Dateien) sowie enthaltene Unterverzeichnisse werden nicht beachtet.
+  * Es kann jetzt aus zip-Dateien importiert werden. Geschachtelte Dateien (zip Dateien in zip Dateien) sowie enthaltene Unterverzeichnisse werden nicht beachtet. Falls die zip Datei mit einem Passwort versehen ist, kann dieses entsprechend angegeben werden.
 * Dokumente können jetzt auch in der Dokumentenansicht über das Menü importiert werden.
 * Aufnahmeaufträge
   + Es kann jetzt angegeben werden, ab wann der Auftrag gültig ist.

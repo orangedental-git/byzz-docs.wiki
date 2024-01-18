@@ -58,7 +58,7 @@ Not all of the versions listed here have been released. In addition to the major
 * External programs: The position of the global object switches can now be determined (in front of or behind the object switches).
 * Import
   * Multiple directories with CBCT series can now be imported via drag & drop.
-  * It is now possible to import from zip files. Nested files (zip files in zip files) and contained subdirectories are not taken into account.
+  * It is now possible to import from zip files. Nested files (zip files in zip files) and contained subdirectories are not taken into account. If the zip file is provided with a password, this can be entered accordingly.
 * Documents can now also be imported in the document view via the menu.
 * Recording orders
   + It is now possible to specify from when the order is valid.
