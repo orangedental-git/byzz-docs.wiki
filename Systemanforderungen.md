@@ -241,8 +241,8 @@ Wir empfehlen nach Bedarf folgende Verzeichnisse mit Ausnahmen zu versehen:
 
 | Verzeichnis | Inhalt | Client | Server
 | - | - | :-: | :-: |
-| **C:\Program Files\byzz nxt** | Programdateien von byzz | x |  |
-| **C:\Program Files\PostgreSQL\15\bin** | Programdateien von Postgres |  | x |
+| **C:\Program Files\byzz nxt** | Programmdateien von byzz | x |  |
+| **C:\Program Files\PostgreSQL\15\bin** | Programmdateien von Postgres |  | x |
 | **C:\PostgresDB\15\Data** | Enthält die Datenbank Dateien von Postgres |  | x |
 | **C:\byzznxtData** | Dokumente und Bilder von byzz |  | x |
 
@@ -250,7 +250,7 @@ Beachten sie bitte, dass es sich hierbei um die Standardpfade handelt und sie di
 
 ## Datensicherung
 
-Mit byzz Maintenance können sie Datensicherungen aller relevanten byzz Daten vornehmen. Falls sie Sicherungen selber vornehmen wollen gehören die beiden letztgenannten Verzeichnisse der oberen Tabelle in den Sicherungsprozess:
+Mit byzz Maintenance können sie Datensicherungen aller relevanten byzz Daten vornehmen. Falls sie Sicherungen selber vornehmen wollen, gehören die beiden letztgenannten Verzeichnisse der oberen Tabelle in den Sicherungsprozess:
 
 | Verzeichnis | Inhalt |
 | - | - |
