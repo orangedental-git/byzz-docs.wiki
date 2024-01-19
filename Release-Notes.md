@@ -96,7 +96,7 @@ Not all of the versions listed here have been released. In addition to the major
 * byzz Constancy: Constancy images are now loaded faster.
 * VDDS: In the options, you can now specify that the transferred practice number should be ignored (only possible if exactly one practice exists).
 * A new device has been added: `x-on vision`.
-* Export: When generating file names with custom patterns, the option $t (location or type of image) is now used if an empty text results (e.g. for the case $t, if the title is empty).
+* Export: When generating file names with custom patterns, the option $P (location or type of image) is now used if an empty text results (e.g. for the case $T, if the title is empty).
 * Fixed a problem in the export dialog that caused too much memory to be used for very large images.
 * Other minor bugs have been fixed.
 
