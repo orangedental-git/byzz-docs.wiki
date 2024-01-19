@@ -23,7 +23,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 
 # 11.0.0
 `Änderung der Client-Server-Kommunikation`
-* Es wurde eine grundlegende Überarbeitung der Kommunikation zwischen Clients und Server vorgenommen. Diese erfolgt jetzt über https.
+* Es wurde eine grundlegende Überarbeitung der Kommunikation zwischen Clients und Server vorgenommen. Diese erfolgt jetzt über http.
 * `Server Konfigurator`
   + Lizenzierungen können jetzt auch hier vorgenommen werden.
   + Clients werden jetzt auch korrekt angezeigt, wenn deren Hauptfenster nicht sichtbar ist.

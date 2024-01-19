@@ -22,7 +22,7 @@ Not all of the versions listed here have been released. In addition to the major
 
 # 11.0.0
 `Change of client-server communication`
-* A fundamental revision of the communication between clients and server has been made. This is now done via https.
+* A fundamental revision of the communication between clients and server has been made. This is now done via http.
 * `Server Configurator`
   + Licensing can now also be done here.
   + Clients are now displayed correctly even if their main window is not visible.
