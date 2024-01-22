@@ -241,6 +241,7 @@ Wir empfehlen nach Bedarf folgende Verzeichnisse mit Ausnahmen zu versehen:
 
 | Verzeichnis | Inhalt | Client | Server
 | - | - | :-: | :-: |
+| **C:\ProgramData\byzz nxt** | Lokale Einstellungen und Logdateien von byzz | x | x |
 | **C:\Program Files\byzz nxt** | Programmdateien von byzz | x |  |
 | **C:\Program Files\PostgreSQL\15\bin** | Programmdateien von Postgres |  | x |
 | **C:\PostgresDB\15\Data** | Enthält die Datenbank Dateien von Postgres |  | x |
