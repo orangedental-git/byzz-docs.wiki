@@ -1,9 +1,14 @@
+
 # Allgemeine Hinweise
 Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Hauptversionen wurden zahlreiche Zwischenversionen erstellt, die ebenso die Versionsnnummer erhöht haben.
 
 # Besondere Hinweise für Aktualisierungen
 ## von 10.2.89 oder älter auf eine neuere Version:
 * Beachten Sie bitte, dass Wartungsaufgaben von `byzz Maintenance` nach einem Update nicht länger funktionieren! Sie müssen diese daher über den Konfigurator neu anlegen.
+
+## von 10.x.x auf 11.x.x:
+Bei einigen Einstellungen musste die Speicherart geändert werden, sie müssen diese daher einmalig neu setzen:
+* Standard-Login
 
 <!-- ignoreareastart -->
 # Hauptversionen
@@ -29,38 +34,21 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
   + Clients werden jetzt auch korrekt angezeigt, wenn deren Hauptfenster nicht sichtbar ist.
   + Patch-Vorgänge werden jetzt über den Reiter "Aktualisierung" vorgenommen.
   + In den Datenbankeinstellungen können jetzt auch neue Datenbanken angelegt werden.
-* Ansichten können jetzt über Icons am unteren Bildschirmrand neben der üblichen freien Ansicht sowohl in Listen- als auch in Rasterdarstellung umgeschaltet werden.
 * Bildansicht
   + Die Icons können jetzt über das Systemmenü kleiner angezeigt werden.
   + Ein neues Werkzeug wurde hinzugefügt: `EzOrtho`.
   + Ein neues Werkzeug wurde hinzugefügt: Export. Hierdurch kann das dargestellte Bild sofort exportiert werden.
   + Ein neues Werkzeug wurde hinzugefügt: Linie. Hierdurch kann eine einfache Linie gezeichnet werden. Weiterhin kann diese während der Erstellung durch Halten der Umschalten-Taste in 90° Schritten ausgerichtet werden.
   + Ein neues Werkzeug wurde hinzugefügt: Drucken in PDF. Hierdurch wird in den Druckereinstellungen der Standard-PDF-Drucker ausgewählt.
-* Patientenliste
-  + Die Darstellung der Patientenliste wurde überarbeitet.
-  + Konstanz- und Testpatienten können jetzt (über die 3 Punkte auf der rechten Seite der Suchleiste) gesondert angezeigt werden. Administratoren erhalten außerdem weitere Optionen bezüglich gelöschter Patienten.
-  + Die Patientenliste kann jetzt anstatt im .txt im .csv Format exportiert werden.
-  + Patienten können jetzt als .zip exportiert werden.
-* Suche
-  + Die Darstellung der Suche wurde überarbeitet.
-  + Die Liste der Besuche kann jetzt gefiltert werden.
-* Ein Fehler wurde behoben, durch den gelöschte Benutzer noch als Standard-Login genutzt werden konnten.
-* Bilder können jetzt per Drag & Drop auch aus dem `Control Center` in die eigenen Ansichten gezogen werden.
 * Röntgenkontrollbuch
   + Die Liste kann jetzt auch nach dem Behandler sortiert werden.
   + Das Feld "Beschreibung" kann jetzt optional angezeigt werden.
   + Über einen doppelten Rechtsklick kann jetzt das selektierte Bild geöffnet werden.
-  + Testpatienten (sofern diese als solche explizit markiert sind) können jetzt ausgeblendet werden.
+  + Testpatienten (sofern diese explizit als solche markiert sind) können jetzt ausgeblendet werden.
   + Gelöschte Elemente können auf Wunsch eingeblendet werden.
-* In den Patientendaten kann das Bild jetzt auch per Drag & Drop eingefügt werden.
-* Stichwörter können jetzt auch aus den Bildparametern heraus angepasst werden (Stichwörter öffnen - Button an der Unterseite des Fensters).
-* Die Dauer der Migration konnte sich zwischen der Log-Ausgabe und der Ergebnis-Darstellung unterscheiden - dies wurde behoben.
-* Der Mouse-Over-Tooltip enthält jetzt bei Kamerabildern auch die Auflösung.
-* Externe Programme: Die Position der globalen Schalter kann jetzt bestimmt werden (vor oder hinter den Objektschaltern).
 * Import
-  * Es können jetzt mehrere Verzeichnisse mit DVT-Serien per Drag & Drop importiert werden.
-  * Es kann jetzt aus zip-Dateien importiert werden. Geschachtelte Dateien (zip Dateien in zip Dateien) sowie enthaltene Unterverzeichnisse werden nicht beachtet. Falls die zip Datei mit einem Passwort versehen ist, kann dieses entsprechend angegeben werden.
-* Dokumente können jetzt auch in der Dokumentenansicht über das Menü importiert werden.
+  + Es können jetzt mehrere Verzeichnisse mit DVT-Serien per Drag & Drop importiert werden.
+  + Es kann jetzt aus zip-Dateien importiert werden. Geschachtelte Dateien (zip Dateien in zip Dateien) sowie enthaltene Unterverzeichnisse werden nicht beachtet. Falls die zip Datei mit einem Passwort versehen ist, kann dieses entsprechend angegeben werden.
 * Aufnahmeaufträge
   + Es kann jetzt angegeben werden, ab wann der Auftrag gültig ist.
   + Es kann jetzt angegeben werden, dass auch andere Arbeitsstationen informiert werden.
@@ -77,20 +65,45 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
     * Vor- und Nachname des Patienten.
     * Nach- und Vorname des Patienten.
     * kein Unterverzeichnis - hierbei wird bei einzelnen Dateien kein Unterverzeichnis angelegt. Elemente mit mehreren Dateien (wie Modelldaten, DVTs) werden nach wie vor in Unterverzeichnisse exportiert.
-* Setup: Server Installationen können jetzt auch ohne Angabe einer Datenbank vorgenommen werden.
-* In den allgemeinen Einstellungen kann jetzt unter "Beim Öffnen des Patienten" festgelegt werden, welche Bildansichten sichtbar sein sollen. Hierdurch können nicht benötigte Schaltflächen der Seiten- und Werkzeugleiste sowie des Menüs ausgeblendet werden.
-* Globale Historie: Das über Rechtsklick auf selektierten Bildern erscheinende Popup-Menü enthält jetzt als ersten Punkt die Möglichkeit den zugehörigen Patienten zu öffnen.
-* EzRay Parameter werden jetzt auch ausgelesen, wenn das Gerät an einer anderen Arbeitsstation angeschlossen ist.
+* Einstellungen
+  + Allgemein: Unter "Beim Öffnen des Patienten" kann jetzt festgelegt werden, welche Bildansichten sichtbar sein sollen. Hierdurch können nicht benötigte Schaltflächen der Seiten- und Werkzeugleiste sowie des Menüs ausgeblendet werden.
+  + pa-on: Statt der Standardansicht (PA-Befund) kann hier festgelegt werden, dass bei einer Befundübergabe immer auf die 01-Ansicht angezeigt werden soll.
+* Folgende Ansichten und Dialoge wurden überarbeitet
+  + Dokumente
+  + Serien
+  + Suche
+  + Modelldaten
+  + Patientenliste
+  + Patientendaten
+  + Login
+  + LiveVideo
+  + Katalog
 * Weitere Oberflächenanpassungen
-  + Die Dokumenten-Ansicht wurde überarbeitet.
-  + Die Serien-Ansicht wurde überarbeitet.
-  + Die Modell-Ansicht wurde überarbeitet.
-  + Die Oberfläche zur Eingabe der Patientendaten wurde überarbeitet.
   + Die Darstellung der letzten Patienten in der Werkzeugleiste wurde optimiert.
   + Rahmen wurden an vielen Stellen entfernt.
   + Die Icons der Werkzeugleiste des Hauptfensters wurden etwas verkleinert.
-  + Der Login-Dialog wurde überarbeitet.
-* Die Patientenstatistik kann jetzt im .csv Format exportiert werden.
+  + Patientenliste
+    * Konstanz- und Testpatienten können jetzt (über die 3 Punkte auf der rechten Seite der Suchleiste) gesondert angezeigt werden. Administratoren erhalten außerdem weitere Optionen bezüglich gelöschter Patienten.
+    * Die Liste kann jetzt anstatt im .txt im .csv Format exportiert werden.
+  + Ansichten können jetzt über Icons am unteren Bildschirmrand neben der üblichen freien Ansicht sowohl in Listen- als auch in Rasterdarstellung umgeschaltet werden.
+* Weitere Importmöglichkeiten
+  + Dokumente können jetzt auch in der Dokumentenansicht über das Menü importiert werden.
+  + In den Patientendaten kann das Bild jetzt auch per Drag & Drop eingefügt werden.
+* Weitere Exportmöglichkeiten
+  + Patienten können jetzt als .zip exportiert werden.
+  + Die Patientenstatistik kann jetzt im .csv Format exportiert werden.
+* Migration
+  + Die Dauer der Migration konnte sich zwischen der Log-Ausgabe und der Ergebnis-Darstellung unterscheiden - dies wurde behoben.
+  + Nach erfolgreicher Migration wird die .mdb Datei umbenannt.
+* Stichwörter können jetzt auch aus den Bildparametern heraus angepasst werden (Stichwörter öffnen - Button an der Unterseite des Fensters).
+* Der Mouse-Over-Tooltip enthält jetzt bei Kamerabildern auch die Auflösung.
+* Externe Programme: Die Position der globalen Schalter kann jetzt bestimmt werden (vor oder hinter den Objektschaltern).
+* Die Liste der Besuche in der Suche-Ansicht kann jetzt gefiltert werden.
+* Ein Fehler wurde behoben, durch den gelöschte Benutzer noch als Standard-Login genutzt werden konnten.
+* Globale Historie: Das über Rechtsklick auf selektierten Bildern erscheinende Popup-Menü enthält jetzt als ersten Punkt die Möglichkeit den zugehörigen Patienten zu öffnen.
+* EzRay Parameter werden jetzt auch ausgelesen, wenn das Gerät an einer anderen Arbeitsstation angeschlossen ist.
+* Bilder können jetzt per Drag & Drop auch aus dem `Control Center` in die eigenen Ansichten gezogen werden.
+* Setup: Server Installationen können jetzt auch ohne Angabe einer Datenbank vorgenommen werden.
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.147

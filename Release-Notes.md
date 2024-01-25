@@ -28,38 +28,21 @@ Not all of the versions listed here have been released. In addition to the major
   + Clients are now displayed correctly even if their main window is not visible.
   + Patch operations are now done via the "Update" tab.
   + New databases can now be created in the database settings.
-* Views can now be switched to both list and grid view via icons at the bottom of the screen in addition to the usual free view.
 * Image view
   + Icons can now be displayed smaller via the system menu.
   + A new tool has been added: `EzOrtho`.
   + A new tool has been added: Export. This allows the displayed image to be exported immediately.
   + A new tool has been added: Line. This allows a simple line to be drawn. Furthermore, this can be aligned in 90° steps during creation by holding the Shift key.
   + A new tool has been added: Print to PDF. This selects the default PDF printer in the printer settings.
-* Patient list
-  + The display of the patient list has been revised.
-  + Constant and test patients can now be displayed separately (using the 3 dots on the right side of the search bar). Administrators also get more options regarding deleted patients.
-  + The patient list can now be exported in .csv instead of .txt.
-  + Patients can now be pxported as .zip.
-* Search
-  + The search display has been revised.
-  + The list of visits can now be filtered.
-* Fixed a bug where deleted users could still be used as the default login.
-* Images can now be dragged and dropped from the `Control Center` into custom views.
 * X-ray control book
   + The list can now also be sorted by the practitioner.
   + The "Description" field can now be displayed optionally.
   + A double right click can now be used to open the selected image.
   + Test patients (if explicitly marked as such) can now be hidden.
   + Deleted elements can be shown if desired.
-* In the patient data, the image can now also be inserted via drag & drop.
-* Keywords can now also be adjusted from the image parameters (open keywords - button at the bottom of the window).
-* Migration duration could differ between log output and result display - this has been fixed.
-* Mouse-over tooltip now includes resolution for camera images.
-* External programs: The position of the global object switches can now be determined (in front of or behind the object switches).
 * Import
-  * Multiple directories with CBCT series can now be imported via drag & drop.
-  * It is now possible to import from zip files. Nested files (zip files in zip files) and contained subdirectories are not taken into account. If the zip file is provided with a password, this can be entered accordingly.
-* Documents can now also be imported in the document view via the menu.
+  + Multiple directories with CBCT series can now be imported via drag & drop.
+  + It is now possible to import from zip files. Nested files (zip files in zip files) and contained subdirectories are not taken into account. If the zip file is provided with a password, this can be entered accordingly.
 * Recording orders
   + It is now possible to specify from when the order is valid.
   + It can now be specified that other workstations are also informed.
@@ -76,19 +59,45 @@ Not all of the versions listed here have been released. In addition to the major
     * First and last name of the patient.
     * Last and first name of the patient.
     * no subdirectory - no subdirectory is created for single files. Elements with multiple files (like model data, CBCTs) are still exported to subdirectories.
-* Setup: Server installations can now be made without specifying a database.
-* In the general settings, under "When opening the patient", it is now possible to specify which image views should be visible. This allows to hide unneeded buttons of the sidebar, toolbar and menu.
-* Global History: The popup menu that appears when right-clicking on selected images now includes the option to open the corresponding patient as the first item.
-* EzRay parameters are now read out even if the device is connected to another workstation.
-* Surface adjustments
-  + The document view has been revised.
-  + The series view has been revised.
-  + The model data view has been revised.
-  + The interface for entering patient data has been revised.
+* Settings
+  + General: Under "When opening the patient", you can now specify which screen views should be visible. This can be used to hide buttons on the sidebar, toolbar and menu that are not required.
+  + pa-on: Instead of the standard view (PA findings), you can specify here that the 01 view should always be displayed when transferring findings.
+* The following views and dialogs have been revised
+  + Documents
+  + Series
+  + Search
+  + Model data
+  + Patient list
+  + Patient data
+  + Login
+  + LiveVideo
+  + Catalog
+* Further interface adjustments
   + The display of the last patients in the toolbar has been optimized.
   + Frames have been removed in many places.
-  + The icons of the toolbar of the main window have been slightly reduced in size.
-* Patient statics can now be exported in .csv format.
+  + The icons in the toolbar of the main window have been slightly reduced in size.
+  + Patient list
+    * Constant and test patients can now be displayed separately (via the 3 dots on the right side of the search bar). Administrators also have more options regarding deleted patients.
+    * The list can now be exported in .csv format instead of .txt.
+  + Views can now be switched between list and grid view via icons at the bottom of the screen in addition to the usual free view.
+* Further import options
+  + Documents can now also be imported in the document view via the menu.
+  + The image can now also be inserted in the patient data using drag & drop.
+* Further export options
+  + Patients can now be exported as .zip files.
+  + The patient statistics can now be exported in .csv format.
+* Migration
+  + The duration of the migration could differ between the log output and the result display - this has been fixed.
+  + After successful migration, the .mdb file is renamed.
+* Keywords can now also be adjusted from the image parameters (Open keywords - button at the bottom of the window).
+* The mouse-over tooltip now also contains the resolution for camera images.
+* External programs: The position of the global switches can now be determined (before or after the object switches).
+* The list of visits in the search view can now be filtered.
+* A bug has been fixed where deleted users could still be used as the default login.
+* Global history: The popup menu that appears when right-clicking on selected images now contains the option to open the associated patient as the first item.
+* EzRay parameters are now also read out if the device is connected to another workstation.
+* Images can now also be dragged and dropped from the 'Control Center' into your own views.
+* Setup: Server installations can now also be carried out without specifying a database.
 * Other minor bugs have been fixed.
 
 # 10.2.147
