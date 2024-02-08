@@ -1,7 +1,7 @@
 <!-- ignoreareastart -->
 # Inhaltsverzeichnis
 1. [Systemanforderungen ab Version 11.0.0](#systemanforderungen-ab-version-1100)
-1. [Systemanforderungen ältere Versionen](#systemanforderungen-für-ältere-versionen)
+1. [Systemanforderungen ältere Versionen](#systemanforderungen-für-ältere-versionen) <!-- -->
 1. [Allgemeine Anforderungen und Hinweise](#allgemeine-anforderungen-und-hinweise)
 1. [Anforderungen Terminalserver](#anforderungen-terminalserver)
 1. [Voraussetzungen für Installationen in Kliniken](#voraussetzungen-für-installationen-in-kliniken)
@@ -42,6 +42,7 @@ VERSION 11.0.0
 * Bildschirmauflösung: 1920x1080 (Full-HD) oder mehr
 * SSD Festplatte
 
+<!-- ignoreareastart -->
 # Systemanforderungen für ältere Versionen
 
 <!--
@@ -172,6 +173,7 @@ VERSION 10.2.89
 </details>
 
 ---
+<!-- ignoreareaend -->
 
 <!--
 ===============================================================================

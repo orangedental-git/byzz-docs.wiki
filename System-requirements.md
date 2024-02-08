@@ -1,7 +1,7 @@
 <!-- ignoreareastart -->
 # Table of contents
 1. [System requirements as of version 11.0.0](#system-requirements-as-of-version-1100)
-1. [System requirements for older versions](#system-requirements-for-older-versions)
+1. [System requirements for older versions](#system-requirements-for-older-versions) <!-- -->
 1. [General requirements and notes](#general-requirements-and-notes)
 1. [Terminal server requirements](#terminal-server-requirements)
 1. [Requirements for clinic installations](#requirements-for-clinic-installations)
@@ -42,6 +42,7 @@ VERSION 11.0.0
 * Screen resolution: 1920x1080 (Full-HD) or more
 * SSD hard disk
 
+<!-- ignoreareastart -->
 # System requirements for older versions
 
 <!--
@@ -172,6 +173,7 @@ VERSION 10.2.89
 </details>
 
 ---
+<!-- ignoreareaend -->
 
 <!--
 ===============================================================================

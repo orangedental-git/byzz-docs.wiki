@@ -5,6 +5,11 @@ Not all of the versions listed here have been released. In addition to the major
 ## from 10.2.89 or older to a newer version:
 * Please note that maintenance tasks from `byzz Maintenance` will no longer work after an update! Therefore you have to create them again via the configurator.
 
+## from 10.x.x to 11.x.x:
+The storage type had to be changed for some settings:
+* Default login - you have to set this again.
+* Saving the list of the last patients - the quick selection will therefore be empty.
+
 <!-- ignoreareastart -->
 # Major versions
 1. [11.0.0](#1100)
@@ -71,7 +76,14 @@ Not all of the versions listed here have been released. In addition to the major
   + Patient data
   + Login
   + LiveVideo
+    * The background of the window has been changed to black.
+    * The frame of the window has been removed.
+    * Control indicators are now only visible when the mouse pointer is moved to the top or bottom edge of the window.
+    * Double-clicking on the video switches between full screen and window view.
+    * The size of the preview images can be adjusted with a slider.
   + Catalog
+    * The background display for videos has been changed to black.
+    * Videos now play automatically.
 * Further interface adjustments
   + The display of the last patients in the toolbar has been optimized.
   + Frames have been removed in many places.

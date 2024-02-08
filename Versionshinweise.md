@@ -7,8 +7,9 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 * Beachten Sie bitte, dass Wartungsaufgaben von `byzz Maintenance` nach einem Update nicht länger funktionieren! Sie müssen diese daher über den Konfigurator neu anlegen.
 
 ## von 10.x.x auf 11.x.x:
-Bei einigen Einstellungen musste die Speicherart geändert werden, sie müssen diese daher einmalig neu setzen:
-* Standard-Login
+Bei einigen Einstellungen musste die Speicherart geändert werden:
+* Standard-Login - sie müssen diesen erneut setzen.
+* Speicherung der Liste der letzten Patienten - die Schnellauswahl wird daher geleert sein.
 
 <!-- ignoreareastart -->
 # Hauptversionen
@@ -77,7 +78,14 @@ Bei einigen Einstellungen musste die Speicherart geändert werden, sie müssen d
   + Patientendaten
   + Login
   + LiveVideo
+    * Der Hintergrund des Fensters wurd auf schwarz geändert.
+    * Der Rahmen des Fensters wurde entfernt.
+    * Steuerungsanzeigen werden jetzt erst sichtbar, wenn der Mauszeiger an den oberen oder odere unteren Rand des Fensters bewegt wird.
+    * Ein Doppelklick auf das Video schaltet zwischen Vollbild- und Fensteransicht um.
+    * Mit einem Slider kann die Größe der Vorschaubilder angepasst werden
   + Katalog
+    * Die Hintergrunddarstellung bei Videos wurde auf schwarz geändert.
+    * Videos spielen jetzt automatisch ab.
 * Weitere Oberflächenanpassungen
   + Die Darstellung der letzten Patienten in der Werkzeugleiste wurde optimiert.
   + Rahmen wurden an vielen Stellen entfernt.
