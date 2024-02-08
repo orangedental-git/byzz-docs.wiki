@@ -74,11 +74,14 @@ Bei einigen Einstellungen musste die Speicherart geändert werden:
   + Serien
   + Suche
   + Modelldaten
+    * Der Hintergrund des Fensters wurde auf weiß geändert.
+    * Der Rahmen des Fensters wurde entfernt.
+    * Die Modellbeleuchtung wurde angepasst.
   + Patientenliste
   + Patientendaten
   + Login
   + LiveVideo
-    * Der Hintergrund des Fensters wurd auf schwarz geändert.
+    * Der Hintergrund des Fensters wurde auf schwarz geändert.
     * Der Rahmen des Fensters wurde entfernt.
     * Steuerungsanzeigen werden jetzt erst sichtbar, wenn der Mauszeiger an den oberen oder odere unteren Rand des Fensters bewegt wird.
     * Ein Doppelklick auf das Video schaltet zwischen Vollbild- und Fensteransicht um.
