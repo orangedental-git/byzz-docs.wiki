@@ -72,6 +72,9 @@ The storage type had to be changed for some settings:
   + Series
   + Search
   + Model data
+    * The background of the window has been changed to white.
+    * The frame of the window has been removed.
+    * The model lighting has been adjusted.
   + Patient list
   + Patient data
   + Login
