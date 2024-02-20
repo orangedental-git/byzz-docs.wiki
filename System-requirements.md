@@ -194,8 +194,7 @@ Terminal server
 ===============================================================================
 -->
 # Terminal server requirements
-If you plan to run byzz nxt on a terminal server, the following additional requirements must be met for operation
-requirements must be met for operation:
+If you plan to run byzz nxt on a terminal server, the following additional requirements must be met for operation:
 
 ## Server requirements
 - Sufficient memory for the possible number of sessions (PCs connected simultaneously).
