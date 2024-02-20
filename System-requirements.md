@@ -24,7 +24,7 @@ VERSION 11.0.0
 * byzz nxt cannot be installed on an operating system where only applications from the Microsoft/Windows Store can be added (e.g. [Windows 10 S](https://support.microsoft.com/en-us/windows/windows-10-and-windows-11-in-s-mode-faq-851057d6-1ee9-b9e5-c30b-93baebeebc85) which is used on the Microsoft Surface Go for example).
 * Operating system should be kept up to date as far as possible (latest released patches/updates). More information: [https://learn.microsoft.com/en-us/windows/release-health/](https://learn.microsoft.com/en-us/windows/release-health/).
 
-## Minimum Requirements
+## Minimum requirements
 * 8 GB of RAM
 * Dual Core CPU
 * `DirectX 11.1` graphics card with `2 GB`
