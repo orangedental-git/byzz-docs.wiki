@@ -243,7 +243,7 @@ We recommend adding exceptions to the following directories
 | Folder | Content | Client | Server
 | - | - | :-: | :-: |
 | **C:\ProgramData\byzz nxt** | Local settings and log files of byzz | x | x |
-| **C:\Program Files\byzz nxt** | Program files of byzz | x |  |
+| **C:\Program Files\byzz nxt** | Program files of byzz | x | x |
 | **C:\Program Files\PostgreSQL\15\bin** | Program files of Postgres |  | x |
 | **C:\PostgresDB\15\Data** | Database files of Postgres |  | x |
 | **C:\byzznxtData** | Documents and images of byzz |  | x |
