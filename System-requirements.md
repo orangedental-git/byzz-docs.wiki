@@ -198,7 +198,7 @@ If you plan to run byzz nxt on a terminal server, the following additional requi
 
 ## Server requirements
 - Sufficient memory for the possible number of sessions (PCs connected simultaneously).
-- Terminal server role installed and also sufficient number of possible users licensed (CAUTION! High costs).
+- Terminal server role installed and also sufficient number of possible users licensed (CAUTION! Potentially high costs).
 - Shares and accessibility in the network of the practice available.
 - byzz nxt installed as a single-user version (client + server) and sufficient users licensed (it makes sense to have the same number of sessions as purchased from the terminal server).
 - If a terminal-capable PVS is used, it must be checked whether the access permissions to the VDDS_MMI.ini in the Windows directory of the terminal server are also set correctly for remote desktop operation.
