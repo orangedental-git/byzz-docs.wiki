@@ -45,12 +45,12 @@ The storage type had to be changed for some settings:
   + A double right click can now be used to open the selected image.
   + Test patients (if explicitly marked as such) can now be hidden.
   + Deleted elements can be shown if desired.
-* Import
-  + Multiple directories with CBCT series can now be imported via drag & drop.
-  + It is now possible to import from zip files. Nested files (zip files in zip files) and contained subdirectories are not taken into account. If the zip file is provided with a password, this can be entered accordingly.
 * Recording orders
   + It is now possible to specify from when the order is valid.
   + It can now be specified that other workstations are also informed.
+* Import
+  + Multiple directories with CBCT series can now be imported via drag & drop.
+  + It is now possible to import from zip files. Nested files (zip files in zip files) and contained subdirectories are not taken into account. If the zip file is provided with a password, this can be entered accordingly.
 * Export
   + New export settings for file names have been provided.
     * The format of the creation date can now be selected.
@@ -64,6 +64,7 @@ The storage type had to be changed for some settings:
     * First and last name of the patient.
     * Last and first name of the patient.
     * no subdirectory - no subdirectory is created for single files. Elements with multiple files (like model data, CBCTs) are still exported to subdirectories.
+  + In the export dialog, entries are now highlighted in color if image options cannot be applied to them.
 * Settings
   + General: Under "When opening the patient", you can now specify which screen views should be visible. This can be used to hide buttons on the sidebar, toolbar and menu that are not required.
   + pa-on: Instead of the standard view (PA findings), you can specify here that the 01 view should always be displayed when transferring findings.

@@ -47,12 +47,12 @@ Bei einigen Einstellungen musste die Speicherart geändert werden:
   + Über einen doppelten Rechtsklick kann jetzt das selektierte Bild geöffnet werden.
   + Testpatienten (sofern diese explizit als solche markiert sind) können jetzt ausgeblendet werden.
   + Gelöschte Elemente können auf Wunsch eingeblendet werden.
-* Import
-  + Es können jetzt mehrere Verzeichnisse mit DVT-Serien per Drag & Drop importiert werden.
-  + Es kann jetzt aus zip-Dateien importiert werden. Geschachtelte Dateien (zip Dateien in zip Dateien) sowie enthaltene Unterverzeichnisse werden nicht beachtet. Falls die zip Datei mit einem Passwort versehen ist, kann dieses entsprechend angegeben werden.
 * Aufnahmeaufträge
   + Es kann jetzt angegeben werden, ab wann der Auftrag gültig ist.
   + Es kann jetzt angegeben werden, dass auch andere Arbeitsstationen informiert werden.
+* Import
+  + Es können jetzt mehrere Verzeichnisse mit DVT-Serien per Drag & Drop importiert werden.
+  + Es kann jetzt aus zip-Dateien importiert werden. Geschachtelte Dateien (zip Dateien in zip Dateien) sowie enthaltene Unterverzeichnisse werden nicht beachtet. Falls die zip Datei mit einem Passwort versehen ist, kann dieses entsprechend angegeben werden.
 * Export
   + Es wurden neue Export Einstellungen für Dateinamen bereitgestellt
     * Das Format des Erstellungsdatums kann jetzt ausgewählt werden.
@@ -62,10 +62,11 @@ Bei einigen Einstellungen musste die Speicherart geändert werden:
     * Derzeitig geladener Patient (entspricht dem früheren Verhalten, wird jetzt allerdings auch ausgewählt, wenn keine Email-Adresse hinterlegt ist)
     * Zuletzt ausgewählter Partner 
     * Keine Vorauswahl
-  + Im Export Dialog wurde die Einstellung Exportverzeichnisse erweitert um
+  + Im Exportdialog wurde die Einstellung Exportverzeichnisse erweitert um
     * Vor- und Nachname des Patienten.
     * Nach- und Vorname des Patienten.
     * kein Unterverzeichnis - hierbei wird bei einzelnen Dateien kein Unterverzeichnis angelegt. Elemente mit mehreren Dateien (wie Modelldaten, DVTs) werden nach wie vor in Unterverzeichnisse exportiert.
+  + Im Exportdialog werden jetzt Einträge farblich hervorgehoben, falls Bildoptionen auf diese nicht angewandt werden können.
 * Einstellungen
   + Allgemein: Unter "Beim Öffnen des Patienten" kann jetzt festgelegt werden, welche Bildansichten sichtbar sein sollen. Hierdurch können nicht benötigte Schaltflächen der Seiten- und Werkzeugleiste sowie des Menüs ausgeblendet werden.
   + pa-on: Statt der Standardansicht (PA-Befund) kann hier festgelegt werden, dass bei einer Befundübergabe immer auf die 01-Ansicht angezeigt werden soll.
