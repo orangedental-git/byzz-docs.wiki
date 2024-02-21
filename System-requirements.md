@@ -24,7 +24,7 @@ VERSION 11.0.0
 * byzz nxt cannot be installed on an operating system where only applications from the Microsoft/Windows Store can be added (e.g. [Windows 10 S](https://support.microsoft.com/en-us/windows/windows-10-and-windows-11-in-s-mode-faq-851057d6-1ee9-b9e5-c30b-93baebeebc85) which is used on the Microsoft Surface Go for example).
 * Operating system should be kept up to date as far as possible (latest released patches/updates). More information: [https://learn.microsoft.com/en-us/windows/release-health/](https://learn.microsoft.com/en-us/windows/release-health/).
 
-## Minimum Requirements
+## Minimum requirements
 * 8 GB of RAM
 * Dual Core CPU
 * `DirectX 11.1` graphics card with `2 GB`
@@ -194,12 +194,11 @@ Terminal server
 ===============================================================================
 -->
 # Terminal server requirements
-If you plan to run byzz nxt on a terminal server, the following additional requirements must be met for operation
-requirements must be met for operation:
+If you plan to run byzz nxt on a terminal server, the following additional requirements must be met for operation:
 
 ## Server requirements
 - Sufficient memory for the possible number of sessions (PCs connected simultaneously).
-- Terminal server role installed and also sufficient number of possible users licensed (CAUTION! High costs).
+- Terminal server role installed and also sufficient number of possible users licensed (CAUTION! Potentially high costs).
 - Shares and accessibility in the network of the practice available.
 - byzz nxt installed as a single-user version (client + server) and sufficient users licensed (it makes sense to have the same number of sessions as purchased from the terminal server).
 - If a terminal-capable PVS is used, it must be checked whether the access permissions to the VDDS_MMI.ini in the Windows directory of the terminal server are also set correctly for remote desktop operation.
@@ -244,7 +243,7 @@ We recommend adding exceptions to the following directories
 | Folder | Content | Client | Server
 | - | - | :-: | :-: |
 | **C:\ProgramData\byzz nxt** | Local settings and log files of byzz | x | x |
-| **C:\Program Files\byzz nxt** | Program files of byzz | x |  |
+| **C:\Program Files\byzz nxt** | Program files of byzz | x | x |
 | **C:\Program Files\PostgreSQL\15\bin** | Program files of Postgres |  | x |
 | **C:\PostgresDB\15\Data** | Database files of Postgres |  | x |
 | **C:\byzznxtData** | Documents and images of byzz |  | x |
