@@ -68,7 +68,9 @@ Bei einigen Einstellungen musste die Speicherart geändert werden:
     * kein Unterverzeichnis - hierbei wird bei einzelnen Dateien kein Unterverzeichnis angelegt. Elemente mit mehreren Dateien (wie Modelldaten, DVTs) werden nach wie vor in Unterverzeichnisse exportiert.
   + Im Exportdialog werden jetzt Einträge farblich hervorgehoben, falls Bildoptionen auf diese nicht angewandt werden können.
 * Einstellungen
-  + Allgemein: Unter "Beim Öffnen des Patienten" kann jetzt festgelegt werden, welche Bildansichten sichtbar sein sollen. Hierdurch können nicht benötigte Schaltflächen der Seiten- und Werkzeugleiste sowie des Menüs ausgeblendet werden.
+  + Allgemein
+    * Unter "Beim Öffnen des Patienten" kann jetzt festgelegt werden, welche Bildansichten sichtbar sein sollen. Hierdurch können nicht benötigte Schaltflächen der Seiten- und Werkzeugleiste sowie des Menüs ausgeblendet werden.
+    * Unter "Sonstiges" kann jetzt festgelegt werden, dass die Patientenliste nach (1 - 60) Minuten versteckt werden soll.
   + pa-on: Statt der Standardansicht (PA-Befund) kann hier festgelegt werden, dass bei einer Befundübergabe immer auf die 01-Ansicht angezeigt werden soll.
 * Folgende Ansichten und Dialoge wurden überarbeitet
   + Dokumente

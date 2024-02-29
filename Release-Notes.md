@@ -66,7 +66,9 @@ The storage type had to be changed for some settings:
     * no subdirectory - no subdirectory is created for single files. Elements with multiple files (like model data, CBCTs) are still exported to subdirectories.
   + In the export dialog, entries are now highlighted in color if image options cannot be applied to them.
 * Settings
-  + General: Under "When opening the patient", you can now specify which screen views should be visible. This can be used to hide buttons on the sidebar, toolbar and menu that are not required.
+  + General:
+    * Under "When opening the patient", you can now specify which screen views should be visible. This can be used to hide buttons on the sidebar, toolbar and menu that are not required.
+    * Under "Other" you can now specify that the patient list should be hidden after (1 - 60) minutes.
   + pa-on: Instead of the standard view (PA findings), you can specify here that the 01 view should always be displayed when transferring findings.
 * The following views and dialogs have been revised
   + Documents
