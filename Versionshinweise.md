@@ -14,7 +14,7 @@ Bei einigen Einstellungen musste die Speicherart geändert werden:
 <!-- ignoreareastart -->
 # Hauptversionen
 1. [11.0.0](#1100)
-1. [10.2.147](#102147)
+1. [10.2.148](#102148)
 1. [10.2.146](#102146)
 1. [10.2.142](#102142)
 1. [10.2.121](#102121)
@@ -118,6 +118,12 @@ Bei einigen Einstellungen musste die Speicherart geändert werden:
 * EzRay Parameter werden jetzt auch ausgelesen, wenn das Gerät an einer anderen Arbeitsstation angeschlossen ist.
 * Bilder können jetzt per Drag & Drop auch aus dem `Control Center` in die eigenen Ansichten gezogen werden.
 * Setup: Server Installationen können jetzt auch ohne Angabe einer Datenbank vorgenommen werden.
+* Weitere kleinere Fehler wurden behoben.
+
+# 10.2.148
+* Über dentaleyepad importierte Bilder werden nicht länger als extern gekennzeichnet.
+* Eine fehlerhafte `Vatech VSP Scanner` Datei wurde ausgetauscht.
+* In byzz Constancy wurden kleinere Fehler behoben.
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.147
