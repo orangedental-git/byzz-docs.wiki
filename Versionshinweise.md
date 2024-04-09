@@ -35,6 +35,7 @@ Bei einigen Einstellungen musste die Speicherart geändert werden:
   + Clients werden jetzt auch korrekt angezeigt, wenn deren Hauptfenster nicht sichtbar ist.
   + Patch-Vorgänge werden jetzt über den Reiter "Aktualisierung" vorgenommen.
   + In den Datenbankeinstellungen können jetzt auch neue Datenbanken angelegt werden.
+  + Die Angabe und Darstellung der Remoteserver wurde überarbeitet.
 * Bildansicht
   + Die Icons können jetzt über das Systemmenü kleiner angezeigt werden.
   + Ein neues Werkzeug wurde hinzugefügt: `EzOrtho`.
