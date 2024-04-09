@@ -33,6 +33,7 @@ The storage type had to be changed for some settings:
   + Clients are now displayed correctly even if their main window is not visible.
   + Patch operations are now done via the "Update" tab.
   + New databases can now be created in the database settings.
+  + The specification and display of remote servers has been revised.
 * Image view
   + Icons can now be displayed smaller via the system menu.
   + A new tool has been added: `EzOrtho`.
