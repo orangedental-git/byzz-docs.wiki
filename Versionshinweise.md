@@ -76,6 +76,7 @@ Bei einigen Einstellungen musste die Speicherart geändert werden:
   + Dokumente
   + Serien
   + Suche
+  + Historie
   + Modelldaten
     * Der Hintergrund des Fensters wurde auf weiß geändert.
     * Der Rahmen des Fensters wurde entfernt.
@@ -86,7 +87,7 @@ Bei einigen Einstellungen musste die Speicherart geändert werden:
   + LiveVideo
     * Der Hintergrund des Fensters wurde auf schwarz geändert.
     * Der Rahmen des Fensters wurde entfernt.
-    * Steuerungsanzeigen werden jetzt erst sichtbar, wenn der Mauszeiger an den oberen oder odere unteren Rand des Fensters bewegt wird.
+    * Steuerungsanzeigen werden jetzt erst sichtbar, wenn der Mauszeiger an den oberen oder unteren Rand des Fensters bewegt wird.
     * Ein Doppelklick auf das Video schaltet zwischen Vollbild- und Fensteransicht um.
     * Mit einem Slider kann die Größe der Vorschaubilder angepasst werden
   + Katalog
@@ -95,7 +96,7 @@ Bei einigen Einstellungen musste die Speicherart geändert werden:
 * Weitere Oberflächenanpassungen
   + Die Darstellung der letzten Patienten in der Werkzeugleiste wurde optimiert.
   + Rahmen wurden an vielen Stellen entfernt.
-  + Die Icons der Werkzeugleiste des Hauptfensters wurden etwas verkleinert.
+  + Icons der Werkzeugleiste des Hauptfensters werden etwas verkleinert dargestellt.
   + Patientenliste
     * Konstanz- und Testpatienten können jetzt (über die 3 Punkte auf der rechten Seite der Suchleiste) gesondert angezeigt werden. Administratoren erhalten außerdem weitere Optionen bezüglich gelöschter Patienten.
     * Die Liste kann jetzt anstatt im .txt im .csv Format exportiert werden.
