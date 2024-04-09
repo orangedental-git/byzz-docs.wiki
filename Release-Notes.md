@@ -74,6 +74,7 @@ The storage type had to be changed for some settings:
   + Documents
   + Series
   + Search
+  + History
   + Model data
     * The background of the window has been changed to white.
     * The frame of the window has been removed.
