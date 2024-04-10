@@ -183,7 +183,16 @@ Common
 # Allgemeine Anforderungen und Hinweise
 
 ## Netzwerk im Server- / Clientbetrieb
+
+### Technische Anforderung
 1 GBit oder höher.
+
+### Topologie und Zugriffsrechte
+byzz kann zwar in vielen Netzwerkkonstellation betrieben werden, jedoch kann dies im Bereich Zugriffsrechte bei diversen Konfigurationen durchaus aufwändig werden.
+
+Grundsätzlich empfehlen wir den Betrieb von byzz innerhalb eines reinen Domänennetzwerkes. Netzwerke mit Arbeitsgruppen bzw. gemischte Netzwerke (auch NAS- und [Docker](https://de.wikipedia.org/wiki/Docker_(Software))-Nutzung) sind möglich, hierbei muss jedoch beachtet werden, dass orangedental hierfür nur eingeschränkte Gewährleistung gibt und möglicherweise deutlicher manueller Aufwand nötig ist. Außerhalb von Domänennetzwerken müssen auf Server / Client / NAS gleiche Benutzer angelegt sein, die entsprechende Rechte haben.
+
+Der byzz Server Service wird standardmäßig als `Netzwerkdienst`, der zur Gruppe der `Authentifizierte Benutzer` gehört, betrieben. In Arbeitsgruppen (auch bei Verwendung einer NAS) muss dieser ggf. auf einen bestimmten Benutzer mit entsprechenden Zugriffsrechten geändert werden, da dieser Benutzer, wie jeder Client, Zugriff auf den Datenpfad benötigt.
 
 ## Drucker
 byzz nxt unterstützt alle Microsoft Windows kompatiblen Drucker und DICOM-Drucker.
@@ -236,9 +245,10 @@ Allgemeine Hinweise für Systemadministratoren
 ===============================================================================
 -->
 # Allgemeine Hinweise für Systemadministratoren
+
+## Ausnahmen für Virenscanner
 Anti-Viren Programme können manchmal sehr agressiv vorgehen. Es kann daher leider nicht immer ausgeschlossen werden, dass sogar Dateien der Datenbank oder des Programmes nicht doch einmal in Quarantäne verschoben werden. Weiterhin kann, je nach Virenscanner, auch die Performance beeinträchtigt sein.
 
-## Ausnahmen
 Wir empfehlen nach Bedarf folgende Verzeichnisse mit Ausnahmen zu versehen:
 
 | Verzeichnis | Inhalt | Client | Server
