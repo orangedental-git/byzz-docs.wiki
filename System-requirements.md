@@ -192,7 +192,7 @@ Although byzz can be operated in many network constellations, this can be quite 
 
 We generally recommend operating byzz within a pure domain network. Networks with workgroups or mixed networks (including NAS and [Docker](https://en.wikipedia.org/wiki/Docker_(software)) use) are possible, but it must be noted that orangedental only provides a limited warranty for this and that significant manual effort may be required. Outside of domain networks, the same users must be created on the server / client / NAS who have the corresponding rights.
 
-By default, the byzz Server Service is operated as a `Network Service` belonging to the `Authenticated Users` group. In workgroups (also when using a NAS), this may have to be changed to a specific user with appropriate access rights, as this user, like every client, requires access to the data path.
+By default, the byzz Server Service is operated as a `Network Service` belonging to the `Authenticated Users` group. In workgroups (also when using a NAS), this may have to be changed to a specific user with appropriate access rights, as this service, like every client, requires access to the data path.
 
 ## Printers
 byzz nxt supports all Microsoft Windows compatible printers and DICOM printers.

@@ -192,7 +192,7 @@ byzz kann zwar in vielen Netzwerkkonstellation betrieben werden, jedoch kann die
 
 Grundsätzlich empfehlen wir den Betrieb von byzz innerhalb eines reinen Domänennetzwerkes. Netzwerke mit Arbeitsgruppen bzw. gemischte Netzwerke (auch NAS- und [Docker](https://de.wikipedia.org/wiki/Docker_(Software))-Nutzung) sind möglich, hierbei muss jedoch beachtet werden, dass orangedental hierfür nur eingeschränkte Gewährleistung gibt und möglicherweise deutlicher manueller Aufwand nötig ist. Außerhalb von Domänennetzwerken müssen auf Server / Client / NAS gleiche Benutzer angelegt sein, die entsprechende Rechte haben.
 
-Der byzz Server Service wird standardmäßig als `Netzwerkdienst`, der zur Gruppe der `Authentifizierte Benutzer` gehört, betrieben. In Arbeitsgruppen (auch bei Verwendung einer NAS) muss dieser ggf. auf einen bestimmten Benutzer mit entsprechenden Zugriffsrechten geändert werden, da dieser Benutzer, wie jeder Client, Zugriff auf den Datenpfad benötigt.
+Der byzz Server Service wird standardmäßig als `Netzwerkdienst`, der zur Gruppe der `Authentifizierte Benutzer` gehört, betrieben. In Arbeitsgruppen (auch bei Verwendung einer NAS) muss dieser ggf. auf einen bestimmten Benutzer mit entsprechenden Zugriffsrechten geändert werden, da der Service, wie jeder Client, Zugriff auf den Datenpfad benötigt.
 
 ## Drucker
 byzz nxt unterstützt alle Microsoft Windows kompatiblen Drucker und DICOM-Drucker.
