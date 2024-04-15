@@ -29,7 +29,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 <!-- ignoreareaend -->
 
 # 11.0.0
-`Änderung der Client-Server-Kommunikation` `Änderung des Sucheprozesses`
+`Änderung der Client-Server-Kommunikation` `Änderung des Suchprozesses`
 * Es wurde eine grundlegende Überarbeitung der Kommunikation zwischen Clients und Server vorgenommen. Diese erfolgt jetzt über http.
 * `Server Konfigurator`
   + Lizenzierungen können jetzt auch hier vorgenommen werden.
