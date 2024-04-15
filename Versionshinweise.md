@@ -7,9 +7,10 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 * Beachten Sie bitte, dass Wartungsaufgaben von `byzz Maintenance` nach einem Update nicht länger funktionieren! Sie müssen diese daher über den Konfigurator neu anlegen.
 
 ## von 10.x.x auf 11.x.x:
-Bei einigen Einstellungen musste die Speicherart geändert werden:
-* Standard-Login - sie müssen diesen erneut setzen.
-* Speicherung der Liste der letzten Patienten - die Schnellauswahl wird daher geleert sein.
+Bei einigen Punkten wurden besondere Änderungen vorgenommen:
+* Die Speicherart dese Standard-Logins wurde überarbeitet - sie müssen diesen daher erneut setzen.
+* Die Speicherart der Liste der letzten Patienten wurde überarbeitet - die Schnellauswahl wird daher geleert sein.
+* Die Suche wurde grundlegend überarbeitet - Sämtliche Sucheknoten wurden daher entfernt.
 
 <!-- ignoreareastart -->
 # Hauptversionen
@@ -28,7 +29,7 @@ Bei einigen Einstellungen musste die Speicherart geändert werden:
 <!-- ignoreareaend -->
 
 # 11.0.0
-`Änderung der Client-Server-Kommunikation`
+`Änderung der Client-Server-Kommunikation` `Änderung des Sucheprozesses`
 * Es wurde eine grundlegende Überarbeitung der Kommunikation zwischen Clients und Server vorgenommen. Diese erfolgt jetzt über http.
 * `Server Konfigurator`
   + Lizenzierungen können jetzt auch hier vorgenommen werden.
@@ -120,6 +121,7 @@ Bei einigen Einstellungen musste die Speicherart geändert werden:
 * EzRay Parameter werden jetzt auch ausgelesen, wenn das Gerät an einer anderen Arbeitsstation angeschlossen ist.
 * Bilder können jetzt per Drag & Drop auch aus dem `Control Center` in die eigenen Ansichten gezogen werden.
 * Setup: Server Installationen können jetzt auch ohne Angabe einer Datenbank vorgenommen werden.
+* Es wurde eine grundlegende Überarbeitung der Suche vorgenommen. Sämtliche Suchparameter werden jetzt gespeichert und bei jedem Betreten der Ansicht neu ausgeführt. Bisherige Such-Ansichten werden entfernt, da deren Suchparameter nicht vorliegen und die Ansicht daher leer wäre.
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.148

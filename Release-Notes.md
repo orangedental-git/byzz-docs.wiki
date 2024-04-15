@@ -6,9 +6,10 @@ Not all of the versions listed here have been released. In addition to the major
 * Please note that maintenance tasks from `byzz Maintenance` will no longer work after an update! Therefore you have to create them again via the configurator.
 
 ## from 10.x.x to 11.x.x:
-The storage type had to be changed for some settings:
-* Default login - you have to set this again.
-* Saving the list of the last patients - the quick selection will therefore be empty.
+Special changes have been made to some points:
+* The storage type of the default login has been revised - you must therefore set it again.
+* The storage type of the list of recent patients has been revised - the quick selection will therefore be empty.
+* The search has been fundamentally revised - all search nodes have therefore been removed.
 
 <!-- ignoreareastart -->
 # Major versions
@@ -26,7 +27,7 @@ The storage type had to be changed for some settings:
 <!-- ignoreareaend -->
 
 # 11.0.0
-`Change of client-server communication`
+`Change of client-server communication` `Change of the search process`
 * A fundamental revision of the communication between clients and server has been made. This is now done via http.
 * `Server Configurator`
   + Licensing can now also be done here.
@@ -118,6 +119,7 @@ The storage type had to be changed for some settings:
 * EzRay parameters are now also read out if the device is connected to another workstation.
 * Images can now also be dragged and dropped from the 'Control Center' into your own views.
 * Setup: Server installations can now also be carried out without specifying a database.
+* The search has been fundamentally revised. All search parameters are now saved and re-executed each time the view is accessed. Previous search views are removed as their search parameters are not available and the view would therefore be empty.
 * Other minor bugs have been fixed.
 
 # 10.2.148
