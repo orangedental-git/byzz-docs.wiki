@@ -112,6 +112,10 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Migration
   + Die Dauer der Migration konnte sich zwischen der Log-Ausgabe und der Ergebnis-Darstellung unterscheiden - dies wurde behoben.
   + Nach erfolgreicher Migration wird die .mdb Datei umbenannt.
+* Es wurden folgende Sprachen hinzugefügt:
+  + Dänisch
+  + Italienisch
+  + Russisch
 * Stichwörter können jetzt auch aus den Bildparametern heraus angepasst werden (Stichwörter öffnen - Button an der Unterseite des Fensters).
 * Der Mouse-Over-Tooltip enthält jetzt bei Kamerabildern auch die Auflösung.
 * Externe Programme: Die Position der globalen Schalter kann jetzt bestimmt werden (vor oder hinter den Objektschaltern).
