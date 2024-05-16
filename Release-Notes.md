@@ -110,6 +110,10 @@ Special changes have been made to some points:
 * Migration
   + The duration of the migration could differ between the log output and the result display - this has been fixed.
   + After successful migration, the .mdb file is renamed.
+* The following languages have been added:
+  + Danish
+  + Italian
+  + Russian
 * Keywords can now also be adjusted from the image parameters (Open keywords - button at the bottom of the window).
 * The mouse-over tooltip now also contains the resolution for camera images.
 * External programs: The position of the global switches can now be determined (before or after the object switches).
