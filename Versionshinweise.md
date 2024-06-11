@@ -116,6 +116,10 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
   + Dänisch
   + Italienisch
   + Russisch
+* `byzz Constancy`
+  + Es wurden einige graphische und funktionale Anpassungen vorgenommen.
+  + Bedienungsanleitungen wurden hinzugefügt und sind über Menü -> Hilfe aufrufbar.
+  + Mehrere kleinere Fehler und Unschönheiten wurden beseitigt.
 * Stichwörter können jetzt auch aus den Bildparametern heraus angepasst werden (Stichwörter öffnen - Button an der Unterseite des Fensters).
 * Der Mouse-Over-Tooltip enthält jetzt bei Kamerabildern auch die Auflösung.
 * Externe Programme: Die Position der globalen Schalter kann jetzt bestimmt werden (vor oder hinter den Objektschaltern).

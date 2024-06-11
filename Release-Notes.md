@@ -114,6 +114,10 @@ Special changes have been made to some points:
   + Danish
   + Italian
   + Russian
+* `byzz Constancy`
+  + Some graphical and functional adjustments have been made.
+  + Operating instructions have been added and can be accessed via Menu -> Help.
+  + Several minor bugs and imperfections have been fixed.
 * Keywords can now also be adjusted from the image parameters (Open keywords - button at the bottom of the window).
 * The mouse-over tooltip now also contains the resolution for camera images.
 * External programs: The position of the global switches can now be determined (before or after the object switches).
