@@ -14,7 +14,7 @@ Special changes have been made to some points:
 <!-- ignoreareastart -->
 # Major versions
 1. [11.0.0](#1100)
-1. [10.2.148](#102148)
+1. [10.2.149](#102149)
 1. [10.2.146](#102146)
 1. [10.2.121](#102121)
 1. [10.2.118](#102118)
@@ -129,6 +129,12 @@ Special changes have been made to some points:
 * Setup: Server installations can now also be carried out without specifying a database.
 * The search has been fundamentally revised. All search parameters are now saved and re-executed each time the view is accessed. Previous search views are removed as their search parameters are not available and the view would therefore be empty.
 * Other minor bugs have been fixed.
+
+# 10.2.149
+* Another faulty Vatech VSP scanner file has been replaced.
+* Preparations have been made for future versions.
+* Fixed an error that caused some image positions to not always be transferred correctly during migration.
+* The internal logging for annotations has been slightly extended.
 
 # 10.2.148
 * Images imported via dentaleyepad are no longer marked as external.

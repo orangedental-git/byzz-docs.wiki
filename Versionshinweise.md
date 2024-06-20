@@ -132,6 +132,12 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Es wurde eine grundlegende Überarbeitung der Suche vorgenommen. Sämtliche Suchparameter werden jetzt gespeichert und bei jedem Betreten der Ansicht neu ausgeführt. Bisherige Such-Ansichten werden entfernt, da deren Suchparameter nicht vorliegen und die Ansicht daher leer wäre.
 * Weitere kleinere Fehler wurden behoben.
 
+# 10.2.149
+* Eine erneut fehlerhafte Vatech VSP Scanner Datei wurde ausgetauscht.
+* Es wurden Vorbereitungen für zukünftige Versionen getroffen.
+* Ein Fehler wurde behoben, durch den bei der Migration einige Bildpositionen nicht im-mer korrekt übertragen wurden.
+* Die interne Protokollierung für Annotationen wurde geringfügig erweitert.
+
 # 10.2.148
 * Über dentaleyepad importierte Bilder werden nicht länger als extern gekennzeichnet.
 * Eine fehlerhafte `Vatech VSP Scanner` Datei wurde ausgetauscht.
