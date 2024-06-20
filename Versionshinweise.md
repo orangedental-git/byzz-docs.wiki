@@ -15,7 +15,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 <!-- ignoreareastart -->
 # Hauptversionen
 1. [11.0.0](#1100)
-1. [10.2.148](#102148)
+1. [10.2.149](#102149)
 1. [10.2.146](#102146)
 1. [10.2.142](#102142)
 1. [10.2.121](#102121)
