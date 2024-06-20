@@ -135,7 +135,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 # 10.2.149
 * Eine erneut fehlerhafte Vatech VSP Scanner Datei wurde ausgetauscht.
 * Es wurden Vorbereitungen für zukünftige Versionen getroffen.
-* Ein Fehler wurde behoben, durch den bei der Migration einige Bildpositionen nicht im-mer korrekt übertragen wurden.
+* Ein Fehler wurde behoben, durch den bei der Migration einige Bildpositionen nicht immer korrekt übertragen wurden.
 * Die interne Protokollierung für Annotationen wurde geringfügig erweitert.
 
 # 10.2.148
