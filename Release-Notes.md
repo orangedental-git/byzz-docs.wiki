@@ -130,6 +130,17 @@ Special changes have been made to some points:
 * The search has been fundamentally revised. All search parameters are now saved and re-executed each time the view is accessed. Previous search views are removed as their search parameters are not available and the view would therefore be empty.
 * Other minor bugs have been fixed.
 
+# 10.2.150
+* A previously incorrectly set DICOM tag is now written correctly when saving OPG images.
+* An error when loading incorrect image annotations has been fixed.
+* An error during DICOM printing has been fixed.
+* An error when recognizing VSP scanners has been fixed.
+* A rare error during VDDS transmission has been fixed.
+* A new admin option has been added: Exit when closing the main window. This closes the program completely after closing and does not continue to run as a tray application as before.
+* byzz Constancy: An error when importing reference recordings has been fixed.
+* byzz Migrator: An error when displaying the results log has been fixed.
+* Other minor bugs have been fixed.
+
 # 10.2.149
 * Another faulty Vatech VSP scanner file has been replaced.
 * Preparations have been made for future versions.
