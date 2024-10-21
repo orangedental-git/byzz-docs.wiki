@@ -140,7 +140,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Ein selten auftretender Fehler bei der VDDS-Übertragung wurde behoben.
 * Es wurde eine neue Admin-Option hinzugefügt: Beenden beim Schließen des Hauptfensters. Hierdurch wird das Programm nach dem Schließen vollständig beendet und läuft nicht wie bisher als Tray-Anwendung weiter.
 * byzz Constancy: Ein Fehler beim Import von Referenzaufnahmen wurde behoben.
-* byzz Migrator: Ein Fehler beim Anzeigen des
+* byzz Migrator: Ein Fehler beim Anzeigen des Ergebnis-Logs wurde behoben.
 
 # 10.2.149
 * Eine erneut fehlerhafte Vatech VSP Scanner Datei wurde ausgetauscht.
