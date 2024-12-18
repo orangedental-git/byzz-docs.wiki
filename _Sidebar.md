@@ -4,6 +4,7 @@
     * [Versionshinweise](Versionshinweise)
     * [Checkliste für Installationen in Kliniken](Checkliste-für-Installationen-in-Kliniken)
     * [Spezifikationen](Spezifikationen)
+      * [Externe Programme](Externe-Programme)
   * [byzz-Wiki-en](byzz-Wiki-en)
     * [System Requirements](System-Requirements)
     * [Release Notes](Release-Notes)
