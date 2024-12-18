@@ -87,7 +87,7 @@ Objektschalter wie auch Angaben in `Arguments` werden als Argumente an das aufzu
 | Ceph | Fernröntgen (CEPH) |
 | Document | Sonstige Dateitypen |
 | LiveVideo | Videostreams (.mp4) |
-| Model | Modelldaten (STL, OBJ, PLY) sowie deren zugehörigen Begleitdateien (MTL, Bilddateien) 
+| Model | Modelldaten (STL, OBJ, PLY) sowie deren zugehörigen Begleitdateien (z.B. .mtl, .jpg, .tif, .png, ...) 
 | Opg | Panoramaschichtaufnahme (OPG, OPT) |
 | Video | Videobilder |
 | Xray | Kleinröntgen |
