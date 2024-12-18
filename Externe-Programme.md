@@ -33,25 +33,25 @@ Ein exemplarischer Aufbau kann z.B. so aussehen:
 ```
 ## Eigenschaften
 
-| Tag  | Bedeutung / `Beispiel` | Benötigt | Typ | Standardwert | 
-| --- | --- | --- | --- | --- |
-| Guid | Eindeutiger Bezeichner.<br>`Bsp.: 7641A6F8-98A2-9156-B678-19452B973DBE` | Ja | GUID |
-| Icon | Name der Bilddatei ohne Extension.<br>*Ist keine Bilddatei angegeben, wird versucht das Icon aus dem Pfad der ausführbaren Datei zu erstellen.*<br>`Exocad` | Nein | string |
-| Title | Titel.<br>*Ist kein Titel angegeben, wird der Anzeigename aus der Datei des Zielprogrammes erstellt*</br> | Nein | string |
-| FilePath | Vollständiger Pfad zur ausführbaren Datei des Zielprogrammes.<br>`C:\Exocad\Exocad.exe` | Ja | string |
-| ObjectSwitches | [Objektschalter](#objektschalter).<br>`-v [model]` | Nein | string |
-| OneInstancePerObject | Gibt an, ob für jede übergebene Datei das Programm einzeln gestartet werden soll.<br>`true` | Nein | bool | false |
-| Arguments | Allgemeine Argumente.<br>`-silent` | Nein | string | string |
-| PlaceArgumentsAtEnd | Setzt die Argumente ans Ende der Argumentliste (ansonsten **vor** die Objektschalter).<br>`true` | Nein | bool | false |
-| ExportFolder | Zielpfad zum Exportieren der gewünschten Modalitäten.<br>`C:\Temp\Export` | Nein | string |
-| ImportFolder | Pfad aus dem importiert wird, nachdem das Zielprogramm geschlossen wurde.<br>`C:\Temp\Import` | Nein | string |
-| ImportImageType | Einschränkung auf bestimmte [Bildtypen](#bildtypen) beim Rückimport.<br>`STL` | Nein | string |
-| Service | Name des Services der verwendet wird, um den Aufruf des Zielprogrammes zu steuern und sonstige Arbeiten zu erledigen.<br>`Exocad` | Nein | string |
-| ServiceData  | Spezielle Daten für den angegebenen Service | Nein | JSON |
-| ShowOnlyWhenFileExists | Zeigt das Program nur an, wenn die angegebene Datei exisitiert.<br>`C:\Temp\Files\File.exe` | Nein | string |
-| ShowOnlyWhenRegKeyExists | Zeigt das Program nur an, wenn dieser Registry Key exisitiert.<br>`HKEY_CURRENT_USER\Software\Microsoft\Edge\InstallerPinned` | Nein | string |
-| ShowOnlyWhenRegKeyIsStringValue | Zeigt das Program nur an, wenn dieser Registry Key den angegebenen String-Wert hat.<br>`HKEY_CURRENT_USER\Software\Microsoft\Edge\InstallerPinned\|0`<br>Der Wert wird hier bei abgetrennt durch \| (Pipe) angehängt.  | Nein | string |
-| ShowOnlyWhenRegKeyIsIntValue | Zeigt das Program nur an, wenn dieser Registry Key den angegebenen Int-Wert hat.<br>`HKEY_CURRENT_USER\Software\Microsoft\Edge\BLBeacon\version\|131.0.2903.70`<br>Der Wert wird hier bei abgetrennt durch \| (Pipe) angehängt.  | Nein | string |
+| Tag | Bedeutung / `Beispiel` |
+| --- | --- |
+| Guid | Eindeutiger Bezeichner.<br>`Bsp.: 7641A6F8-98A2-9156-B678-19452B973DBE`
+| Icon | Name der Bilddatei ohne Extension.<br>*Ist keine Bilddatei angegeben, wird versucht das Icon aus dem Pfad der ausführbaren Datei zu erstellen.*`Exocad`
+| Title | Titel.<br>*Ist kein Titel angegeben, wird der Anzeigename aus der Datei des Zielprogrammes erstellt*
+| FilePath | Vollständiger Pfad zur ausführbaren Datei des Zielprogrammes.<br>`C:\Exocad\Exocad.exe`
+| ObjectSwitches | [Objektschalter](#objektschalter).<br>`-v [model]`
+| OneInstancePerObject | Gibt an, ob für jede übergebene Datei das Programm einzeln gestartet werden soll.<br>`true` (Standard: `false`)
+| Arguments | Allgemeine Argumente.<br>`-silent` |
+| PlaceArgumentsAtEnd | Setzt die Argumente ans Ende der Argumentliste (ansonsten **vor** die Objektschalter).<br>`true` (Standard: `false`)
+| ExportFolder | Zielpfad zum Exportieren der gewünschten Modalitäten.<br>`C:\Temp\Export`
+| ImportFolder | Pfad aus dem importiert wird, nachdem das Zielprogramm geschlossen wurde.<br>`C:\Temp\Import`
+| ImportImageType | Einschränkung auf bestimmte [Bildtypen](#bildtypen) beim Rückimport.<br>`STL`
+| Service | Name des Services der verwendet wird, um den Aufruf des Zielprogrammes zu steuern und sonstige Arbeiten zu erledigen.<br>`Exocad`
+| ServiceData  | Spezielle Daten für den angegebenen Service
+| ShowOnlyWhenFileExists | Zeigt das Program nur an, wenn die angegebene Datei exisitiert.<br>`C:\Temp\Files\File.exe`
+| ShowOnlyWhenRegKeyExists | Zeigt das Program nur an, wenn dieser Registry Key exisitiert.<br>`HKEY_CURRENT_USER\Software\Microsoft\Edge\InstallerPinned`
+| ShowOnlyWhenRegKeyIsStringValue | Zeigt das Program nur an, wenn dieser Registry Key den angegebenen String-Wert hat.<br>`HKEY_CURRENT_USER\Software\Microsoft\Edge\InstallerPinned\|0`<br>Der Wert wird hier bei abgetrennt durch \| (Pipe) angehängt.
+| ShowOnlyWhenRegKeyIsIntValue | Zeigt das Program nur an, wenn dieser Registry Key den angegebenen Int-Wert hat.<br>`HKEY_CURRENT_USER\Software\Microsoft\Edge\BLBeacon\version\|131.0.2903.70`<br>Der Wert wird hier bei abgetrennt durch \| (Pipe) angehängt.
 
 ## Objektschalter
 
