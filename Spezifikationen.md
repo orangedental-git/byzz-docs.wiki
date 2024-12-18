@@ -1,3 +1,3 @@
 # Spezifikationen
 
-* [Externe Programme](externe_Programme)
+* [Externe Programme](Externe-Programme)
