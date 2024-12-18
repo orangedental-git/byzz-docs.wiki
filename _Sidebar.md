@@ -3,6 +3,7 @@
     * [Systemanforderungen](Systemanforderungen)
     * [Versionshinweise](Versionshinweise)
     * [Checkliste für Installationen in Kliniken](Checkliste-für-Installationen-in-Kliniken)
+    * [Spezifikationen](Spezifikationen)
   * [byzz-Wiki-en](byzz-Wiki-en)
     * [System Requirements](System-Requirements)
     * [Release Notes](Release-Notes)
