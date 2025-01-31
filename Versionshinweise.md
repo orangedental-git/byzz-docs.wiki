@@ -1,4 +1,3 @@
-
 # Allgemeine Hinweise
 Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Hauptversionen wurden zahlreiche Zwischenversionen erstellt, die ebenso die Versionsnnummer erhöht haben.
 
@@ -22,7 +21,6 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 1. [10.2.121](#102121)
 1. [10.2.118](#102118)
 1. [10.2.89](#10289)
-1. [10.2.87](#10287)
 1. [10.2.65](#10265)
 1. [10.2.41](#10241)
 <!-- ignoreareaend -->
