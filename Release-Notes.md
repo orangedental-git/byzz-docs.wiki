@@ -14,14 +14,13 @@ Special changes have been made to some points:
 <!-- ignoreareastart -->
 # Major versions
 1. [11.0.0](#1100)
+1. [10.2.151](#102151)
 1. [10.2.149](#102149)
 1. [10.2.146](#102146)
+1. [10.2.142](#102142)
 1. [10.2.121](#102121)
 1. [10.2.118](#102118)
-1. [10.2.116](#102116)
 1. [10.2.89](#10289)
-1. [10.2.87](#10287)
-1. [10.2.78](#10278)
 1. [10.2.65](#10265)
 1. [10.2.41](#10241)
 <!-- ignoreareaend -->
@@ -129,6 +128,11 @@ Special changes have been made to some points:
 * Setup: Server installations can now also be carried out without specifying a database.
 * The search has been fundamentally revised. All search parameters are now saved and re-executed each time the view is accessed. Previous search views are removed as their search parameters are not available and the view would therefore be empty.
 * Other minor bugs have been fixed.
+
+# 10.2.151
+* A change has been made to the DICOM tags when saving OPG-DICOM files.
+* A minor error during VDDS transmission has been fixed.
+* Other minor errors have been fixed.
 
 # 10.2.150
 * A previously incorrectly set DICOM tag is now written correctly when saving OPG images.

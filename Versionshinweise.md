@@ -15,15 +15,14 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 <!-- ignoreareastart -->
 # Hauptversionen
 1. [11.0.0](#1100)
+1. [10.2.151](#102151)
 1. [10.2.149](#102149)
 1. [10.2.146](#102146)
 1. [10.2.142](#102142)
 1. [10.2.121](#102121)
 1. [10.2.118](#102118)
-1. [10.2.116](#102116)
 1. [10.2.89](#10289)
 1. [10.2.87](#10287)
-1. [10.2.78](#10278)
 1. [10.2.65](#10265)
 1. [10.2.41](#10241)
 <!-- ignoreareaend -->
@@ -130,6 +129,11 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Bilder können jetzt per Drag & Drop auch aus dem `Control Center` in die eigenen Ansichten gezogen werden.
 * Setup: Server Installationen können jetzt auch ohne Angabe einer Datenbank vorgenommen werden.
 * Es wurde eine grundlegende Überarbeitung der Suche vorgenommen. Sämtliche Suchparameter werden jetzt gespeichert und bei jedem Betreten der Ansicht neu ausgeführt. Bisherige Such-Ansichten werden entfernt, da deren Suchparameter nicht vorliegen und die Ansicht daher leer wäre.
+* Weitere kleinere Fehler wurden behoben.
+
+# 10.2.151
+* Es wurde eine Änderung bezüglich der DICOM-Tags beim Speichern von OPG-DICOM Dateien vorgenommen.
+* Ein kleiner Fehler bei der VDDS-Übertragung wurde behoben.
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.150
