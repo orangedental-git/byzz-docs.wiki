@@ -34,6 +34,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
   + Patch-Vorgänge werden jetzt über den Reiter "Aktualisierung" vorgenommen.
   + In den Datenbankeinstellungen können jetzt auch neue Datenbanken angelegt werden.
   + Die Angabe und Darstellung der Remoteserver wurde überarbeitet.
+  + Es wurde ein neuer Reiter `Werkzeuge` hinzugefügt über den bestimmte Datenbankaktionen durchgeführt werden können. Die Beschreibung der einzelnen Hilfsmittel finden Sie dort.
 * Bildansicht
   + Die Icons können jetzt über das Systemmenü kleiner angezeigt werden.
   + Ein neues Werkzeug wurde hinzugefügt: `EzOrtho`.
@@ -61,6 +62,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
     * Derzeitig geladener Patient (entspricht dem früheren Verhalten, wird jetzt allerdings auch ausgewählt, wenn keine Email-Adresse hinterlegt ist)
     * Zuletzt ausgewählter Partner 
     * Keine Vorauswahl
+  + Für den E-Mail Versand kann jetzt für die Email der Zielperson angegeben/geändert werden. In diesem Fall erfolgt eine Abfrage, ob diese gespeichert werden soll.
   + Im Exportdialog wurde die Einstellung Exportverzeichnisse erweitert um
     * Vor- und Nachname des Patienten.
     * Nach- und Vorname des Patienten.
@@ -117,9 +119,16 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
   + Es wurden einige graphische und funktionale Anpassungen vorgenommen.
   + Bedienungsanleitungen wurden hinzugefügt und sind über Menü -> Hilfe aufrufbar.
   + Mehrere kleinere Fehler und Unschönheiten wurden beseitigt.
+* Externe Programme
+  + Die Position der globalen Schalter kann jetzt bestimmt werden (vor oder hinter den Objektschaltern).
+  + Das Löschen eines Eintrages muss jetzt bestätigt werden.
+* `dentaleyepad`
+  + Das [dentaleyepad](http://www.dentaleyepad.de) der Firma doctorseyes kommuniziert jetzt direkt mit dem Server Service und benötigt keine weitere Software mehr.
+  + Das Import-Prozedere wird hierdurch hinfällig weswegen der dentaleyepad Import entfernt wurde.
+  + Es kann jetzt ein Exportverzeichnis angegeben werden, in das Bilder hochgeladen werden können, die keinem Patienten zugewiesen sind. Das dentaleyepad kann somit als zusätzliche Aufnahmequelle und byzz als Empfänger-Software genutzt werden. Das Verzeichnis liegt standardmäßig unter "\<byzznxtData\>\Upload".
+* In den VDDS-Optionen kann jetzt angegeben werden, unter welchem Softwarenamen über VDDS importiert werden soll.
 * Stichwörter können jetzt auch aus den Bildparametern heraus angepasst werden (Stichwörter öffnen - Button an der Unterseite des Fensters).
 * Der Mouse-Over-Tooltip enthält jetzt bei Kamerabildern auch die Auflösung.
-* Externe Programme: Die Position der globalen Schalter kann jetzt bestimmt werden (vor oder hinter den Objektschaltern).
 * Die Liste der Besuche in der Suche-Ansicht kann jetzt gefiltert werden.
 * Ein Fehler wurde behoben, durch den gelöschte Benutzer noch als Standard-Login genutzt werden konnten.
 * Globale Historie: Das über Rechtsklick auf selektierten Bildern erscheinende Popup-Menü enthält jetzt als ersten Punkt die Möglichkeit den zugehörigen Patienten zu öffnen.

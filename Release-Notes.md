@@ -34,6 +34,7 @@ Special changes have been made to some points:
   + Patch operations are now done via the "Update" tab.
   + New databases can now be created in the database settings.
   + The specification and display of remote servers has been revised.
+  + A new tab 'Tools' has been added which can be used to perform certain database actions. The description of the individual tools can be found there.
 * Image view
   + Icons can now be displayed smaller via the system menu.
   + A new tool has been added: `EzOrtho`.
@@ -61,6 +62,7 @@ Special changes have been made to some points:
     * Currently loaded patient (corresponds to the previous behavior, but is now also selected if no email address is available)
     * Last selected partner
     * No preselection
+  + You can now specify/change the target person's email for sending emails. In this case, you will be asked whether this should be saved.
   + In the Export dialog, the Export directories setting has been extended to include.
     * First and last name of the patient.
     * Last and first name of the patient.
@@ -117,9 +119,15 @@ Special changes have been made to some points:
   + Some graphical and functional adjustments have been made.
   + Operating instructions have been added and can be accessed via Menu -> Help.
   + Several minor bugs and imperfections have been fixed.
+* External programs
+  + The position of the global switches can now be determined (before or after the object switches).
+  + The deletion of an entry must now be confirmed.
+* `dentaleyepad`
+  + The [dentaleyepad](http://www.dentaleyepad.de/en) from doctorseyes now communicates directly with the server service and no longer requires any additional software.
+  + This makes the import procedure obsolete, which is why the dentaleyepad import has been removed.
+  + An export directory can now be specified to which images that are not assigned to a patient can be uploaded. The dentaleyepad can thus be used as an additional recording source and byzz as the recipient software. The directory is located by default under “\<byzznxtData\>\Upload”.
 * Keywords can now also be adjusted from the image parameters (Open keywords - button at the bottom of the window).
 * The mouse-over tooltip now also contains the resolution for camera images.
-* External programs: The position of the global switches can now be determined (before or after the object switches).
 * The list of visits in the search view can now be filtered.
 * A bug has been fixed where deleted users could still be used as the default login.
 * Global history: The popup menu that appears when right-clicking on selected images now contains the option to open the associated patient as the first item.
