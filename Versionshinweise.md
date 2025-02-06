@@ -72,7 +72,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
   + Allgemein
     * Unter "Beim Öffnen des Patienten" kann jetzt festgelegt werden, welche Bildansichten sichtbar sein sollen. Hierdurch können nicht benötigte Schaltflächen der Seiten- und Werkzeugleiste sowie des Menüs ausgeblendet werden.
     * Unter "Sonstiges" kann jetzt festgelegt werden, dass die Patientenliste nach (1 - 60) Minuten versteckt werden soll.
-  + pa-on: Statt der Standardansicht (PA-Befund) kann hier festgelegt werden, dass bei einer Befundübergabe immer auf die 01-Ansicht angezeigt werden soll.
+  + pa-on: Statt der Standardansicht (PA-Befund) kann hier festgelegt werden, dass bei einer Befundübergabe immer die 01-Ansicht angezeigt werden soll.
 * Folgende Ansichten und Dialoge wurden überarbeitet
   + Dokumente
   + Serien
