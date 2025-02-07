@@ -133,6 +133,7 @@ Special changes have been made to some points:
 * Global history: The popup menu that appears when right-clicking on selected images now contains the option to open the associated patient as the first item.
 * EzRay parameters are now also read out if the device is connected to another workstation.
 * Images can now also be dragged and dropped from the 'Control Center' into your own views.
+* OBJ models that do not comply with the standard and contain vertices with color information are now displayed correctly.
 * Setup: Server installations can now also be carried out without specifying a database.
 * The search has been fundamentally revised. All search parameters are now saved and re-executed each time the view is accessed. Previous search views are removed as their search parameters are not available and the view would therefore be empty.
 * Other minor bugs have been fixed.
