@@ -1,7 +1,7 @@
 * [Home](Home)
   * [byzz-Wiki-de](byzz-Wiki-de)
     * [Systemanforderungen](Systemanforderungen)
-    * [Freigabe für Betriebssyteme](Freigabe-für-Betriebssyteme)
+    * [Freigabe von Betriebssystemen für Geräte](Freigabe-von-Betriebssystemen-für-Geräte)
     * [Versionshinweise](Versionshinweise)
     * [Checkliste für Installationen in Kliniken](Checkliste-für-Installationen-in-Kliniken)
     * [Spezifikationen](Spezifikationen)
