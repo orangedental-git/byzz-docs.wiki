@@ -14,6 +14,8 @@
 | PaX-Primo (Netzwerk / Grabberkarte PCI) | 011-xxxx / Nxxxx | Windows 10 |
 | PaX-Uni Basic / PaX-Uni Basic OP | 049-xxxx / Unixxxx | Windows 10 |
 
+\* Windows 11 möglich (Grabberkartentausch / Firmwareupdate durch Werkstechniker erforderlich)
+
 # DVT
 
 | Bezeichnung | Seriennummer | Betriebssystem |
