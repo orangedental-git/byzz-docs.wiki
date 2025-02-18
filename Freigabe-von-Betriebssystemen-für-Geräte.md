@@ -1,3 +1,5 @@
+In der folgenden Übersicht finden Sie die Informationen welche Geräte für welche Betriebssysteme freigegeben sind.
+
 1. [OPG](#opg)
 1. [DVT](#dvt)
 1. [Intraoral](#jntraoral)
@@ -35,8 +37,8 @@
 | Bezeichnung | Betriebssystem |
 | - | - |
 | EZ Sensor HD | Windows 11 |
-| x-on scan | Windows 11 |
 | VSP Scanner | Windows 11 |
+| x-on scan | Windows 11 |
 | x-on nxt | Windows 11 |
 
 # Kameras
@@ -45,5 +47,5 @@
 | - | - |
 | EZ Cam | Windows 11 |
 | c-on nxt | Windows 11 |
-| c-on III | Windows 10 nur 32-Bit Systeme |
-| x-on nxt | Windows 11 |
+<!-- | x-on nxt | Windows 11 |
+| c-on III | Windows 10 nur 32-Bit Systeme | -->
