@@ -17,7 +17,7 @@ VERSION 11.0.0
 
 ## Operating system
 * Desktop operating system: **[Windows 10](https://en.wikipedia.org/wiki/Windows_10) (64 bit only), [11](https://en.wikipedia.org/wiki/Windows_11)**
-* Server operating system: **[Windows 2016](https://en.wikipedia.org/wiki/Windows_Server_2016), [2019](https://en.wikipedia.org/wiki/Windows_Server_2019), [2022](https://en.wikipedia.org/wiki/Windows_Server_2022)**
+* Server operating system: **[Windows 2016](https://en.wikipedia.org/wiki/Windows_Server_2016), [2019](https://en.wikipedia.org/wiki/Windows_Server_2019), [2022](https://en.wikipedia.org/wiki/Windows_Server_2022), [2025](https://en.wikipedia.org/wiki/Windows_Server_2025)**
 
 **Notes**
 * Please note that we can only guarantee proper operation of byzz nxt on natively installed Microsoft Windows operating systems (examples of non-native systems: virtual machines, Parallels, Virtualbox, Wine, Boot Camp, etc.).
