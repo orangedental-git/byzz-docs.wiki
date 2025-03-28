@@ -2,7 +2,7 @@ In der folgenden Übersicht finden Sie die Informationen welche Geräte für wel
 
 1. [OPG](#opg)
 1. [DVT](#dvt)
-1. [Intraoral](#jntraoral)
+1. [Intraoral](#intraoral)
 1. [Kameras](#kameras)
 
 # OPG
