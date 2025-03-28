@@ -13,7 +13,7 @@ Special changes have been made to some points:
 
 <!-- ignoreareastart -->
 # Major versions
-1. [11.1.0](#1100)
+1. [11.1.0](#1110)
 1. [10.2.151](#102151)
 1. [10.2.149](#102149)
 1. [10.2.146](#102146)
