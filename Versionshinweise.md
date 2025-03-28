@@ -13,7 +13,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 
 <!-- ignoreareastart -->
 # Hauptversionen
-1. [11.0.0](#1100)
+1. [11.1.0](#1100)
 1. [10.2.151](#102151)
 1. [10.2.149](#102149)
 1. [10.2.146](#102146)
@@ -25,7 +25,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 1. [10.2.41](#10241)
 <!-- ignoreareaend -->
 
-# 11.0.0
+# 11.1.0
 `Änderung der Client-Server-Kommunikation` `Änderung des Suchprozesses`
 * Es wurde eine grundlegende Überarbeitung der Kommunikation zwischen Clients und Server vorgenommen. Diese erfolgt jetzt über http.
 * `Server Konfigurator`
@@ -72,6 +72,8 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
   + Allgemein
     * Unter "Beim Öffnen des Patienten" kann jetzt festgelegt werden, welche Bildansichten sichtbar sein sollen. Hierdurch können nicht benötigte Schaltflächen der Seiten- und Werkzeugleiste sowie des Menüs ausgeblendet werden.
     * Unter "Sonstiges" kann jetzt festgelegt werden, dass die Patientenliste nach (1 - 60) Minuten versteckt werden soll.
+  + Zoom-Einstellungen wurden entfernt. Die Einstellung des Highlight-Tools befindet sich jetzt am Tool wenn dieses in der Werkzeugleiste sichtbar ist.
+  + Anordnungs-Einstellungen wurden entfernt. Diese befinden sich jetzt in der Statusleiste des Hauptfensters.
   + pa-on: Statt der Standardansicht (PA-Befund) kann hier festgelegt werden, dass bei einer Befundübergabe immer die 01-Ansicht angezeigt werden soll.
 * Folgende Ansichten und Dialoge wurden überarbeitet
   + Dokumente

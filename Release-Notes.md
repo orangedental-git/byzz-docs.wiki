@@ -13,7 +13,7 @@ Special changes have been made to some points:
 
 <!-- ignoreareastart -->
 # Major versions
-1. [11.0.0](#1100)
+1. [11.1.0](#1100)
 1. [10.2.151](#102151)
 1. [10.2.149](#102149)
 1. [10.2.146](#102146)
@@ -25,7 +25,7 @@ Special changes have been made to some points:
 1. [10.2.41](#10241)
 <!-- ignoreareaend -->
 
-# 11.0.0
+# 11.1.0
 `Change of client-server communication` `Change of the search process`
 * A fundamental revision of the communication between clients and server has been made. This is now done via http.
 * `Server Configurator`
@@ -72,6 +72,8 @@ Special changes have been made to some points:
   + General:
     * Under "When opening the patient", you can now specify which screen views should be visible. This can be used to hide buttons on the sidebar, toolbar and menu that are not required.
     * Under "Other" you can now specify that the patient list should be hidden after (1 - 60) minutes.
+  + Zoom settings have been removed. The highlight tool setting is now located on the tool when it is visible in the toolbar.
+  + Arrangement settings have been removed. These are now located in the status bar of the main window.
   + pa-on: Instead of the standard view (PA findings), you can specify here that the 01 view should always be displayed when transferring findings.
 * The following views and dialogs have been revised
   + Documents
