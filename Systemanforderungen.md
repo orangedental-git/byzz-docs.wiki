@@ -255,8 +255,8 @@ Wir empfehlen nach Bedarf folgende Verzeichnisse mit Ausnahmen zu versehen:
 | - | - | :-: | :-: |
 | **C:\ProgramData\byzz nxt** | Lokale Einstellungen und Logdateien von byzz | x | x |
 | **C:\Program Files\byzz nxt** | Programmdateien von byzz | x | x |
-| **C:\Program Files\PostgreSQL\15\bin** | Programmdateien von Postgres |  | x |
-| **C:\PostgresDB\15\Data** | Enthält die Datenbank Dateien von Postgres |  | x |
+| **C:\Program Files\PostgreSQL\17\bin** | Programmdateien von Postgres |  | x |
+| **C:\PostgresDB\17\Data** | Enthält die Datenbank Dateien von Postgres |  | x |
 | **C:\byzznxtData** | Dokumente und Bilder von byzz |  | x |
 
 Beachten sie bitte, dass es sich hierbei um die Standardpfade handelt und sie diese gegebenenfalls für ihr System anpassen müssen.
@@ -267,5 +267,5 @@ Mit byzz Maintenance können sie Datensicherungen aller relevanten byzz Daten vo
 
 | Verzeichnis | Inhalt |
 | - | - |
-| **C:\PostgresDB\15\Data** | Enthält die Datenbank Dateien von Postgres. Diese enthalten ihrerseits u.a. alle Patientendaten, Informationen zu allen Dokumenten (Bilder) und deren Zuordnungen, Informationen zu den Ansichten, etc...  |
+| **C:\PostgresDB\17\Data** | Enthält die Datenbank Dateien von Postgres. Diese enthalten ihrerseits u.a. alle Patientendaten, Informationen zu allen Dokumenten (Bilder) und deren Zuordnungen, Informationen zu den Ansichten, etc...  |
 | **C:\byzznxtData** | Dokumente und Bilder von byzz. Auch Thumbnails werden hier gespeichert (werden neu erzeugt, wenn nicht vorhanden). |
