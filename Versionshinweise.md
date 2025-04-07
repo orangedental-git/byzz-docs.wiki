@@ -14,6 +14,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 <!-- ignoreareastart -->
 # Hauptversionen
 1. [11.1.0](#1110)
+1. [10.2.152](#102152)
 1. [10.2.151](#102151)
 1. [10.2.149](#102149)
 1. [10.2.146](#102146)
@@ -139,6 +140,21 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * OBJ-Modelle die nicht dem Standard entsprechen und Vertices mit Farbinformationen enthalten werden jetzt korrekt dargestellt.
 * Setup: Server Installationen können jetzt auch ohne Angabe einer Datenbank vorgenommen werden.
 * Es wurde eine grundlegende Überarbeitung der Suche vorgenommen. Sämtliche Suchparameter werden jetzt gespeichert und bei jedem Betreten der Ansicht neu ausgeführt. Bisherige Such-Ansichten werden entfernt, da deren Suchparameter nicht vorliegen und die Ansicht daher leer wäre.
+* Weitere kleinere Fehler wurden behoben.
+
+# 10.2.152
+* Ein Fehler wurde behoben, durch den das Programm in den Login-Bildschirm gesprungen ist, anstatt sich zu beenden.
+* Ein Fehler wurde behoben, durch den die Einstellungsdatei beschädigt werden konnte.
+* Ein Fehler wurde behoben, durch den viele Fenster gleichzeitig geöffnet wurden.
+* Externe Behandler werden jetzt nicht mehr im Login-Bildschirm aufgeführt.
+* In der Praxisverwaltung wurde ein Schalter eingebaut, mit dem externe Behandler angezeigt werden können.
+* Ein Fehler bezüglich Ez3Di und Screenshots wurde behoben.
+* Ein Fehler bei der Sensortyp-Auswahl von VistaEasy wurde behoben.
+* Ein VDDS-Fehler wurde behoben, durch den keine Bilder übertragen wurden.
+* Ein Fehler wurde behoben, durch den nach der Migration Röntgeneinrichtungen mit Sensortyp Demo gesetzt war.
+* Ein Fehler wurde behoben, durch den die Bildvergleichsoption nicht mehr abwählbar war.
+* Ein Fehler wurde behoben durch den alte Serverinstallationen während des Setups nicht korrekt aktualisiert wurden.
+* Der pa-on XML-Export gibt jetzt auch die PUS-Werte aus.
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.151
