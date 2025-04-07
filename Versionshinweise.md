@@ -151,9 +151,9 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Ein Fehler bezüglich Ez3Di und Screenshots wurde behoben.
 * Ein Fehler bei der Sensortyp-Auswahl von VistaEasy wurde behoben.
 * Ein VDDS-Fehler wurde behoben, durch den keine Bilder übertragen wurden.
-* Ein Fehler wurde behoben, durch den nach der Migration Röntgeneinrichtungen mit Sensortyp Demo gesetzt war.
+* Ein Fehler wurde behoben, durch den nach der Migration Röntgeneinrichtungen mit Sensortyp Demo gesetzt waren.
 * Ein Fehler wurde behoben, durch den die Bildvergleichsoption nicht mehr abwählbar war.
-* Ein Fehler wurde behoben durch den alte Serverinstallationen während des Setups nicht korrekt aktualisiert wurden.
+* Ein Fehler wurde behoben, durch den alte Serverinstallationen während des Setups nicht korrekt aktualisiert wurden.
 * Der pa-on XML-Export gibt jetzt auch die PUS-Werte aus.
 * Weitere kleinere Fehler wurden behoben.
 
