@@ -231,12 +231,12 @@ Clinic
 # Requirements for clinic installations
 
 ## Operating system
-[Microsoft Windows Server 2019](https://en.wikipedia.org/wiki/Windows_Server_2019) or higher
+[Microsoft Windows Server 2019](https://en.wikipedia.org/wiki/Windows_Server_2019) or higher.
 
 ## Database
 If Microsoft SQL is to be used instead of the supplied PostgreSQL:
 
-[Microsoft SQL Server 2019](https://en.wikipedia.org/wiki/Microsoft_SQL_Server) or higher
+[Microsoft SQL Server 2019](https://en.wikipedia.org/wiki/Microsoft_SQL_Server) or higher.
 
 <!--
 ===============================================================================

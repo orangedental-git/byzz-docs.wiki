@@ -33,7 +33,7 @@ VERSION 11.0.0
   * **Intel:** [Skylake Mikroarchitektur](https://de.wikipedia.org/wiki/Intel-Skylake-Mikroarchitektur) oder höher (siehe auch [Intel-Core-i-Serie](https://de.wikipedia.org/wiki/Intel-Core-i-Serie))
 * Bildschirmauflösung: 1280x1024
 * Client-Installation: 2 GB freier Speicherplatz auf der Festplatte
-* Client-Server-Installation: 500 GB freier Speicherplatz auf der Festplatte (hängt von dem Umfang des erworbenen byzz Pakets, der Anzahl der Patienten und der Art der Daten ab). Werden die Patienten-Daten auf einem anderen Speichersystem (z.B. [NAS](https://de.wikipedia.org/wiki/Network_Attached_Storage)) ausgelagert, benötigt der Server ein Minimum von 4 GB freien Speicherplatz auf der Festplatte
+* Client-Server-Installation: 500 GB freier Speicherplatz auf der Festplatte (hängt von dem Umfang des erworbenen byzz Pakets, der Anzahl der Patienten und der Art der Daten ab). Werden die Patienten-Daten auf einem anderen Speichersystem (z.B. [NAS](https://de.wikipedia.org/wiki/Network_Attached_Storage)) ausgelagert, benötigt der Server ein Minimum von 4 GB freien Speicherplatz auf der Festplatte.
 
 ## Empfohlene Ausstattung
 * 16 GB Arbeitsspeicher oder mehr
@@ -232,12 +232,12 @@ Clinic
 # Voraussetzungen für Installationen in Kliniken
 
 ## Betriebssystem
-[Microsoft Windows Server 2019](https://de.wikipedia.org/wiki/Windows_Server_2019) oder höher
+[Microsoft Windows Server 2019](https://de.wikipedia.org/wiki/Windows_Server_2019) oder höher.
 
 ## Datenbank
 Falls statt der mitgelieferten PostgreSQL Microsoft SQL verwendet werden soll:
 
-[Microsoft SQL Server 2019](https://de.wikipedia.org/wiki/Microsoft_SQL_Server#SQL_Server_2019) oder höher
+[Microsoft SQL Server 2019](https://de.wikipedia.org/wiki/Microsoft_SQL_Server#SQL_Server_2019) oder höher.
 
 <!--
 ===============================================================================
