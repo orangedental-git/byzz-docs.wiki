@@ -27,7 +27,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 <!-- ignoreareaend -->
 
 # 11.1.0
-`Änderung der Client-Server-Kommunikation` `Änderung des Suchprozesses`
+`Änderung der Client-Server-Kommunikation` `Änderung des Suchprozesses` `Mergen von Datenbanken`
 * Es wurde eine grundlegende Überarbeitung der Kommunikation zwischen Clients und Server vorgenommen. Diese erfolgt jetzt über http.
 * `Server Konfigurator`
   + Lizenzierungen können jetzt auch hier vorgenommen werden.
@@ -114,6 +114,9 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Migration
   + Die Dauer der Migration konnte sich zwischen der Log-Ausgabe und der Ergebnis-Darstellung unterscheiden - dies wurde behoben.
   + Nach erfolgreicher Migration wird die .mdb Datei umbenannt.
+* Neues Programm: `byzz Merge Migrator`
+  + Der Merge Migrator wurde hinzugefügt und ermöglicht das Zusammenführen (Mergen) von Datenbanken in eine Zieldatenbank.
+  + Außerdem wurden die Möglichkeiten der DICOMDIR- und PACS-Migrationen aus dem byzz Migrator hierhin verschoben.
 * Es wurden folgende Sprachen hinzugefügt:
   + Dänisch
   + Italienisch
@@ -140,6 +143,12 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * OBJ-Modelle die nicht dem Standard entsprechen und Vertices mit Farbinformationen enthalten werden jetzt korrekt dargestellt.
 * Setup: Server Installationen können jetzt auch ohne Angabe einer Datenbank vorgenommen werden.
 * Es wurde eine grundlegende Überarbeitung der Suche vorgenommen. Sämtliche Suchparameter werden jetzt gespeichert und bei jedem Betreten der Ansicht neu ausgeführt. Bisherige Such-Ansichten werden entfernt, da deren Suchparameter nicht vorliegen und die Ansicht daher leer wäre.
+* Weitere kleinere Fehler wurden behoben.
+
+# 10.2.153
+* Ein Fehler wurde behoben, bei dem mehrmaliges Öffnen eines DVT's mit Ez3D-i in schneller Folge zum Absturz führen konnte.
+* Ein Fehler bei Drag and Drop Vorgängen, wenn sich der Client nicht in einer Domäne befindet, wurde behoben.
+* Ein sehr selten auftretender Fehler wurde behoben, durch den bei der Migration Patientennummern mit Leerzeichen falsch übertragen wurden.
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.152

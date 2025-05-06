@@ -14,6 +14,7 @@ Special changes have been made to some points:
 <!-- ignoreareastart -->
 # Major versions
 1. [11.1.0](#1110)
+1. [10.2.152](#102152)
 1. [10.2.151](#102151)
 1. [10.2.149](#102149)
 1. [10.2.146](#102146)
@@ -26,7 +27,7 @@ Special changes have been made to some points:
 <!-- ignoreareaend -->
 
 # 11.1.0
-`Change of client-server communication` `Change of the search process`
+`Change of client-server communication` `Change of the search process` `Merge Databases`
 * A fundamental revision of the communication between clients and server has been made. This is now done via http.
 * `Server Configurator`
   + Licensing can now also be done here.
@@ -113,6 +114,9 @@ Special changes have been made to some points:
 * Migration
   + The duration of the migration could differ between the log output and the result display - this has been fixed.
   + After successful migration, the .mdb file is renamed.
+* New program: `byzz Merge Migrator`
+  + The Merge Migrator has been added and enables the merging of databases into a target database.
+  + In addition, the options for DICOMDIR and PACS migrations have been moved here from the byzz Migrator.
 * The following languages have been added:
   + Danish
   + Italian
@@ -138,6 +142,27 @@ Special changes have been made to some points:
 * OBJ models that do not comply with the standard and contain vertices with color information are now displayed correctly.
 * Setup: Server installations can now also be carried out without specifying a database.
 * The search has been fundamentally revised. All search parameters are now saved and re-executed each time the view is accessed. Previous search views are removed as their search parameters are not available and the view would therefore be empty.
+* Other minor bugs have been fixed.
+
+# 10.2.153
+* Fixed a bug where opening a DVT with Ez3D-i multiple times in quick succession could lead to a crash.
+* A bug with drag and drop operations when the client is not in a domain has been fixed.
+* Fixed a very rare bug that caused patient numbers with spaces to be transferred incorrectly during migration.
+* Other minor errors have been fixed.
+
+# 10.2.152
+* Fixed a bug that caused the program to jump to the login screen instead of exiting.
+* Fixed a bug that could corrupt the settings file.
+* Fixed a bug that caused many windows to open at the same time.
+* External practitioners are no longer listed in the login screen.
+* A switch has been added to the practice administration to display external practitioners.
+* A bug regarding Ez3Di and screenshots has been fixed.
+* An error in the VistaEasy sensor type selection has been fixed.
+* Fixed a VDDS error that prevented images from being transferred.
+* Fixed a bug that caused X-ray devices with sensor type Demo to be set after migration.
+* Fixed a bug where the image comparison option could no longer be deselected.
+* Fixed a bug where old server installations were not updated correctly during setup.
+* The pa-on XML export now also outputs the PUS values.
 * Other minor bugs have been fixed.
 
 # 10.2.151
