@@ -23,7 +23,7 @@ Sie können sich auch ohne die Angabe von /app mit dem Server verbinden und star
 
 # Zugriff über App
 
-Installieren Sie hierzu zunächst die byzz App aus dem Apple App Store (für iPad oder MacOS) oder aus dem Playstore (Android Pad). Gehen Sie dazu mit Ihrem Tablet oder MacOS in den jeweiligen Store und geben Sie dort in der Suche `orangedental` ein. Wählen Sie im nächsten Schritt die App `byzz` aus und installieren Sie diese auf Ihrem Gerät.
+Installieren Sie im ersten Schritt die byzz App aus dem Apple App Store (für iPad oder MacOS) oder aus dem Playstore (Android Pad). Gehen Sie dazu mit Ihrem Tablet oder MacOS in den jeweiligen Store und geben Sie dort in der Suche `orangedental` ein. Wählen Sie im nächsten Schritt die App `byzz` aus und installieren Sie diese auf Ihrem Gerät.
 
 ## Start der App
 
