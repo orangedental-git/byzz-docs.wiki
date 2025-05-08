@@ -1,4 +1,4 @@
-Neben der bekannten Desktop-Applikation haben Sie mit byzz 11 eine weitere Möglichkeit Bilder auf unterschiedlichsten Systemen und Platformen zu betrachten.
+Neben der bekannten Desktop-Applikation haben Sie mit byzz 11 eine weitere Möglichkeit, Bilder auf unterschiedlichsten Systemen und Platformen zu betrachten.
 
 1. [Zugriff über Browser](#zugriff-über-browser)
 1. [Zugriff über App](#zugriff-über-app)
@@ -7,11 +7,11 @@ Neben der bekannten Desktop-Applikation haben Sie mit byzz 11 eine weitere Mögl
 1. [Hauptansicht](#hauptansicht)
 1. [Bildansicht](#bildansicht)
 
-Innerhalb Ihres Praxisnetzwerkes können Sie über jeden beliebigen Browser oder die entsprechende Mobile-App auf den Server Service von byzz 11 zugreifen und erhalten somit die Möglichkeit auch ohne die bisherige Desktop-Applikation Bilder zu betrachten.
+Innerhalb Ihres Praxisnetzwerkes können Sie über jeden beliebigen Browser oder die entsprechende mobile App auf den Serverdienst von byzz 11 zugreifen und haben so die Möglichkeit, Bilder auch ohne die bisherige Desktop-Applikation zu betrachten.
 
 # Zugriff über Browser
 
-Öffnen Sie hierzu von einem beliebigen PC aus einen beliebigen Browser (z.B. Chrome, Firefox, Edge, Safari) und geben in die Adressleiste die Adresse des Servers an, auf dem der Server Dienst von byzz läuft.
+Öffnen Sie dazu von einem beliebigen PC aus einen beliebigen Browser (z.B. Chrome, Firefox, Edge, Safari) und geben Sie in der Adresszeile die Adresse des Servers ein, auf dem der byzz-Serverdienst läuft.
 
 > Beispiel: http://\<servername\>:8100/app
 
