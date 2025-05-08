@@ -4,6 +4,7 @@
     * [Freigabe von Betriebssystemen für Geräte](Freigabe-von-Betriebssystemen-für-Geräte)
     * [Versionshinweise](Versionshinweise)
     * [Checkliste für Installationen in Kliniken](Checkliste-für-Installationen-in-Kliniken)
+    * [Anleitung für die App](Anleitung-für-die-App)
     * [Spezifikationen](Spezifikationen)
       * [Externe Programme](Externe-Programme)
   * [byzz-Wiki-en](byzz-Wiki-en)

@@ -1,0 +1,108 @@
+# Überblick über die Browser- und Mobile-Apps
+
+Neben der bekannten Desktop-Applikation haben Sie mit byzz 11 eine weitere Möglichkeit Bilder auf unterschiedlichsten Systemen und Platformen zu betrachten.
+
+1. [Zugriff über Browser](#zugriff-über-browser)
+1. [Zugriff über App](#zugriff-über-app)
+1. [Login](#login)
+1. [Patienten](#patienten)
+1. [Hauptansicht](#hauptansicht)
+1. [Bildansicht](#bildansicht)
+
+Innerhalb Ihres Praxisnetzwerkes können Sie über jeden beliebigen Browser oder die entsprechende Mobile-App auf den Server Service von byzz 11 zugreifen und erhalten somit die Möglichkeit auch ohne die bisherige Desktop-Applikation Bilder zu betrachten.
+
+# Zugriff über Browser
+
+Öffnen Sie hierzu von einem beliebigen PC aus einen beliebigen Browser (z.B. Chrome, Firefox, Edge) und geben in die Adressleiste die Adresse des Servers an, auf dem der Server Dienst von byzz läuft.
+
+Beispiel: http://\<servername\>:8100/app
+
+Sie können sich auch ohne die Angabe von /app mit dem Server verbinden und starten auf der Root-Page von byzz:
+
+![Screenshot der Root-Page von byzz.](./assets/images/root.jpg)
+
+Über den oberen Button starten Sie die App und über den unteren den Download der Desktop-Applikation.
+
+# Zugriff über App
+
+Installieren Sie hierzu zunächst die byzz App aus dem Apple App Store (für iPad oder MacOS) oder aus dem Playstore (Android Pad). Geben Sie dazu in dem jeweiligen Store in der Suche `orangedental` ein und wählen im nächsten Schritt die `byzz` App aus.
+
+## Start der App
+
+Sobald Sie die App das erste Mal starten, gelangen Sie in den Verbindungs-Screen. Geben Sie hier das Protokoll, den Servernamen sowie den Port an:
+
+* Linke Box: Auswahl zwischen http (Standard) und https.
+* Mittlere Box: Name des Servers auf dem der byzz Server Service läuft.
+* Rechte Box: Der Port, unter dem der byzz Server Service läuft (Standard ist 8100).
+
+Anschließend klicken/tippen Sie auf `Login`.
+
+# Login
+
+Im Login-Screen wählen Sie den gewünschten Benutzer aus und geben dessen Passwort an. Für den Fall, dass mehrere Praxen und/oder auch Abteilungen in der Praxisverwaltung von byzz eingerichtet wurden, erscheinen hier zusätzliche Felder, um die jeweilige Praxis/Abteilung auszuwählen.
+
+Benutzer, die nicht zu den Administratoren gehören, können außerdem als Standardbenutzer festgelegt werden, so dass Sie den Login zukünftig überspringen können.
+
+# Patienten
+
+Nach dem erfolgreichen Login erscheint die Hauptansicht und die Patientenliste öffnet sich auf der linken Seite automatisch<sup>1</sup> oder wenn Sie auf den orangenen, vertikalen Balken auf der linken Seite klicken/tippen.
+
+Öffnen Sie einen Patienten, indem Sie diesen in der Liste auswählen. Hierdurch wird die Patientenliste automatisch geschlossen. Geöffnete Patienten werden beim Öffnen der Patientenliste orange hinterlegt. Durch erneute Auswahl des bereits geöffneten Patienten wird dieser geschlossen.
+
+Im Suche-Feld oberhalb der Liste können Sie die Liste hinsichtlich des Nachnamens filtern und so unnötig lange Scrollvorgänge reduzieren.
+
+*<sup>1</sup> Dieses Verhalten kann in den Einstellungen geändert werden*.
+
+# Hauptansicht
+
+In der obersten Leiste der Hauptansicht wird mittig der Praxisname und rechts der eingeloggte Benutzer angezeigt. Mit Klick/Tipp auf den Benutzer können Sie außerdem die [Einstellungen](#einstellungen) anpassen.
+
+Sobald ein Patient geöffnet wurde, wird unterhalb der obersten Leiste links der Name des Patienten, sowie auf der rechten Seite sein Geburtsdatum angezeigt. Den größten Teil der Hauptansicht nehmen alle die zu diesem Patienten verfügbaren Bilder und Dokumente ein, die jeweils als Vorschaubild (Thumbnail) angezeigt werden, wobei die neuesten Dokumente immer an oberster Stelle stehen. Sie können über die verschiedenen Reiter die dargestellten Bilder entsprechend ihrem Bildtyp (Kategorie) einschränken.
+
+Mit Klick/Tipp auf ein Bild gelangen Sie in die [Bildansicht](#bildansicht), die das ausgewählte Bild in einer Vollansicht darstellt.
+
+## Einstellungen
+
+Folgende Einstellungen und Aktionen können ausgeführt werden:
+
+* `Patientenliste nach Auswahl des Patienten schließen` sorgt dafür, dass die Patientenliste sofort geschlossen wird, sobald ein Patient ausgewählt wurde.
+* `Datum auf Thumbnails anzeigen` stellt auf jedem Vorschaubild unten links das Erstelldatum des Bildes dar.
+* `Navigationselemente sofort beim Öffnen des Bildes anzeigen` zeigt alle Oberflächenelemente beim Betreten der [Bildansicht](#bildansicht).
+* `Konstanzpatienten anzeigen` ist standardmäßig deaktiviert und sortiert Konstanzpatienten aus der Patientenliste aus.
+* Über eine Flaggenauswahl werden Texte der App entsprechend der zugehörigen Sprache dargestellt.
+* `Abmelden` loggt den aktuellen Benutzer aus und springt zurück zum [Login](#login).
+
+## Bildinformationen
+
+Mit Klick/Tipp auf das `i` in der rechten oberen Ecke eines jeden Vorschaubildes öffnet sich auf der rechten Seite eine scrollbare Leiste, die die wichtigsten Informationen zum Bild und des Patienten (ganz unten) anzeigt.
+
+Mit Klick/Tipp auf das `X` rechts oben oder in einen beliebigen Bereich außerhalb wird diese Anzeige wieder geschlossen.
+
+# Bildansicht
+
+In der Bildansicht werden standardmäßig zusätzliche Elemente und Informationen angezeigt<sup>1</sup>:
+* Links oben: Pfeil nach links, um zurück zur [Hauptansicht](#hauptansicht) zu gelangen, sowie daneben das Aufnahmedatum des Bildes
+* Mittig oben: Der Titel des Bildes, bzw. alternativ der Dateiname (ohne Endung), wenn kein Titel vorliegt.
+* Rechts oben: Symbol zum Öffnen der [Bildinformationen](#bildinformationen).
+* Vertikal mittig links und rechts: Pfeile, um entsprechend zum vorherigen oder nächsten Bild zu gelangen.
+* Unten: Übersicht über alle Bilder, die zur aktuellen Kategorie gehören.
+
+Mit einem einfachen Klick/Tipp blenden Sie alle Oberflächenelemente aus. Mit erneutem einfachen Klick/Tipp blenden Sie diese wieder ein.
+
+Sie können außerdem in den Einstellung festlegen, ob die Oberflächenelemente und Informationen beim Öffnen der Bildansicht bereits sichtbar sind (Standard) oder nicht.
+
+## Navigation
+
+Mit Klick/Tipp auf die Pfeile links/rechts gelangen Sie zum vorherigen/nächsten Bild der aktuellen Kategorie. Alternativ können Sie auch eine Wischbewegung nach links/rechts ausführen. Sobald der Anfang bzw. das Ende der Liste erreicht ist, wird mit dem nächsten Wisch bzw. dem nächsten Klick/Tipp auf einen der Pfeile zum Ende/Anfang der Liste gesprungen.
+
+## Zoom
+
+In der Vollansicht eines Bildes können Sie über das Mausrad (nach oben drehen), bzw. über die übliche 2-Finger Geste entsprechend zoomen. Mit Doppelklick bzw. Doppeltipp können Sie auf ein bestimmtes Level in das Bild zoomen.
+
+Drehen Sie das Mausrad in die entgegensetzte Richtung, bzw. mit der entgegengesetzten 2-Finger Geste zoomen Sie wieder raus. Ein Doppelklick/Doppeltipp in stark gezoomte Bilder verläßt den Zoom-Modus ebenfalls.
+
+## Bildausschnitt verschieben
+
+In reingezoomten Bilden können Sie über die gedrückte, linke Maustaste bzw. mit aufgelegtem Finger und einer Wischbewegung den Bildausschnitt verschieben.
+
+
