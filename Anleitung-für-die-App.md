@@ -1,5 +1,3 @@
-# Überblick über die Browser- und Mobile-Apps
-
 Neben der bekannten Desktop-Applikation haben Sie mit byzz 11 eine weitere Möglichkeit Bilder auf unterschiedlichsten Systemen und Platformen zu betrachten.
 
 1. [Zugriff über Browser](#zugriff-über-browser)
@@ -13,15 +11,15 @@ Innerhalb Ihres Praxisnetzwerkes können Sie über jeden beliebigen Browser oder
 
 # Zugriff über Browser
 
-Öffnen Sie hierzu von einem beliebigen PC aus einen beliebigen Browser (z.B. Chrome, Firefox, Edge) und geben in die Adressleiste die Adresse des Servers an, auf dem der Server Dienst von byzz läuft.
+Öffnen Sie hierzu von einem beliebigen PC aus einen beliebigen Browser (z.B. Chrome, Firefox, Edge, Safari) und geben in die Adressleiste die Adresse des Servers an, auf dem der Server Dienst von byzz läuft.
 
-Beispiel: http://\<servername\>:8100/app
+> Beispiel: http://\<servername\>:8100/app
 
 Sie können sich auch ohne die Angabe von /app mit dem Server verbinden und starten auf der Root-Page von byzz:
 
 ![Screenshot der Root-Page von byzz.](./assets/images/root.jpg)
 
-Über den oberen Button starten Sie die App und über den unteren den Download der Desktop-Applikation.
+Über den oberen Button starten Sie die App (und gelangen anschließend zum [Login](#login)) und über den unteren den Download der Desktop-Applikation.
 
 # Zugriff über App
 
@@ -35,7 +33,7 @@ Sobald Sie die App das erste Mal starten, gelangen Sie in den Verbindungs-Screen
 * Mittlere Box: Name des Servers auf dem der byzz Server Service läuft.
 * Rechte Box: Der Port, unter dem der byzz Server Service läuft (Standard ist 8100).
 
-Anschließend klicken/tippen Sie auf `Login`.
+Anschließend tippen Sie auf `Login`.
 
 # Login
 
@@ -55,7 +53,7 @@ Im Suche-Feld oberhalb der Liste können Sie die Liste hinsichtlich des Nachname
 
 # Hauptansicht
 
-In der obersten Leiste der Hauptansicht wird mittig der Praxisname und rechts der eingeloggte Benutzer angezeigt. Mit Klick/Tipp auf den Benutzer können Sie außerdem die [Einstellungen](#einstellungen) anpassen.
+In der obersten Leiste der Hauptansicht wird mittig der Praxisname und rechts der eingeloggte Benutzer angezeigt. Mit Klick/Tipp auf den Benutzer können Sie außerdem die [Einstellungen](#einstellungen) anpassen. Ein Klick/Tipp auf das Logo links oben öffnet die [orangedental Webseite](https://orangedental.de) über den Standardbrowser.
 
 Sobald ein Patient geöffnet wurde, wird unterhalb der obersten Leiste links der Name des Patienten, sowie auf der rechten Seite sein Geburtsdatum angezeigt. Den größten Teil der Hauptansicht nehmen alle die zu diesem Patienten verfügbaren Bilder und Dokumente ein, die jeweils als Vorschaubild (Thumbnail) angezeigt werden, wobei die neuesten Dokumente immer an oberster Stelle stehen. Sie können über die verschiedenen Reiter die dargestellten Bilder entsprechend ihrem Bildtyp (Kategorie) einschränken.
 
@@ -76,12 +74,12 @@ Folgende Einstellungen und Aktionen können ausgeführt werden:
 
 Mit Klick/Tipp auf das `i` in der rechten oberen Ecke eines jeden Vorschaubildes öffnet sich auf der rechten Seite eine scrollbare Leiste, die die wichtigsten Informationen zum Bild und des Patienten (ganz unten) anzeigt.
 
-Mit Klick/Tipp auf das `X` rechts oben oder in einen beliebigen Bereich außerhalb wird diese Anzeige wieder geschlossen.
+Mit Klick/Tipp auf das `X` rechts oben oder in einen beliebigen Bereich außerhalb der Leiste wird diese wieder geschlossen.
 
 # Bildansicht
 
 In der Bildansicht werden standardmäßig zusätzliche Elemente und Informationen angezeigt<sup>1</sup>:
-* Links oben: Pfeil nach links, um zurück zur [Hauptansicht](#hauptansicht) zu gelangen, sowie daneben das Aufnahmedatum des Bildes
+* Links oben: Pfeil nach links, um zurück zur [Hauptansicht](#hauptansicht) zu gelangen, sowie unmittelbar rechts daneben das Aufnahmedatum des Bildes.
 * Mittig oben: Der Titel des Bildes, bzw. alternativ der Dateiname (ohne Endung), wenn kein Titel vorliegt.
 * Rechts oben: Symbol zum Öffnen der [Bildinformationen](#bildinformationen).
 * Vertikal mittig links und rechts: Pfeile, um entsprechend zum vorherigen oder nächsten Bild zu gelangen.
@@ -97,12 +95,10 @@ Mit Klick/Tipp auf die Pfeile links/rechts gelangen Sie zum vorherigen/nächsten
 
 ## Zoom
 
-In der Vollansicht eines Bildes können Sie über das Mausrad (nach oben drehen), bzw. über die übliche 2-Finger Geste entsprechend zoomen. Mit Doppelklick bzw. Doppeltipp können Sie auf ein bestimmtes Level in das Bild zoomen.
+In der Vollansicht eines Bildes können Sie über das Mausrad (nach oben drehen), bzw. über die übliche 2-Finger Geste entsprechend zoomen. Mit Doppelklick/Doppeltipp können Sie auf ein bestimmtes Level in das Bild zoomen.
 
 Drehen Sie das Mausrad in die entgegensetzte Richtung, bzw. mit der entgegengesetzten 2-Finger Geste zoomen Sie wieder raus. Ein Doppelklick/Doppeltipp in stark gezoomte Bilder verläßt den Zoom-Modus ebenfalls.
 
 ## Bildausschnitt verschieben
 
-In reingezoomten Bilden können Sie über die gedrückte, linke Maustaste bzw. mit aufgelegtem Finger und einer Wischbewegung den Bildausschnitt verschieben.
-
-
+In reingezoomten Bildern können Sie über die gedrückte, linke Maustaste bzw. mit aufgelegtem Finger und einer Wischbewegung den Bildausschnitt verschieben.
