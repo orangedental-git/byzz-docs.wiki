@@ -11,7 +11,7 @@ Innerhalb Ihres Praxisnetzwerkes können Sie über jeden beliebigen Browser oder
 
 # Zugriff über Browser
 
-Öffnen Sie dazu von einem beliebigen PC aus einen beliebigen Browser (z.B. Chrome, Firefox, Edge, Safari) und geben Sie in der Adresszeile die Adresse des Servers ein, auf dem der byzz-Serverdienst läuft.
+Öffnen Sie dazu auf einem beliebigen PC einen aktuellen Browser (z.B. Chrome, Firefox, Edge oder Safari) und geben Sie in die Adresszeile die Adresse des Servers ein, auf dem der byzz-Serverdienst läuft.
 
 > Beispiel: http://\<servername\>:8100/app
 
