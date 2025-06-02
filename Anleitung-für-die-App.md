@@ -87,7 +87,7 @@ In der Bildansicht werden standardmäßig zusätzliche Elemente und Informatione
 
 Mit einem einfachen Klick/Tipp blenden Sie alle Oberflächenelemente aus. Mit erneutem einfachen Klick/Tipp blenden Sie diese wieder ein.
 
-Sie können außerdem in den Einstellung festlegen, ob die Oberflächenelemente und Informationen beim Öffnen der Bildansicht bereits sichtbar sind (Standard) oder nicht.
+*<sup>1</sup> Sie können außerdem in den Einstellung festlegen, ob die Oberflächenelemente und Informationen beim Öffnen der Bildansicht bereits sichtbar sind (Standard) oder nicht.*
 
 ## Navigation
 
@@ -95,9 +95,9 @@ Mit Klick/Tipp auf die Pfeile links/rechts gelangen Sie zum vorherigen/nächsten
 
 ## Zoom
 
-In der Vollansicht eines Bildes können Sie über das Mausrad (nach oben drehen), bzw. über die übliche 2-Finger Geste entsprechend zoomen. Mit Doppelklick/Doppeltipp können Sie auf ein bestimmtes Level in das Bild zoomen.
+In der Vollansicht eines Bildes können Sie über das Mausrad (nach oben drehen), bzw. über die übliche 2-Finger Geste entsprechend zoomen. Mit Doppelklick/-tipp können Sie auf ein bestimmtes Level in das Bild zoomen.
 
-Drehen Sie das Mausrad in die entgegensetzte Richtung, bzw. mit der entgegengesetzten 2-Finger Geste zoomen Sie wieder raus. Ein Doppelklick/Doppeltipp in stark gezoomte Bilder verläßt den Zoom-Modus ebenfalls.
+Drehen Sie das Mausrad in die entgegensetzte Richtung, bzw. mit der entgegengesetzten 2-Finger Geste, zoomen Sie wieder raus. Ein Doppelklick/-tipp in stark gezoomte Bilder verläßt den Zoom-Modus ebenfalls.
 
 ## Bildausschnitt verschieben
 
