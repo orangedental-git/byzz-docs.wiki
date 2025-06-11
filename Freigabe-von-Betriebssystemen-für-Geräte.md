@@ -1,11 +1,11 @@
 In der folgenden Übersicht finden Sie die Informationen welche Geräte für welche Betriebssysteme freigegeben sind.
 
-1. [OPG](#opg)
-1. [DVT](#dvt)
+1. [OPGs](#opgs)
+1. [DVTs](#dvts)
 1. [Intraoral](#intraoral)
 1. [Kameras](#kameras)
 
-# OPG
+# OPGs
 
 | Bezeichnung | Seriennummer | Betriebssystem |
 | - | - | - |
@@ -18,7 +18,7 @@ In der folgenden Übersicht finden Sie die Informationen welche Geräte für wel
 
 \* Windows 11 möglich (Grabberkartentausch / Firmwareupdate durch Werkstechniker erforderlich)
 
-# DVT
+# DVTs
 
 | Bezeichnung | Seriennummer | Betriebssystem |
 | - | - | - |
