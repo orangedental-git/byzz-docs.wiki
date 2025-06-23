@@ -35,7 +35,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
   + Patch-Vorgänge werden jetzt über den Reiter "Aktualisierung" vorgenommen.
   + In den Datenbankeinstellungen können jetzt auch neue Datenbanken angelegt werden.
   + Die Angabe und Darstellung der Remoteserver wurde überarbeitet.
-  + Es wurde ein neuer Reiter `Werkzeuge` hinzugefügt über den bestimmte Datenbankaktionen durchgeführt werden können. Die Beschreibung der einzelnen Hilfsmittel finden Sie dort.
+  + Es wurde ein neuer Reiter `Werkzeuge` hinzugefügt, über den bestimmte Datenbankaktionen durchgeführt werden können. Die Beschreibung der einzelnen Hilfsmittel finden Sie dort.
 * Bildansicht
   + Die Icons können jetzt über das Systemmenü kleiner angezeigt werden.
   + Ein neues Werkzeug wurde hinzugefügt: `EzOrtho`.
@@ -130,7 +130,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
   + Das Löschen eines Eintrages muss jetzt bestätigt werden.
 * `dentaleyepad`
   + Das [dentaleyepad](http://www.dentaleyepad.de) der Firma doctorseyes kommuniziert jetzt direkt mit dem Server Service und benötigt keine weitere Software mehr.
-  + Das Import-Prozedere wird hierdurch hinfällig weswegen der dentaleyepad Import entfernt wurde.
+  + Das Import-Prozedere wird hierdurch hinfällig, weswegen der dentaleyepad Import entfernt wurde.
   + Es kann jetzt ein Exportverzeichnis angegeben werden, in das Bilder hochgeladen werden können, die keinem Patienten zugewiesen sind. Das dentaleyepad kann somit als zusätzliche Aufnahmequelle und byzz als Empfänger-Software genutzt werden. Das Verzeichnis liegt standardmäßig unter "\<byzznxtData\>\Upload".
 * In den VDDS-Optionen kann jetzt angegeben werden, unter welchem Softwarenamen über VDDS importiert werden soll.
 * Stichwörter können jetzt auch aus den Bildparametern heraus angepasst werden (Stichwörter öffnen - Button an der Unterseite des Fensters).
@@ -140,7 +140,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Globale Historie: Das über Rechtsklick auf selektierten Bildern erscheinende Popup-Menü enthält jetzt als ersten Punkt die Möglichkeit den zugehörigen Patienten zu öffnen.
 * EzRay Parameter werden jetzt auch ausgelesen, wenn das Gerät an einer anderen Arbeitsstation angeschlossen ist.
 * Bilder können jetzt per Drag & Drop auch aus dem `Control Center` in die eigenen Ansichten gezogen werden.
-* OBJ-Modelle die nicht dem Standard entsprechen und Vertices mit Farbinformationen enthalten werden jetzt korrekt dargestellt.
+* OBJ-Modelle, die nicht dem Standard entsprechen und Vertices mit Farbinformationen enthalten, werden jetzt korrekt dargestellt.
 * Setup: Server Installationen können jetzt auch ohne Angabe einer Datenbank vorgenommen werden.
 * Es wurde eine grundlegende Überarbeitung der Suche vorgenommen. Sämtliche Suchparameter werden jetzt gespeichert und bei jedem Betreten der Ansicht neu ausgeführt. Bisherige Such-Ansichten werden entfernt, da deren Suchparameter nicht vorliegen und die Ansicht daher leer wäre.
 * Weitere kleinere Fehler wurden behoben.
