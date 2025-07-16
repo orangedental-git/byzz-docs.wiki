@@ -53,9 +53,7 @@ VERSION 10.2.152
 <details>
 <summary>Systemanforderungen ab 10.2.152</summary>
 
-Wie 10.2.142 jedoch:
-
-* Server-Betriebssystem: **Windows Server 2012, 2016, 2019, 2022, 2025**
+Wie 10.2.142 jedoch mit zusätzlicher Unterstützung des Server-Betriebssystems **Windows 2025**.
 ---
 </details>
 
