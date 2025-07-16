@@ -53,7 +53,7 @@ VERSION 10.2.152
 <details>
 <summary>Systemanforderungen ab 10.2.152</summary>
 
-Wie 10.2.142 jedoch mit zusätzlicher Unterstützung des Server-Betriebssystems **Windows 2025**.
+* Wie 10.2.142 jedoch mit zusätzlicher Unterstützung des Betriebssystems **Windows Server 2025**.
 ---
 </details>
 
