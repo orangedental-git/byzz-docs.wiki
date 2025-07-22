@@ -20,8 +20,8 @@ VERSION 11.0.0
 * Server operating system: **[Windows 2016](https://en.wikipedia.org/wiki/Windows_Server_2016), [2019](https://en.wikipedia.org/wiki/Windows_Server_2019), [2022](https://en.wikipedia.org/wiki/Windows_Server_2022), [2025](https://en.wikipedia.org/wiki/Windows_Server_2025)**
 
 **Notes**
-* Please note that we can only guarantee proper operation of byzz nxt on natively installed Microsoft Windows operating systems (examples of non-native systems: virtual machines, Parallels, Virtualbox, Wine, Boot Camp, etc.).
-* byzz nxt cannot be installed on an operating system where only applications from the Microsoft/Windows Store can be added (e.g. [Windows 10 S](https://support.microsoft.com/en-us/windows/windows-10-and-windows-11-in-s-mode-faq-851057d6-1ee9-b9e5-c30b-93baebeebc85) which is used on the Microsoft Surface Go for example).
+* Please note that we can only guarantee proper operation of the software on natively installed Microsoft Windows operating systems (examples of non-native systems: virtual machines, Parallels, Virtualbox, Wine, Boot Camp, etc.).
+* The software cannot be installed on an operating system where only applications from the Microsoft/Windows Store can be added (e.g. [Windows 10 S](https://support.microsoft.com/en-us/windows/windows-10-and-windows-11-in-s-mode-faq-851057d6-1ee9-b9e5-c30b-93baebeebc85) which is used on the Microsoft Surface Go for example).
 * Operating system should be kept up to date as far as possible (latest released patches/updates). More information: [https://learn.microsoft.com/en-us/windows/release-health/](https://learn.microsoft.com/en-us/windows/release-health/).
 
 ## Minimum requirements
@@ -33,7 +33,7 @@ VERSION 11.0.0
   * **Intel:** [Skylake microrchitecture](https://en.wikipedia.org/wiki/Skylake_(microarchitecture)) or higher
 * Screen resolution: 1280x1024
 * Client installation: 2 GB free hard disk space
-* Client-Server installation: 500 GB of free disk space (depends on the size of the byzz nxt package purchased, the number of patients, and the type of data). If the patient data is outsourced to another storage system (e.g. [NAS](https://en.wikipedia.org/wiki/Network-attached_storage)), the server requires a minimum of 4 GB of free disk space.
+* Client-Server installation: 500 GB of free disk space (depends on the size of the software package purchased, the number of patients, and the type of data). If the patient data is outsourced to another storage system (e.g. [NAS](https://en.wikipedia.org/wiki/Network-attached_storage)), the server requires a minimum of 4 GB of free disk space.
 
 ## Recommended equipment
 * 16 GB RAM or more
@@ -69,7 +69,7 @@ VERSION 10.2.142
 
 ### Server
 * 4 GB RAM
-* 500 GB of free disk space (depends on the size of the byzz nxt package purchased, the number of patients, and the type of data). If the patient data is outsourced to another storage system (e.g. NAS), the server requires a minimum of 4 GB of free disk space.
+* 500 GB of free disk space (depends on the size of the software package purchased, the number of patients, and the type of data). If the patient data is outsourced to another storage system (e.g. NAS), the server requires a minimum of 4 GB of free disk space.
 * Dual Core CPU
 
 ## Recommended equipment:
@@ -110,7 +110,7 @@ VERSION 10.2.121
 
 ### Server
 * 4 GB RAM
-* 500 GB of free disk space (depends on the size of the byzz nxt package purchased, the number of patients, and the type of data). If the patient data is outsourced to another storage system (e.g. NAS), the server requires a minimum of 4 GB of free disk space.
+* 500 GB of free disk space (depends on the size of the software package purchased, the number of patients, and the type of data). If the patient data is outsourced to another storage system (e.g. NAS), the server requires a minimum of 4 GB of free disk space.
 * Dual Core CPU
 
 ## Recommended equipment
@@ -139,7 +139,7 @@ VERSION 10.2.89
 * Desktop Operating System: **Windows 7 Service Pack 1, 8.1, 10** (32 and 64 bit) - Please note: under 64 bit, `not` all hardware drives are possible.
 * Server operating system: **Windows Server 2008 R2, 2012, 2016**
 
-**Caution**: Certain functionalities in Windows 7 / Server 2008 R2 are limited with respect to newer processors. This concerns in particular Windows Update as well as newer .NET installations as also required by byzz nxt. Therefore, byzz nxt cannot be installed under Windows 7 / Server R2 if processors of the following type were used:
+**Caution**: Certain functionalities in Windows 7 / Server 2008 R2 are limited with respect to newer processors. This concerns in particular Windows Update as well as newer .NET installations as also required by the software. Therefore, the software cannot be installed under Windows 7 / Server R2 if processors of the following type were used:
   + Intel processor "Intel Core" seventh generation (or newer).
   + AMD processor "Bristol Ridge" of the seventh generation (or newer)
   + Qualcomm processor "8996" or newer generation.
@@ -156,7 +156,7 @@ VERSION 10.2.89
 
 ### Server
 * 4 GB RAM
-* 500 GB of free disk space (depends on the size of the byzz nxt package purchased, the number of patients, and the type of data). If the patient data is outsourced to another storage system (e.g. NAS), the server requires a minimum of 4 GB of free disk space.
+* 500 GB of free disk space (depends on the size of the software package purchased, the number of patients, and the type of data). If the patient data is outsourced to another storage system (e.g. NAS), the server requires a minimum of 4 GB of free disk space.
 * Dual Core CPU
 
 ## Recommended equipment
@@ -188,14 +188,14 @@ Common
 1 GBit or higher.
 
 ### Topology and access rights
-Although byzz can be operated in many network constellations, this can be quite complex in terms of access rights for various configurations.
+Although the software can be operated in many network constellations, this can be quite complex in terms of access rights for various configurations.
 
-We generally recommend operating byzz within a pure domain network. Networks with workgroups or mixed networks (including NAS and [Docker](https://en.wikipedia.org/wiki/Docker_(software)) use) are possible, but it must be noted that orangedental only provides a limited warranty for this and that significant manual effort may be required. Outside of domain networks, the same users must be created on the server / client / NAS who have the corresponding rights.
+We generally recommend operating the software within a pure domain network. Networks with workgroups or mixed networks (including NAS and [Docker](https://en.wikipedia.org/wiki/Docker_(software)) use) are possible, but it must be noted that orangedental only provides a limited warranty for this and that significant manual effort may be required. Outside of domain networks, the same users must be created on the server / client / NAS who have the corresponding rights.
 
-By default, the byzz Server Service is operated as a `Network Service` belonging to the `Authenticated Users` group. In workgroups (also when using a NAS), this may have to be changed to a specific user with appropriate access rights, as this service, like every client, requires access to the data path.
+By default, the Server Service is operated as a `Network Service` belonging to the `Authenticated Users` group. In workgroups (also when using a NAS), this may have to be changed to a specific user with appropriate access rights, as this service, like every client, requires access to the data path.
 
 ## Printers
-byzz nxt supports all Microsoft Windows compatible printers and DICOM printers.
+Supports all Microsoft Windows compatible printers and DICOM printers.
 
 <!--
 ===============================================================================
@@ -203,13 +203,13 @@ Terminal server
 ===============================================================================
 -->
 # Terminal server requirements
-If you plan to run byzz nxt on a terminal server, the following additional requirements must be met for operation:
+If you plan to run the software on a terminal server, the following additional requirements must be met for operation:
 
 ## Server requirements
 - Sufficient memory for the possible number of sessions (PCs connected simultaneously).
 - Terminal server role installed and also sufficient number of possible users licensed (CAUTION! Potentially high costs).
 - Shares and accessibility in the network of the practice available.
-- byzz nxt installed as a single-user version (client + server) and sufficient users licensed (it makes sense to have the same number of sessions as purchased from the terminal server).
+- Installed as a single-user version (client + server) and sufficient users licensed (it makes sense to have the same number of sessions as purchased from the terminal server).
 - If a terminal-capable PVS is used, it must be checked whether the access permissions to the VDDS_MMI.ini in the Windows directory of the terminal server are also set correctly for remote desktop operation.
 
 ## Prerequisites client
@@ -217,11 +217,11 @@ If you plan to run byzz nxt on a terminal server, the following additional requi
 - Access to the network of the practice and sufficient authorizations of the logged-in user.
 
 ## Procedure for a terminal session
-You connect to the corresponding terminal server and your server session screen is displayed via the terminal program. Here you can now start byzz nxt as normal. If you are using a terminal-capable PVS, you can call the patient via PVS in byzz nxt just as you would with a regular PC.
+You connect to the corresponding terminal server and your server session screen is displayed via the terminal program, allowing you to start the software as normal. If you are using a terminal-capable PVS, you can call the patient via PVS in the software just as you would with a regular PC.
 
-For each terminal connection, a session with its own memory is created in the server. The terminal capability allows byzz nxt to be started more than once on the same PC. The individual sessions are separated, so that one normally does not notice how many users are currently working with the program.
+For each terminal connection, a session with its own memory is created in the server. The terminal capability allows the software to be started more than once on the same PC. The individual sessions are separated, so that one normally does not notice how many users are currently working with the program.
 
-If there are extreme delays in the operation of byzz nxt and the additional programs, the main memory or the core number of the processors of the server may be too small.
+If there are extreme delays in the operation of the software and the additional programs, the main memory or the core number of the processors of the server may be too small.
 
 <!--
 ===============================================================================
@@ -251,18 +251,18 @@ We recommend adding exceptions to the following directories
 
 | Folder | Content | Client | Server
 | - | - | :-: | :-: |
-| **C:\ProgramData\byzz nxt** | Local settings and log files of byzz | x | x |
-| **C:\Program Files\byzz nxt** | Program files of byzz | x | x |
+| **C:\ProgramData\byzz nxt** | Local settings and log files of the software | x | x |
+| **C:\Program Files\byzz nxt** | Program files of the software | x | x |
 | **C:\Program Files\PostgreSQL\15\bin** | Program files of Postgres |  | x |
 | **C:\PostgresDB\15\Data** | Database files of Postgres |  | x |
-| **C:\byzznxtData** | Documents and images of byzz |  | x |
+| **C:\byzznxtData** | Documents and images of the software |  | x |
 
 Please note that these are the default paths and you may have to adapt them for your system.
 
 ## Data backup
-With byzz Maintenance you can make backups of all relevant byzz data. If you want to make backups yourself, the last two directories in the table above belong in the backup process:
+With byzz Maintenance you can make backups of all relevant data. If you want to make backups yourself, the last two directories in the table above belong in the backup process:
 
 | Directory | Contents |
 | - | - |
 | **C:\PostgresDB\15\Data** | Database files of Postgres. These in turn contain, among other things, all patient data, information on all documents (images) and their assignments, information on the views, etc...  |
-**C:\byzznxtData** | Documents and images of byzz. Thumbnails are also saved here (are newly created if not available). |
+**C:\byzznxtData** | Documents and images of the software. Thumbnails are also saved here (are newly created if not available). |
