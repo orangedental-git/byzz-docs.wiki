@@ -7,6 +7,7 @@
     * [Anleitung für die App](Anleitung-für-die-App)
     * [Freigabe von Betriebssystemen für Geräte](Freigabe-von-Betriebssystemen-für-Geräte)
   * [byzz-Wiki-en](byzz-Wiki-en)
-    * [System Requirements](System-Requirements)
     * [Release Notes](Release-Notes)
+    * [System Requirements](System-Requirements)
+    * [Installation Manual](Installation-Manual)
   <!-- * [byzz-Wiki-fr](byzz-Wiki-fr) -->
