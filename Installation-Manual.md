@@ -24,5 +24,4 @@ The transition between the individual steps is seamless.
 1. If you have special devices from orangendental, you can specify in the following dialog whether the necessary drivers or software components should be installed for them.
 1. The following dialog shows a summary of the settings you have made. Click Install to start the installation.
 1. A progress bar is displayed during the installation.
-1. After the installation, the database is set up and this is displayed.
-The final dialog box shows whether the installation was successful or not. In the case of a client installation, you can still choose whether to start byzz (default) or not. In the case of a client + server installation, the Server Configurator is always started.
+1. After the installation, the database is set up and this is displayed. The final dialog box shows whether the installation was successful or not. In the case of a client installation, you can still choose whether to start byzz (default) or not. In the case of a client + server installation, the Server Configurator is always started.
