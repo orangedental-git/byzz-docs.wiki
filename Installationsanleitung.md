@@ -1,3 +1,10 @@
+# Inhaltsverzeichnis
+
+1. [Übersicht](#übersicht)
+1. [Ablauf](#ablauf)
+1. [Informationen für IT-Betreuer](#informationen-für-it-betreuer)
+
+
 # Übersicht
 
 Der Installationsprozess gliedert sich grob folgendermaßen:
@@ -25,3 +32,19 @@ Der Übergang zwischen den einzelnen Punkten findet hierbei fließend statt.
 1. Im nachfolgenden Dialog wird ihnen eine Zusammenfassung der getätigten Einstellungen angezeigt und mit Klick auf Installieren die Installation gestartet.
 1. Während der Installation wird eine Fortschrittsanzeige dargestellt.
 1. Im Anschluss nach der Installation wird die Datenbank eingerichtet. Der Abschluss-Dialog zeigt an, ob die Installation erfolgreich verlaufen ist oder nicht. Im Falle der Client Installation können Sie noch wählen, ob byzz gestartet werden soll (Standard) oder nicht. Bei einer Client + Server Installation wird immer der Server Configurator gestartet.
+
+# Informationen für IT-Betreuer
+
+Grundsätzlich unterscheiden wir zwei Arten von Netzwerken:
+* Domänennetzwerke
+* Netzwerke mit Arbeitsgruppen
+
+## Hinweise für Domänennetzwerke
+
+* Verwenden Sie für das Datenverzeichnis niemals gemappte Laufwerke von Windows! Das führt in vielen Fällen zu Problemen bei den Berechtigungen.
+* Wird das Datenverzeichnis beispielsweise auf eine NAS ausgelagert, muss der Domänenadministrator eine Freigabe für dieses Verzeichnis erstellen, für die alle Client-Rechner sowie der Server Lese- und Schreibberechtigungen haben.
+* Bei der Installation werden die passenden Regeln in der Windows-Firewall eingefügt. Diese dürfen nicht verändert oder gelöscht werden.
+
+## Hinweise für Netzwerke mit Arbeitsgruppen
+
+Der byzz-Server-Service muss im Kontext eines Benutzers ausgeführt werden, der Zugriffsberechtigungen für das Datenverzeichnis besitzt. Am besten wird ein eigener Benutzer für byzz angelegt, der auf allen benötigten Rechnern über die entsprechenden Rechte verfügt.

@@ -1,3 +1,9 @@
+# Inhaltsverzeichnis
+
+1. [Overview](#overview)
+1. [Procedure](#procedure)
+1. [Information for IT administrators](#information-for-it-administrators)
+
 # Overview
 
 The installation process is roughly divided into the following steps:
@@ -25,3 +31,19 @@ The transition between the individual steps is seamless.
 1. The following dialog shows a summary of the settings you have made. Click Install to start the installation.
 1. A progress bar is displayed during the installation.
 1. After the installation, the database is set up and this is displayed. The final dialog box shows whether the installation was successful or not. In the case of a client installation, you can still choose whether to start byzz (default) or not. In the case of a client + server installation, the Server Configurator is always started.
+
+# Information for IT administrators
+
+We generally distinguish between two types of networks:
+* Domain networks
+* Networks with workgroups
+
+## Notes for domain networks
+
+* Never use mapped drives from Windows for the data directory! In many cases, this leads to problems with permissions.
+* If the data directory is outsourced to a NAS, for example, the domain administrator must create a share for this directory for which all client computers and the server have read and write permissions.
+* During installation, the appropriate rules are added to the Windows firewall. These must not be changed or deleted.
+
+## Notes for networks with workgroups
+
+The byzz server service must be run in the context of a user who has access permissions for the data directory. It is best to create a separate user for byzz who has the appropriate rights on all required computers.
