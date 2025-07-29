@@ -150,7 +150,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Ein sehr selten auftretender Fehler wurde behoben, durch den bei der Migration Patientennummern mit Leerzeichen falsch übertragen wurden.
 * Weitere kleinere Fehler wurden behoben.
 
-## Patch vom 23.06.2025 ##
+## Patch - 23.06.2025 ##
 * Eine falsche Version der System.Memory.dll wurde ersetzt.
 * Die VDDS-Übergabe erfolgt nun mit zusätzlichen Informationen (Zähne und Kommentare).
 * Ein Fehler bei der Bildübertragung wurde behoben.
@@ -176,7 +176,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Ein kleiner Fehler bei der VDDS-Übertragung wurde behoben.
 * Weitere kleinere Fehler wurden behoben.
 
-## Patch vom 03.02.2025 ##
+## Patch - 03.02.2025 ##
 * Ein Fehler bei der Aufnahme von Multiframebildern wurde behoben.
 * Ein Fehler wurde behoben, durch den die Option "Original- und verändertes Bild anzeigen" nach Aktivierung nicht mehr abwählbar war.
 * Ein Fehler bei Migration bezüglich von Gerätetypen wurde behoben.
@@ -200,7 +200,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Ein Fehler wurde behoben, durch den bei der Migration einige Bildpositionen nicht immer korrekt übertragen wurden.
 * Die interne Protokollierung für Annotationen wurde geringfügig erweitert.
 
-## Patch vom 08.09.2024 ##
+## Patch - 08.09.2024 ##
 * Ein Fehler bei der Deserialisierung in Bildern wurde behoben.
 * Ein Fehler bezüglich DICOM Drucken wurde behoben.
 * Ein Fehler bezüglich der Anzeige des Ergebnis-Logs der Migration wurde behoben.
