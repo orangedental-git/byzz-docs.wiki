@@ -19,8 +19,10 @@ Der Übergang zwischen den einzelnen Punkten findet hierbei fließend statt.
 1. Entpacken Sie die .zip Datei (z.B. `byzz11.1.0.zip`) in einen beliebigen Ordner und starten Sie die dort enthaltene `byzz.setup.exe`.
 1. Das Setup startet zunächst mit einem Sprachauswahldialog. Wählen Sie hier die gewünschte Sprache, indem Sie auf die entsprechende Fahne klicken.
 1. Im folgenden Dialog klicken Sie auf den entsprechenden Button und wählen zwischen den beiden grundlegenden Installationsarten:
-   * **Client + Server** (auch für Einzelplatzinstallationen): Auf dem Zielsystem werden sowohl das Programm als auch die Datenbank und der Server Dienst installiert.
-   * **Client**: Auf dem Zielsystem wird nur das Programm installiert.
+   * **Client + Server** (auch für Einzelplatzinstallationen)  
+   Auf dem Zielsystem werden sowohl das Programm als auch die Datenbank und der Server Dienst installiert.
+   * **Client**  
+   Auf dem Zielsystem wird nur das Programm installiert.
 1. Anschließend ermittelt das Setup die erforderlichen Programmvoraussetzungen, lädt diese automatisch aus dem Internet herunter und installiert sie.
 1. Nach erfolgreicher Installation der Programmvoraussetzungen erscheint der Willkommensdialog.
 1. Im nächsten Dialog müssen Sie die Lizenzbedingungen bestätigen, um fortfahren zu können.

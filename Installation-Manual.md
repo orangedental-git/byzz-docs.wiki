@@ -18,8 +18,10 @@ The transition between the individual steps is seamless.
 1. Unzip the .zip file (e.g., `byzz11.1.0.zip`) into any folder and run the `byzz.setup.exe` file contained therein.
 1. The setup starts with a language selection dialog. Select the desired language by clicking on the corresponding flag.
 1. In the following dialog, click on the corresponding button and choose between the two basic installation types:
-   * **Client + Server** (also for single-user installations): The program, database, and server service are installed on the target system.
-   * **Client**: Only the program is installed on the target system.
+   * **Client + Server** (also for single-user installations)  
+   The program, database, and server service are installed on the target system.
+   * **Client**  
+   Only the program is installed on the target system.
 1. The setup then determines the required program prerequisites, downloads them automatically from the Internet, and installs them.
 1. After the program prerequisites have been successfully installed, the welcome dialog box appears.
 1. In the next dialog box, you must accept the license terms to continue.

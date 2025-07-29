@@ -13,19 +13,19 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 
 <!-- ignoreareastart -->
 # Hauptversionen
-1. [11.1.0](#1110)
-1. [10.2.153](#102153)
-1. [10.2.149](#102149)
-1. [10.2.146](#102146)
-1. [10.2.142](#102142)
-1. [10.2.121](#102121)
-1. [10.2.118](#102118)
-1. [10.2.89](#10289)
-1. [10.2.65](#10265)
+1. [11.1.0](#1110---oktober-2025)
+1. [10.2.153](#102153---april-2025)
+1. [10.2.149](#102149---juli-2024)
+1. [10.2.146](#102146---oktober-2023)
+1. [10.2.142](#102142---dezember-2022)
+1. [10.2.121](#102121---märz-2021)
+1. [10.2.118](#102118---dezember-2020)
+1. [10.2.89](#10289---januar-2019)
+1. [10.2.65](#10265---juni-2017)
 1. [10.2.41](#10241)
 <!-- ignoreareaend -->
 
-# 11.1.0
+# 11.1.0 - Oktober 2025
 `Änderung der Client-Server-Kommunikation` `Änderung des Suchprozesses` `Mergen von Datenbanken`
 * Es wurde eine grundlegende Überarbeitung der Kommunikation zwischen Clients und Server vorgenommen. Diese erfolgt jetzt über http.
 * `Server Konfigurator`
@@ -144,11 +144,17 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Es wurde eine grundlegende Überarbeitung der Suche vorgenommen. Sämtliche Suchparameter werden jetzt gespeichert und bei jedem Betreten der Ansicht neu ausgeführt. Bisherige Such-Ansichten werden entfernt, da deren Suchparameter nicht vorliegen und die Ansicht daher leer wäre.
 * Weitere kleinere Fehler wurden behoben.
 
-# 10.2.153
+# 10.2.153 - April 2025
 * Ein Fehler wurde behoben, bei dem mehrmaliges Öffnen eines DVT's mit Ez3D-i in schneller Folge zum Absturz führen konnte.
 * Ein Fehler bei Drag and Drop Vorgängen, wenn sich der Client nicht in einer Domäne befindet, wurde behoben.
 * Ein sehr selten auftretender Fehler wurde behoben, durch den bei der Migration Patientennummern mit Leerzeichen falsch übertragen wurden.
 * Weitere kleinere Fehler wurden behoben.
+
+  ## Patch vom 23.06.2025 ##
+  * Eine falsche Version der System.Memory.dll wurde ersetzt.
+  * Die VDDS-Übergabe erfolgt nun mit zusätzlichen Informationen (Zähne und Kommentare).
+  * Ein Fehler bei der Bildübertragung wurde behoben.
+  * Für das Gerät PaX-i 3D Green ist jetzt eine aktualisierte Gerätedatei enthalten.
 
 # 10.2.152
 * Ein Fehler wurde behoben, durch den das Programm in den Login-Bildschirm gesprungen ist, anstatt sich zu beenden.
@@ -165,10 +171,18 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Der pa-on XML-Export gibt jetzt auch die PUS-Werte aus.
 * Weitere kleinere Fehler wurden behoben.
 
-# 10.2.151
+# 10.2.151 - Oktober 2024
 * Es wurde eine Änderung bezüglich der DICOM-Tags beim Speichern von OPG-DICOM Dateien vorgenommen.
 * Ein kleiner Fehler bei der VDDS-Übertragung wurde behoben.
 * Weitere kleinere Fehler wurden behoben.
+
+  ## Patch vom 03.02.2025 ##
+  * Ein Fehler bei der Aufnahme von Multiframebildern wurde behoben.
+  * Ein Fehler wurde behoben, durch den die Option "Original- und verändertes Bild anzeigen" nach Aktivierung nicht mehr abwählbar war.
+  * Ein Fehler bei Migration bezüglich von Gerätetypen wurde behoben.
+  * Ein Fehler beim Löschen von Bildern wurde behoben.
+  * Ein Fehler bei der VDDS-Bildübertragung wurde behoben.
+  * Ein Fehler wurde behoben, durch den beim Entpacken von Multiframebildern nicht alle DICOM-Tags korrekt übernommen wurden.
 
 # 10.2.150
 * Ein vormals falsch gesetztes DICOM-Tag wird jetzt beim Speichern von OPG-Aufnahmen korrekt geschrieben.
@@ -180,11 +194,23 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * byzz Constancy: Ein Fehler beim Import von Referenzaufnahmen wurde behoben.
 * byzz Migrator: Ein Fehler beim Anzeigen des Ergebnis-Logs wurde behoben.
 
-# 10.2.149
+# 10.2.149 - Juli 2024
 * Eine erneut fehlerhafte Vatech VSP Scanner Datei wurde ausgetauscht.
 * Es wurden Vorbereitungen für zukünftige Versionen getroffen.
 * Ein Fehler wurde behoben, durch den bei der Migration einige Bildpositionen nicht immer korrekt übertragen wurden.
 * Die interne Protokollierung für Annotationen wurde geringfügig erweitert.
+
+  ## Patch vom 08.09.2024 ##
+  * Ein Fehler bei der Deserialisierung in Bildern wurde behoben.
+  * Ein Fehler bezüglich DICOM Drucken wurde behoben.
+  * Ein Fehler bezüglich der Anzeige des Ergebnis-Logs der Migration wurde behoben.
+  * Ein Fehler bezüglich der Nachkommastellen von DAP-Werten wurde behoben.
+  * Ein Fehler bezüglich der Nachkommastelle von Volumenhöhen wurde behoben.
+  * Ein Fehler beim Neuladen einer Ansicht nach dem VDDS-Import wurde behoben.
+  * Ein Fehler beim Speichern des zuletzt genutzen Gerätes in der Dokumentenansicht wurde behoben.
+  * Mehrere kleine Fehler bezüglich VDDS wurden behoben.
+  * Mehrere kleine Fehler im Clinic-Migrator wurden behoben.
+  * Eine Aktualisierung bezüglich der Deinstallation des Vatech VSP-Scanners wurde vorgenommen.
 
 # 10.2.148
 * Über dentaleyepad importierte Bilder werden nicht länger als extern gekennzeichnet.
@@ -192,7 +218,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * In byzz Constancy wurden kleinere Fehler behoben.
 * Weitere kleinere Fehler wurden behoben.
 
-# 10.2.147
+# 10.2.147 - Februar 2024
 * Migrator: Die Migration kann jetzt auch über PACS ausgeführt werden.
 * byzz Constancy: Konstanzbilder werden jetzt schneller geladen.
 * VDDS: In den Optionen kann jetzt angegeben werden, dass die übergebene Praxisnummer ignoriert werden soll (nur möglich, wenn genau eine Praxis vorhanden ist).
@@ -201,7 +227,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Ein Problem im Exportdialog wurde behoben, durch den bei sehr großen Bildern zu viel Speicher belegt wurde.
 * Weitere kleinere Fehler wurden behoben.
 
-# 10.2.146
+# 10.2.146 - Oktober 2023
 * Export:
   + Die Formulierung der Export-Option zum Konvertieren von 16 Bit Bildern wurde angepasst. In vorherigen Versionen wurde diese Option nicht gespeichert und musste jedes Mal explizit gesetzt werden, da dies mit einem Verlust wichtiger Bildinformationen einhergeht. Dies wurde auf vielfachen Benutzerwunsch geändert.
   + Die Export-Option „Aufnahmeparameter“ konnte zu einer falschen Darstellung der Belichtungszeit führen – dies wurde behoben.
@@ -213,7 +239,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
   + Für Patientenübergaben, bei denen der Patient in einer anderen Praxis bereits vorhanden ist, wird jetzt ein entsprechender Auswahldialog angezeigt.
 * Weitere kleinere Fehler wurden behoben.
 
-# 10.2.145
+# 10.2.145 - Juni 2023
 * Es wurden kleinere Fehlerbehebungen und Optimierungen in byzz Constancy vorgenommen.
 * Es wurde ein Absturz behoben, der auftrat, wenn für extrem kleine Bilder Thumbnails erstellt wurden.
 * 16 Bit Bilder werden jetzt bei Kopiervorgängen mit Strg+C, Strg+V wieder in 8 Bit umgewandelt.
@@ -244,7 +270,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
   + [SEX] Geschlecht des Patienten
 * Weitere kleinere Fehler wurden behoben.
 
-# 10.2.142
+# 10.2.142 - Dezember 2022
 * Im Rahmen normativer Änderungen zum `01.01.2023` wurden Änderungen an der Speicherung und Verarbeitung des Dosisflächenproduktes vorgenommen.
 * Die `Vatech VSP Scanner` Installation wurde in das Setup integriert.
 * Waren in den Server-Einstellungen mehrere Datenbanken angegeben, wurde während des Setups nur die erste Datenbank aktualisiert - dieser Fehler wurde behoben.
@@ -286,7 +312,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Scanvorgänge im Dokumentenmodul funktionieren jetzt wieder korrekt.
 * Weitere kleinere Fehler wurden behoben.
 
-# 10.2.135
+# 10.2.135 - Oktober 2021
 * Gelöschte Patienten können jetzt von Administratoren in der Patientenliste auf Wunsch (ohne Bilder) wiederhergestellt werden.
 * Ein Fehler wurde behoben durch den im Dokumente-Modul keine Scanvorgänge mögliche waren.
 * In `byzz Constancy` können jetzt Teilabnahmen durchgeführt werden.
@@ -350,7 +376,7 @@ Lizenzierungen basieren nicht länger auf konkreten Geräten, sondern auf den er
 * Es wurde ein Fehler behoben, durch den die Navigation mit Pfeiltasten in der Patientenansicht nicht wie vorgesehen funktionierte.
 * Weitere kleinere Fehler wurden behoben.
 
-# 10.2.121
+# 10.2.121 - März 2021
 * Ein gelegentlich auftretender Fehler beim Laden der Einstellungen wurde behoben.
 * Die `DICOMDIR` Migration bietet jetzt Optionen zum Spiegeln von Kleinröntgen- und Kamerabildern sowie zum Eintragen ins Röntgenkontrollbuch an.
 
@@ -369,7 +395,7 @@ Lizenzierungen basieren nicht länger auf konkreten Geräten, sondern auf den er
 * Externe Programme: Es kann jetzt ein Zielordner angegeben werden, in den die Dateien vor dem Programmaufruf exportiert werden.
 * Weitere kleinere Fehler wurden behoben.
 
-# 10.2.118
+# 10.2.118 - Dezember 2020
 * Ein Fehler beim Schreiben des DICOM-Headers der mittleren Schicht von DVT Serien wurde behoben.
 * Ein Fehler beim Warten auf neue Bilder über VDDS wurde behoben.
 * Model- und Video-Dateien verwenden jetzt beim Import den Dateinamen ohne Erweiterung als Titel.
@@ -384,7 +410,7 @@ Lizenzierungen basieren nicht länger auf konkreten Geräten, sondern auf den er
 * Ein kleinerer Fehler in der Sirona Sivision Kamera Anbindung wurde behoben.
 * Weitere kleinere Fehler wurden behoben.
 
-# 10.2.116
+# 10.2.116 - Oktober 2020
 * Monatliche Datensicherungen für Monate, die einen Tag ausgewählt haben, der außerhalb der Anzahl der Tage des Monats liegt, werden jetzt korrekt ausgeführt.
 * Geöffnete Bilder in der Serienansicht führen nach dem Schließen nicht länger zu einer falschen Darstellung.
 * Ein Fehler wurde behoben, durch den in bestimmten Fällen `VDDS_MMI.ini` Einträge nicht korrekt geschrieben wurden.
@@ -455,7 +481,7 @@ Der Installationspfad (Standard: `C:\Program Files (x86)\byzz nxt`).
   + Die Taste `F11` wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen Fenster und Vollbildansicht mit Entfernung der Titelleiste verwendet.
 * Weitere kleinere Fehler wurden behoben.
 
-# 10.2.104
+# 10.2.104 - Mai 2020
 * SIUCOM wird jetzt korrekt unterstützt.
 * Fehlerhafte .bmp Bitmapdateien führen nicht länger zu einem Fehler im Programm.
 * Ein Fehler der SLIDA Schnittstelle wurde behoben.
@@ -487,7 +513,7 @@ Der Installationspfad (Standard: `C:\Program Files (x86)\byzz nxt`).
 * Der Standard-Pfad zum Ez3D-i wird korrekt eingetragen.
 * Die Bildübergabe von Röntgen-Aufnahmen zwischen Röntgen-Scanner und byzz nxt wurde überarbeitet.
 
-# 10.2.99
+# 10.2.99 - November 2019
 * Ein Fehler wurde behoben, durch den beim Drucken die zuschaltbaren Textinformationen wie beim Export in die Bilder gezeichnet wurden.
 * `Gendex VisualiX eHD` Sensoren werden jetzt unterstützt.
 * Weitere kleinere Fehler wurden behoben.
@@ -600,7 +626,7 @@ Der Installationspfad (Standard: `C:\Program Files (x86)\byzz nxt`).
 # 10.2.90
 * Das Importverhalten für dentaleyepad wurde angepasst, so dass auch Bilder importiert werden, die zwar einer Ansicht, nicht jedoch einem Template zugeordnet werden können.
 
-# 10.2.89
+# 10.2.89 - Januar 2019
 * Die Testbilderdarstellung innerhalb des Hauptfensters funktioniert wieder.
 * Werden über den Dürr Scanner mehr Bilder geliefert als ursprünglich angefordert, werden diese nicht mehr verworfen, sondern mit den Einstellungen des letzten Bildes gespeichert.
 * dentaleyepad wird jetzt unterstützt. Es kann jetzt innerhalb einer Serienansicht als Gerät ausgewählt und zur Live-Aufnahme verwendet werden. Weiterhin wurde ein Importdialog bereitgestellt, der den Import auch außerhalb der Serienaufnahme erlaubt.
@@ -618,7 +644,7 @@ Der Installationspfad (Standard: `C:\Program Files (x86)\byzz nxt`).
 * Die Suche nach Dokumenten brachte trotz vorhandener Dokumente kein Ergebnis – dies wurde behoben.
 * Weitere kleinere Fehler wurden behoben.
 
-# 10.2.87
+# 10.2.87 - Oktober 2018
 * Zwei Fehler beim Verwenden von Großbuchstaben in Datenbanknamen wurden behoben.
 * Ein neues Gerät (PaX-i Plus) wurde hinzugefügt.
 * Das neu hinzugefügte TransCrypt Modul bietet die Möglichkeit zum verschlüsselten Datenaustausch. Für diesen Vorgang wird eine Registrierung bei www.securesend.de benötigt. Beachten Sie bitte außerdem, dass Sie hierfür auch Ihre byzz nxt Lizenz aktualisieren müssen, um diese Funktionalität freizuschalten.
@@ -872,7 +898,7 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 * Die Hintergrund-Einstellungen der Historie arbeiten jetzt korrekt.
 * Die `Control Center`-Einstellungen enthalten jetzt eine Option zur (De-)Aktivierung der exakten Bildzuweisung zu entsprechenden Zahn-Elementen.
 
-# 10.2.65
+# 10.2.65 - Juni 2017
 * Das unmittelbare Einloggen nach einer Neuinstallation in den in der neuen Lizenz angelegten Benutzer konnte zu einem Absturz führen – dies wurde behoben (dieser Fehler betrifft nur die Versionen 10.2.62 und neuer).
 * Das Fehlen der Standard Ausrichtung des Milchzahnes 75 wurde behoben.
 * Ein Anzeigefehler in der PayPerUse Geräte-Lizenzierung wurde behoben.
