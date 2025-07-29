@@ -150,11 +150,11 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Ein sehr selten auftretender Fehler wurde behoben, durch den bei der Migration Patientennummern mit Leerzeichen falsch übertragen wurden.
 * Weitere kleinere Fehler wurden behoben.
 
-  ## Patch vom 23.06.2025 ##
-  * Eine falsche Version der System.Memory.dll wurde ersetzt.
-  * Die VDDS-Übergabe erfolgt nun mit zusätzlichen Informationen (Zähne und Kommentare).
-  * Ein Fehler bei der Bildübertragung wurde behoben.
-  * Für das Gerät PaX-i 3D Green ist jetzt eine aktualisierte Gerätedatei enthalten.
+## Patch vom 23.06.2025 ##
+* Eine falsche Version der System.Memory.dll wurde ersetzt.
+* Die VDDS-Übergabe erfolgt nun mit zusätzlichen Informationen (Zähne und Kommentare).
+* Ein Fehler bei der Bildübertragung wurde behoben.
+* Für das Gerät PaX-i 3D Green ist jetzt eine aktualisierte Gerätedatei enthalten.
 
 # 10.2.152
 * Ein Fehler wurde behoben, durch den das Programm in den Login-Bildschirm gesprungen ist, anstatt sich zu beenden.
@@ -176,13 +176,13 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Ein kleiner Fehler bei der VDDS-Übertragung wurde behoben.
 * Weitere kleinere Fehler wurden behoben.
 
-  ## Patch vom 03.02.2025 ##
-  * Ein Fehler bei der Aufnahme von Multiframebildern wurde behoben.
-  * Ein Fehler wurde behoben, durch den die Option "Original- und verändertes Bild anzeigen" nach Aktivierung nicht mehr abwählbar war.
-  * Ein Fehler bei Migration bezüglich von Gerätetypen wurde behoben.
-  * Ein Fehler beim Löschen von Bildern wurde behoben.
-  * Ein Fehler bei der VDDS-Bildübertragung wurde behoben.
-  * Ein Fehler wurde behoben, durch den beim Entpacken von Multiframebildern nicht alle DICOM-Tags korrekt übernommen wurden.
+## Patch vom 03.02.2025 ##
+* Ein Fehler bei der Aufnahme von Multiframebildern wurde behoben.
+* Ein Fehler wurde behoben, durch den die Option "Original- und verändertes Bild anzeigen" nach Aktivierung nicht mehr abwählbar war.
+* Ein Fehler bei Migration bezüglich von Gerätetypen wurde behoben.
+* Ein Fehler beim Löschen von Bildern wurde behoben.
+* Ein Fehler bei der VDDS-Bildübertragung wurde behoben.
+* Ein Fehler wurde behoben, durch den beim Entpacken von Multiframebildern nicht alle DICOM-Tags korrekt übernommen wurden.
 
 # 10.2.150
 * Ein vormals falsch gesetztes DICOM-Tag wird jetzt beim Speichern von OPG-Aufnahmen korrekt geschrieben.
@@ -200,17 +200,17 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Ein Fehler wurde behoben, durch den bei der Migration einige Bildpositionen nicht immer korrekt übertragen wurden.
 * Die interne Protokollierung für Annotationen wurde geringfügig erweitert.
 
-  ## Patch vom 08.09.2024 ##
-  * Ein Fehler bei der Deserialisierung in Bildern wurde behoben.
-  * Ein Fehler bezüglich DICOM Drucken wurde behoben.
-  * Ein Fehler bezüglich der Anzeige des Ergebnis-Logs der Migration wurde behoben.
-  * Ein Fehler bezüglich der Nachkommastellen von DAP-Werten wurde behoben.
-  * Ein Fehler bezüglich der Nachkommastelle von Volumenhöhen wurde behoben.
-  * Ein Fehler beim Neuladen einer Ansicht nach dem VDDS-Import wurde behoben.
-  * Ein Fehler beim Speichern des zuletzt genutzen Gerätes in der Dokumentenansicht wurde behoben.
-  * Mehrere kleine Fehler bezüglich VDDS wurden behoben.
-  * Mehrere kleine Fehler im Clinic-Migrator wurden behoben.
-  * Eine Aktualisierung bezüglich der Deinstallation des Vatech VSP-Scanners wurde vorgenommen.
+## Patch vom 08.09.2024 ##
+* Ein Fehler bei der Deserialisierung in Bildern wurde behoben.
+* Ein Fehler bezüglich DICOM Drucken wurde behoben.
+* Ein Fehler bezüglich der Anzeige des Ergebnis-Logs der Migration wurde behoben.
+* Ein Fehler bezüglich der Nachkommastellen von DAP-Werten wurde behoben.
+* Ein Fehler bezüglich der Nachkommastelle von Volumenhöhen wurde behoben.
+* Ein Fehler beim Neuladen einer Ansicht nach dem VDDS-Import wurde behoben.
+* Ein Fehler beim Speichern des zuletzt genutzen Gerätes in der Dokumentenansicht wurde behoben.
+* Mehrere kleine Fehler bezüglich VDDS wurden behoben.
+* Mehrere kleine Fehler im Clinic-Migrator wurden behoben.
+* Eine Aktualisierung bezüglich der Deinstallation des Vatech VSP-Scanners wurde vorgenommen.
 
 # 10.2.148
 * Über dentaleyepad importierte Bilder werden nicht länger als extern gekennzeichnet.
