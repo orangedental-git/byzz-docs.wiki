@@ -17,12 +17,12 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 1. [10.2.153](#102153---april-2025)
 1. [10.2.149](#102149---juli-2024)
 1. [10.2.146](#102146---oktober-2023)
-1. [10.2.142](#102142---dezember-2022)
+1. [10.2.142](#102142---märz-2023)
 1. [10.2.121](#102121---märz-2021)
 1. [10.2.118](#102118---dezember-2020)
 1. [10.2.89](#10289---januar-2019)
 1. [10.2.65](#10265---juni-2017)
-1. [10.2.41](#10241)
+1. [10.2.41](#10241---dezember-2016)
 <!-- ignoreareaend -->
 
 # 11.1.0 - Oktober 2025
@@ -171,7 +171,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Der pa-on XML-Export gibt jetzt auch die PUS-Werte aus.
 * Weitere kleinere Fehler wurden behoben.
 
-# 10.2.151 - Oktober 2024
+# 10.2.151 - Januar 2024
 * Es wurde eine Änderung bezüglich der DICOM-Tags beim Speichern von OPG-DICOM Dateien vorgenommen.
 * Ein kleiner Fehler bei der VDDS-Übertragung wurde behoben.
 * Weitere kleinere Fehler wurden behoben.
@@ -270,7 +270,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
   + [SEX] Geschlecht des Patienten
 * Weitere kleinere Fehler wurden behoben.
 
-# 10.2.142 - Dezember 2022
+# 10.2.142 - März 2023
 * Im Rahmen normativer Änderungen zum `01.01.2023` wurden Änderungen an der Speicherung und Verarbeitung des Dosisflächenproduktes vorgenommen.
 * Die `Vatech VSP Scanner` Installation wurde in das Setup integriert.
 * Waren in den Server-Einstellungen mehrere Datenbanken angegeben, wurde während des Setups nur die erste Datenbank aktualisiert - dieser Fehler wurde behoben.
@@ -488,12 +488,12 @@ Der Installationspfad (Standard: `C:\Program Files (x86)\byzz nxt`).
 * Ein Fehler der TWAIN Schnittstelle bezüglich Videoaufnahmen wurde behoben.
 * Weitere kleinere Fehler wurden behoben.
 
-# 10.2.103
+# 10.2.103 - März 2020
 * Die `VDDS_MMI.ini` wird wieder korrekt aktualisiert.
 * Befundübergaben mit Implantat und Krone werden jetzt korrekt übernommen.
 * Im Röntgenkontrollbuch kann jetzt die Patientennummer auf Wunsch angezeigt und gedruckt werden.
 
-# 10.2.102
+# 10.2.102 - Januar 2020
 * Das Schließen der Anwendung, während Serien bearbeitet werden, führt nicht mehr zu einem Absturz.
 * Die Überprüfung, ob eine Datenbank migriert werden kann, wird jetzt noch vor der Lizenzüberprüfung durchgeführt.
 * Ein Fehler wurde behoben, durch den der Brennvorgang nicht funktionierte, wenn noch kein anderweitiger Exportvorgang durchgeführt wurde.
@@ -632,7 +632,7 @@ Der Installationspfad (Standard: `C:\Program Files (x86)\byzz nxt`).
 * dentaleyepad wird jetzt unterstützt. Es kann jetzt innerhalb einer Serienansicht als Gerät ausgewählt und zur Live-Aufnahme verwendet werden. Weiterhin wurde ein Importdialog bereitgestellt, der den Import auch außerhalb der Serienaufnahme erlaubt.
 * Weitere kleinere Fehler wurden behoben.
 
-# 10.2.88
+# 10.2.88 - Dezember 2018
 * Die neue Funktionalität dentflow wurde eingefügt. Dieser geführte Workflow ermöglicht den verschlüsselten online-Datenaustausch von Modell- und Freecordervermessungsdaten zwischen Kunden und einem Labor.
 * Röntgenkontrollbuch:
   + Die Spalte Ort zeigt wieder die Bezeichnungen DVT, OPG, Fernröntgen und Bissflügel an.
@@ -754,7 +754,7 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 * Das Kontextmenu der Bildbearbeitung wurde neu arrangiert und bietet jetzt ebenfalls die Möglichkeit die Arbeitsposition zu speichern.
 * Weitere kleine Fehler wurden behoben.
 
-# 10.2.78
+# 10.2.78 - Februar 2018
 * Eine neue Variante zum Anpassen der Programmoptik wurde implementiert. Hieraus ergibt sich ein einheitliches neues Design. Die Möglichkeit zur Anpassung durch den Benutzer wird zu einem späteren Zeitpunkt zur Verfügung gestellt.
 * Die automatische Drehung bei Scannern ist jetzt standardmäßig ausgeschaltet.
 * Mit der Log-Stufe „Ausführlich“ werden jetzt VDDS Log-Ausgaben detaillierter wiedergegeben.
@@ -980,7 +980,7 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
 * DICOM Bilder ohne Signatur werden jetzt importiert( z.B. Morita Aufnahmen)
 * Weitere kleine Fehlerbehebungen.
 
-# 10.2.42
+# 10.2.42 - Januar 2017
 * Dateinamen werden jetzt beim Brennen auf einen Datenträger korrekt benannt.
 * Kopieren von bestimmten 16 Bit Bildern mit Strg+C und Strg+V in eine andere Ansicht funktionierte u.U. nicht – dies wurde behoben.
 * Screenshots aus byzz 3D werden jetzt korrekt in byzz nxt gespeichert.
@@ -998,5 +998,5 @@ In allen Fällen wird zusätzlich ein Hinweis angezeigt.
   + Administrations-Einstellungen:
     * Es kann jetzt optional angegeben werden, dass beim Start über VDDS ein Standard-Login verwendet wird.
 
-# 10.2.41
+# 10.2.41 - Dezember 2016
 `Ursprünglicher Release`
