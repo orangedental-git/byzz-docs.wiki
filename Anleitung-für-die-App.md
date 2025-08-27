@@ -25,6 +25,8 @@ Sie können sich auch ohne die Angabe von /app mit dem Server verbinden und star
 
 Installieren Sie im ersten Schritt die byzz App aus dem Apple App Store (für iPad oder MacOS) oder aus dem Playstore (Android Pad). Gehen Sie dazu mit Ihrem Tablet oder MacOS in den jeweiligen Store und geben Sie dort in der Suche `orangedental` ein. Wählen Sie im nächsten Schritt die App `byzz` aus und installieren Sie diese auf Ihrem Gerät.
 
+* Playstore: ![QR-Code der Playstore Adresse](https://chart.googleapis.com/chart?chs=200x200&cht=qr&chl=https://play.google.com/store/apps/details?id=de.orangedental.byzz&pcampaignid=web_share)
+
 ## Start der App
 
 Sobald Sie die App das erste Mal starten, gelangen Sie in den Verbindungs-Screen. Geben Sie hier das Protokoll, den Servernamen sowie den Port an:
