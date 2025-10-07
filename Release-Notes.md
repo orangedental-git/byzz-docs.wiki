@@ -13,19 +13,19 @@ Special changes have been made to some points:
 
 <!-- ignoreareastart -->
 # Major versions
-1. [11.1.0](#1110)
-1. [10.2.153](#102152)
-1. [10.2.149](#102149)
-1. [10.2.146](#102146)
-1. [10.2.142](#102142)
-1. [10.2.121](#102121)
-1. [10.2.118](#102118)
-1. [10.2.89](#10289)
-1. [10.2.65](#10265)
-1. [10.2.41](#10241)
+1. [11.1.0](#1110---october-2025)
+1. [10.2.153](#102153---april-2025)
+1. [10.2.149](#102149---july-2024)
+1. [10.2.146](#102146---october-2023)
+1. [10.2.142](#102142---march-2023)
+1. [10.2.121](#102121---march-2021)
+1. [10.2.118](#102118---december-2020)
+1. [10.2.89](#10289---january-2019)
+1. [10.2.65](#10265---june-2017)
+1. [10.2.41](#10241---december-2016)
 <!-- ignoreareaend -->
 
-# 11.1.0
+# 11.1.0 - October 2025
 `Change of client-server communication` `Change of the search process` `Merge Databases`
 * A fundamental revision of the communication between clients and server has been made. This is now done via http.
 * `Server Configurator`
@@ -143,11 +143,20 @@ Special changes have been made to some points:
 * The search has been fundamentally revised. All search parameters are now saved and re-executed each time the view is accessed. Previous search views are removed as their search parameters are not available and the view would therefore be empty.
 * Other minor bugs have been fixed.
 
-# 10.2.153
+# 10.2.153 - April 2025
 * Fixed a bug where opening a DVT with Ez3D-i multiple times in quick succession could lead to a crash.
 * A bug with drag and drop operations when the client is not in a domain has been fixed.
 * Fixed a very rare bug that caused patient numbers with spaces to be transferred incorrectly during migration.
 * Other minor errors have been fixed.
+
+## Patch - October 2, 2025 ##
+* An incorrect version of System.Memory.dll has been replaced.
+* VDDS transfer now includes additional information (teeth and comments).
+* An error in image transfer has been fixed.
+* An updated device file is now included for the PaX-i 3D Green device.
+* Images for RIS orders can now be imported.
+* UTF-8 is now transferred as the character set for Vatech devices. 
+* Other minor bugs have been fixed.
 
 # 10.2.152
 * Fixed a bug that caused the program to jump to the login screen instead of exiting.
@@ -164,10 +173,18 @@ Special changes have been made to some points:
 * The pa-on XML export now also outputs the PUS values.
 * Other minor bugs have been fixed.
 
-# 10.2.151
+# 10.2.151 - January 2024
 * A change has been made to the DICOM tags when saving OPG-DICOM files.
 * A minor error during VDDS transmission has been fixed.
 * Other minor errors have been fixed.
+
+## Patch - February 3, 2025 ##
+* Fixed an error when capturing multiframe images.
+* Fixed an error that prevented the “Show original and modified image” option from being deselected after activation.
+* Fixed a bug during migration related to device types.
+* Fixed a bug when deleting images.
+* Fixed a bug during VDDS image transfer.
+* Fixed a bug that prevented all DICOM tags from being transferred correctly when unpacking multiframe images.
 
 # 10.2.150
 * A previously incorrectly set DICOM tag is now written correctly when saving OPG images.
@@ -180,11 +197,23 @@ Special changes have been made to some points:
 * byzz Migrator: An error when displaying the results log has been fixed.
 * Other minor bugs have been fixed.
 
-# 10.2.149
+# 10.2.149 - July 2024
 * Another faulty Vatech VSP scanner file has been replaced.
 * Preparations have been made for future versions.
 * Fixed an error that caused some image positions to not always be transferred correctly during migration.
 * The internal logging for annotations has been slightly extended.
+
+## Patch - September 8, 2024 ##
+* Fixed an error in deserialization in images.
+* Fixed an error related to DICOM printing.
+* Fixed an error related to the display of the migration results log.
+* Fixed an error related to the decimal places of DAP values.
+* Fixed an error regarding the decimal places of volume heights.
+* Fixed an error when reloading a view after VDDS import.
+* Fixed an error when saving the last used device in the document view.
+* Several minor errors relating to VDDS have been fixed.
+* Several minor errors in the Clinic Migrator have been fixed.
+* An update has been made regarding the uninstallation of the Vatech VSP scanner.
 
 # 10.2.148
 * Images imported via dentaleyepad are no longer marked as external.
@@ -192,7 +221,7 @@ Special changes have been made to some points:
 * Minor bugs in byzz Constancy have been fixed.
 * Other minor bugs have been fixed.
 
-# 10.2.147
+# 10.2.147 - February 2024
 * Migrator: Migration can now also be carried out via PACS.
 * byzz Constancy: Constancy images are now loaded faster.
 * VDDS: In the options, you can now specify that the transferred practice number should be ignored (only possible if exactly one practice exists).
@@ -201,7 +230,7 @@ Special changes have been made to some points:
 * Fixed a problem in the export dialog that caused too much memory to be used for very large images.
 * Other minor bugs have been fixed.
 
-# 10.2.146
+# 10.2.146 - October 2023
 * Export:
   + The wording of the export option for converting 16 bit images has been adjusted. In previous versions, this option was not saved and had to be set explicitly each time, as this entailed a loss of important image information. This has been changed by popular user request.
   + The export option "Record parameters" could lead to an incorrect display of the exposure time - this has been fixed.
@@ -213,7 +242,7 @@ Special changes have been made to some points:
   + For patient transfers where the patient already exists in another practice, a corresponding selection dialog is now displayed.
 * Other minor bugs have been fixed.
 
-# 10.2.145
+# 10.2.145 - June 2023
 * Minor bug fixes and optimizations were made in byzz Constancy.
 * Fixed a crash that occurred when creating thumbnails for extremely small images.
 * 16 bit images are now converted back to 8 bit when copying with Ctrl+C, Ctrl+V.
@@ -244,7 +273,7 @@ Special changes have been made to some points:
   + [SEX] Sex of the patient
 * Other minor bugs have been fixed.
 
-# 10.2.142
+# 10.2.142 - March 2023
 * As part of normative changes to `01/01/2023`, changes have been made to the storage and processing of the can area product.
 * The `Vatech VSP Scanner` installation was integrated into the setup.
 * If multiple databases were specified in the server settings, only the first database was updated during the setup - this error has been fixed.
@@ -286,7 +315,7 @@ Special changes have been made to some points:
 * Scans in the document module now work correctly again.
 * Other minor bugs have been fixed.
 
-# 10.2.135
+# 10.2.135 - October 2021
 * Deleted patients can now be restored by administrators in the patient list on demand (without images).
 * Fixed a bug where scanning was not possible in the Documents module.
 * Partial acceptances can now be performed in `byzz Constancy'.
@@ -350,7 +379,7 @@ Licensing is no longer based on specific devices, but on purchased modules. Devi
 * Fixed a bug where navigation with arrow keys in the patient view did not work as intended.
 * Other minor bugs have been fixed.
 
-# 10.2.121
+# 10.2.121 - March 2021
 * Fixed an occasional error when loading settings.
 * The `DICOMDIR` migration now offers options for mirroring small X-ray and camera images and for entering them into the X-ray control book.
 
@@ -369,7 +398,7 @@ Licensing is no longer based on specific devices, but on purchased modules. Devi
 * External programs: A destination folder can now be specified to which the files are exported before the program is called.
 * Other minor bugs have been fixed.
 
-# 10.2.118
+# 10.2.118 - December 2020
 * An error in writing the DICOM header of the middle layer of CBCT series was fixed.
 * An error while waiting for new images via VDDS was fixed.
 * Model and video files now use the file name without extension as title when imported.
@@ -600,7 +629,7 @@ The installation path (default: `C:\Program Files (x86)\byzz nxt`).
 # 10.2.90
 * The import behavior for dentaleyepad was adjusted, so that also images are imported, which can be assigned to a view, but not to a template.
 
-# 10.2.89
+# 10.2.89 - January 2019
 * The test image display within the main window works again.
 * If more images are delivered via Dürr Scanner than originally requested, they are no longer discarded but saved with the settings of the last image.
 * dentaleyepad is now supported. It can now be selected as a device within a series view and used for live acquisition. Furthermore, an import dialog has been provided that allows importing outside of a series capture.
@@ -872,7 +901,7 @@ In all cases, a note will also be displayed.
 * The background settings of the history now work correctly.
 * The `Control Center` settings now contain an option to (de)activate exact image assignment to corresponding tooth elements.
 
-# 10.2.65
+# 10.2.65 - June 2017
 * Immediate login after a new installation into the user created in the new license could lead to a crash - this has been fixed (this bug only affects versions 10.2.62 and newer).
 * The absence of the default alignment of the milk tooth 75 has been fixed.
 * Fixed a display error in PayPerUse device licensing.
@@ -972,5 +1001,5 @@ In all cases, a note will also be displayed.
   + Administration settings:
     * It can now optionally be specified that a default login is used when starting via VDDS.
 
-# 10.2.41
+# 10.2.41 - December 2016
 `Original Release`

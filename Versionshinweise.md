@@ -150,11 +150,14 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Ein sehr selten auftretender Fehler wurde behoben, durch den bei der Migration Patientennummern mit Leerzeichen falsch übertragen wurden.
 * Weitere kleinere Fehler wurden behoben.
 
-## Patch - 23.06.2025 ##
+## Patch - 02.10.2025 ##
 * Eine falsche Version der System.Memory.dll wurde ersetzt.
 * Die VDDS-Übergabe erfolgt nun mit zusätzlichen Informationen (Zähne und Kommentare).
 * Ein Fehler bei der Bildübertragung wurde behoben.
 * Für das Gerät PaX-i 3D Green ist jetzt eine aktualisierte Gerätedatei enthalten.
+* Bilder für RIS-Aufträge können jetzt importiert werden.
+* Für Vatech-Geräte wird jetzt UTF-8 als Zeichensatz übergeben. 
+* Weitere kleinere Fehler wurden behoben.
 
 # 10.2.152
 * Ein Fehler wurde behoben, durch den das Programm in den Login-Bildschirm gesprungen ist, anstatt sich zu beenden.
