@@ -272,11 +272,11 @@ Wir empfehlen nach Bedarf folgende Verzeichnisse mit Ausnahmen zu versehen:
 | **C:\PostgresDB\18\Data** | Enthält die Datenbank Dateien von Postgres |  | x |
 | **C:\byzznxtData** | Dokumente und Bilder der Software |  | x |
 
-Beachten sie bitte, dass es sich hierbei um die Standardpfade handelt und sie diese gegebenenfalls für ihr System anpassen müssen.
+Beachten Sie bitte, dass es sich hierbei um die Standardpfade handelt und Sie diese gegebenenfalls für ihr System anpassen müssen.
 
 ## Datensicherung
 
-Mit byzz Maintenance können sie Datensicherungen aller relevanten Daten vornehmen. Falls sie Sicherungen selber vornehmen wollen, gehören die beiden letztgenannten Verzeichnisse der oberen Tabelle in den Sicherungsprozess:
+Mit byzz Maintenance können Sie Datensicherungen aller relevanten Daten vornehmen. Falls Sie Sicherungen selber vornehmen wollen, gehören die beiden letztgenannten Verzeichnisse der oberen Tabelle in den Sicherungsprozess:
 
 | Verzeichnis | Inhalt |
 | - | - |

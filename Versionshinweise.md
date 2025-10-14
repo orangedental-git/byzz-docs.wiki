@@ -13,7 +13,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 
 <!-- ignoreareastart -->
 # Hauptversionen
-1. [11.1.0](#1110---oktober-2025)
+1. [11.1.0](#1110---november-2025)
 1. [10.2.153](#102153---april-2025)
 1. [10.2.149](#102149---juli-2024)
 1. [10.2.146](#102146---oktober-2023)
@@ -25,7 +25,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 1. [10.2.41](#10241---dezember-2016)
 <!-- ignoreareaend -->
 
-# 11.1.0 - Oktober 2025
+# 11.1.0 - November 2025
 `Änderung der Client-Server-Kommunikation` `Änderung des Suchprozesses` `Mergen von Datenbanken`
 * Es wurde eine grundlegende Überarbeitung der Kommunikation zwischen Clients und Server vorgenommen. Diese erfolgt jetzt über http.
 * `Server Konfigurator`
