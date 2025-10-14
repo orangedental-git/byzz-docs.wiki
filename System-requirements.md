@@ -30,7 +30,7 @@ VERSION 11.0.0
 * `DirectX 11.1` graphics card with `2 GB`
   * **AMD:** [Radeon R300 series](https://en.wikipedia.org/wiki/Radeon_300_series) or higher
   * **NVIDIA:** [GeForce 900 series](https://en.wikipedia.org/wiki/GeForce_900_series) or higher
-  * **Intel:** [Skylake microrchitecture](https://en.wikipedia.org/wiki/Skylake_(microarchitecture)) or higher
+  * **Intel:** [Skylake microarchitecture](https://en.wikipedia.org/wiki/Skylake_(microarchitecture)) or higher
 * Screen resolution: 1280x1024
 * Client installation: 2 GB free hard disk space
 * Client-Server installation: 500 GB of free disk space (depends on the size of the software package purchased, the number of patients, and the type of data). If the patient data is outsourced to another storage system (e.g. [NAS](https://en.wikipedia.org/wiki/Network-attached_storage)), the server requires a minimum of 4 GB of free disk space.
