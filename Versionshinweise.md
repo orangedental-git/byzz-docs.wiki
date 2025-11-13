@@ -13,7 +13,8 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 
 <!-- ignoreareastart -->
 # Hauptversionen
-1. [11.1.0](#1110---november-2025)
+1. [11.1.0](#1110---februar-2026)
+1. [10.2.154](#102154---november-2025)
 1. [10.2.153](#102153---april-2025)
 1. [10.2.149](#102149---juli-2024)
 1. [10.2.146](#102146---oktober-2023)
@@ -25,7 +26,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 1. [10.2.41](#10241---dezember-2016)
 <!-- ignoreareaend -->
 
-# 11.1.0 - November 2025
+# 11.1.0 - Februar 2026
 `Änderung der Client-Server-Kommunikation` `Änderung des Suchprozesses` `Mergen von Datenbanken`
 * Es wurde eine grundlegende Überarbeitung der Kommunikation zwischen Clients und Server vorgenommen. Diese erfolgt jetzt über http.
 * `Server Konfigurator`
@@ -142,6 +143,11 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * OBJ-Modelle, die nicht dem Standard entsprechen und Vertices mit Farbinformationen enthalten, werden jetzt korrekt dargestellt.
 * Setup: Server Installationen können jetzt auch ohne Angabe einer Datenbank vorgenommen werden.
 * Es wurde eine grundlegende Überarbeitung der Suche vorgenommen. Sämtliche Suchparameter werden jetzt gespeichert und bei jedem Betreten der Ansicht neu ausgeführt. Bisherige Such-Ansichten werden entfernt, da deren Suchparameter nicht vorliegen und die Ansicht daher leer wäre.
+* Weitere kleinere Fehler wurden behoben.
+
+# 10.2.154 - November 2025
+* Für Ez3D-i kann jetzt Segmentierung verwendet werden.
+*	DICOM Dateien werden jetzt mit UTF-8 geschrieben.
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.153 - April 2025

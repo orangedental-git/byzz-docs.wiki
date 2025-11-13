@@ -6,6 +6,7 @@
     * [Checkliste für Installationen in Kliniken](Checkliste-für-Installationen-in-Kliniken)
     * [Anleitung für die App](Anleitung-für-die-App)
     * [Freigabe von Betriebssystemen für Geräte](Freigabe-von-Betriebssystemen-für-Geräte)
+    * [Sicherheitshinweise](Sicherheitshinweise)
   * [byzz-Wiki-en](byzz-Wiki-en)
     * [Release Notes](Release-Notes)
     * [System Requirements](System-Requirements)
