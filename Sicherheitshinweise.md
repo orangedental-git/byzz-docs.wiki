@@ -8,7 +8,7 @@ Grundsätzlich sollte byzz, wie jede andere Software auch, außschließlich im g
 Server- und Client-Betriebssysteme sollten regelmäßig mit aktuellen Windows-Updates und Sicherheitspatches versorgt werden.
 
 #### Netzwerkschutz
-Serversystem sollten durch eine Firewall abgesichert sein. Es sollten ausschließlich die für die Softwarekommunikation erforderlichen Ports geöffnet sein.
+Das Serversystem sollte durch eine Firewall abgesichert sein. Es sollten ausschließlich die für die Softwarekommunikation erforderlichen Ports geöffnet sein.
 Der PostgreSQL-Port sollte nicht für Clients oder externe Systeme erreichbar sein (Ausnahmen gelten lediglich für Multi-Standort-Installationen mit gesicherter Verbindung).
 
 #### Virenschutz
