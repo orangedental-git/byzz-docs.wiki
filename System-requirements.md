@@ -5,7 +5,7 @@
 1. [General requirements and notes](#general-requirements-and-notes)
 1. [Terminal server requirements](#terminal-server-requirements)
 1. [Requirements for clinic installations](#requirements-for-clinic-installations)
-1. [General information for system administrators](#general-information-for-system-administrators)
+1. [Security Information](#security-information)
 <!-- ignoreareaend -->
 
 <!--

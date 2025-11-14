@@ -5,7 +5,7 @@
 1. [Allgemeine Anforderungen und Hinweise](#allgemeine-anforderungen-und-hinweise)
 1. [Anforderungen Terminalserver](#anforderungen-terminalserver)
 1. [Voraussetzungen für Installationen in Kliniken](#voraussetzungen-für-installationen-in-kliniken)
-1. [Allgemeine Hinweise für Systemadministratoren](#allgemeine-hinweise-für-systemadministratoren)
+1. [Sicherheitshinweise](#sicherheitshinweise)
 <!-- ignoreareaend -->
 
 <!--
