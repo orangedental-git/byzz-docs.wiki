@@ -246,4 +246,4 @@ Misc
 -->
 # Security Information
 
-In addition to general information, the separate document [Security Information](Security Information) also contains information about the backup process and virus scanners.
+In addition to general information, the separate document [Security Information](Security-Information) also contains information about the backup process and virus scanners.
