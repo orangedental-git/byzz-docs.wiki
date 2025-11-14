@@ -11,4 +11,5 @@
     * [Release Notes](Release-Notes)
     * [System Requirements](System-Requirements)
     * [Installation Manual](Installation-Manual)
+    * [Security Information](Security-Information)
   <!-- * [byzz-Wiki-fr](byzz-Wiki-fr) -->

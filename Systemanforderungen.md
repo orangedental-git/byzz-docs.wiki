@@ -254,31 +254,9 @@ Falls statt der mitgelieferten PostgreSQL Microsoft SQL verwendet werden soll:
 
 <!--
 ===============================================================================
-Allgemeine Hinweise für Systemadministratoren
+Misc
 ===============================================================================
 -->
-# Allgemeine Hinweise für Systemadministratoren
+# Sicherheitshinweise
 
-## Ausnahmen für Virenscanner
-Anti-Viren Programme können manchmal sehr agressiv vorgehen. Es kann daher leider nicht immer ausgeschlossen werden, dass sogar Dateien der Datenbank oder des Programmes nicht doch einmal in Quarantäne verschoben werden. Weiterhin kann, je nach Virenscanner, auch die Performance beeinträchtigt sein.
-
-Wir empfehlen nach Bedarf folgende Verzeichnisse mit Ausnahmen zu versehen:
-
-| Verzeichnis | Inhalt | Client | Server
-| - | - | :-: | :-: |
-| **C:\ProgramData\byzz nxt** | Lokale Einstellungen und Logdateien der Software | x | x |
-| **C:\Program Files\byzz nxt** | Programmdateien der Software | x | x |
-| **C:\Program Files\PostgreSQL\18\bin** | Programmdateien von Postgres |  | x |
-| **C:\PostgresDB\18\Data** | Enthält die Datenbank Dateien von Postgres |  | x |
-| **C:\byzznxtData** | Dokumente und Bilder der Software |  | x |
-
-Beachten Sie bitte, dass es sich hierbei um die Standardpfade handelt und Sie diese gegebenenfalls für ihr System anpassen müssen.
-
-## Datensicherung
-
-Mit byzz Maintenance können Sie Datensicherungen aller relevanten Daten vornehmen. Falls Sie Sicherungen selber vornehmen wollen, gehören die beiden letztgenannten Verzeichnisse der oberen Tabelle in den Sicherungsprozess:
-
-| Verzeichnis | Inhalt |
-| - | - |
-| **C:\PostgresDB\18\Data** | Enthält die Datenbank Dateien von Postgres. Diese enthalten ihrerseits u.a. alle Patientendaten, Informationen zu allen Dokumenten (Bilder) und deren Zuordnungen, Informationen zu den Ansichten, etc...  |
-| **C:\byzznxtData** | Dokumente und Bilder. Auch Thumbnails werden hier gespeichert (werden neu erzeugt, wenn nicht vorhanden). |
+Unter dem gesonderten Dokument [Sicherheitshinweise](Sicherheitshinweise) finden Sie neben allgemeinen Informationen auch Informationen zum Sicherungsprozess und zu Virenscannern.

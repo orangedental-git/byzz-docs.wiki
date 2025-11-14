@@ -21,11 +21,11 @@ Wir empfehlen nach Bedarf folgende Verzeichnisse mit Ausnahmen zu versehen:
 
 | Verzeichnis | Inhalt | Client | Server
 | - | - | :-: | :-: |
-| **C:\ProgramData\byzz nxt** | Lokale Einstellungen und Logdateien der Software | x | x |
-| **C:\Program Files\byzz nxt** | Programmdateien der Software | x | x |
-| **C:\Program Files\PostgreSQL\18\bin** | Programmdateien von Postgres |  | x |
-| **C:\PostgresDB\18\Data** | Enthält die Datenbank Dateien von Postgres |  | x |
-| **C:\byzznxtData** | Dokumente und Bilder der Software |  | x |
+| **C:\ProgramData\byzz nxt** | Lokale Einstellungen und Logdateien der Software. | x | x |
+| **C:\Program Files\byzz nxt** | Programmdateien der Software. | x | x |
+| **C:\Program Files\PostgreSQL\18\bin** | Programmdateien von Postgres. |  | x |
+| **C:\PostgresDB\18\Data** | Enthält die Datenbank Dateien von Postgres. |  | x |
+| **C:\byzznxtData** | Dokumente und Bilder der Software. |  | x |
 
 Beachten Sie bitte, dass es sich hierbei um die Standardpfade handelt und Sie diese gegebenenfalls für ihr System anpassen müssen.
 
