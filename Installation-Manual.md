@@ -1,4 +1,4 @@
-# Inhaltsverzeichnis
+# Table of contents
 
 1. [Overview](#overview)
 1. [Procedure](#procedure)
