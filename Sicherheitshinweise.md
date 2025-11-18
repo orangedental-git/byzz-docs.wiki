@@ -62,7 +62,8 @@ Sie können jederzeit wie nachfolgend beschrieben das Passwort für den Datenban
 
 ### Ändern des Passwortes in pgAdmin
 * Öffnen Sie pgAdmin4.
-* Klappen Sie den Knoten Ihrer verwendeten Datenbank auf (z.B. PostgreSQL 18).
+* Klappen Sie den Knoten Ihres verwendeten Postgres-Systems auf (z.B. PostgreSQL 18).
+* Klappen Sie den Knoten Ihrer verwendeten Datenbank auf (Standard: byzz).
 * Klappen Sie den Knoten Login/Group Roles auf.
 * Klicken Sie rechts auf den Benutzer byzz und wählen Properties aus.
 * Wechseln Sie auf den Reiter Definition.

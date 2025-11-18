@@ -62,7 +62,8 @@ You can change the password for the database user at any time as described below
 
 ### Changing the password in pgAdmin
 * Open pgAdmin4.
-* Expand the node for the database you are using (e.g., PostgreSQL 18).
+* Expand the node for your Postgres system (e.g., PostgreSQL 18).
+* Expand the node for your database (default: byzz).
 * Expand the Login/Group Roles node.
 * Right-click on the user byzz and select Properties.
 * Switch to the Definition tab.
