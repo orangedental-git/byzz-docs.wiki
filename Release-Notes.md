@@ -146,7 +146,6 @@ Special changes have been made to some points:
 
 # 10.2.154 - November 2025
 *	Segmentation can now be used for Ez3D-i.
-*	DICOM files are now written in UTF-8.
 *	Other minor bugs have been fixed.
 
 # 10.2.153 - April 2025
