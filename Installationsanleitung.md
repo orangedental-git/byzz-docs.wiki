@@ -38,8 +38,8 @@ Der Übergang zwischen den einzelnen Punkten findet hierbei fließend statt.
 # Informationen für IT-Betreuer
 
 Grundsätzlich unterscheiden wir zwei Arten von Netzwerken:
-* Domänennetzwerke
-* Netzwerke mit Arbeitsgruppen
+* Domänennetzwerke.
+* Netzwerke mit Arbeitsgruppen.
 
 ## Hinweise für Domänennetzwerke
 

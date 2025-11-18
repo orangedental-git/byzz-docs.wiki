@@ -37,8 +37,8 @@ The transition between the individual steps is seamless.
 # Information for IT administrators
 
 We generally distinguish between two types of networks:
-* Domain networks
-* Networks with workgroups
+* Domain networks.
+* Networks with workgroups.
 
 ## Notes for domain networks
 
