@@ -13,7 +13,7 @@ Special changes have been made to some points:
 
 <!-- ignoreareastart -->
 # Major versions
-1. [11.1.0](#1110---februar-2026)
+1. [11.1.0](#1110---march-2026)
 1. [10.2.154](#102154---november-2025)
 1. [10.2.153](#102153---april-2025)
 1. [10.2.149](#102149---july-2024)
@@ -26,7 +26,7 @@ Special changes have been made to some points:
 1. [10.2.41](#10241---december-2016)
 <!-- ignoreareaend -->
 
-# 11.1.0 - February 2026
+# 11.1.0 - March 2026
 `Change of client-server communication` `Change of the search process` `Merge Databases`
 * A fundamental revision of the communication between clients and server has been made. This is now done via http.
 * `Server Configurator`

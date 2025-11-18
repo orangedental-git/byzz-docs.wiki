@@ -2,19 +2,19 @@
 
 Grundsätzlich sollte byzz, wie jede andere Software auch, außschließlich im geschützten Praxisnetzwerk laufen. Weiterhin sollte die Serverinstallation von byzz auf dedizierten Servern laufen, auf die nur ausgewiesene Personen Zugriff haben.
 
-## System- und Netzwerkumgebung
+# System- und Netzwerkumgebung
 
-### Aktualität der Systeme
+## Aktualität der Systeme
 Server- und Client-Betriebssysteme sollten regelmäßig mit aktuellen Windows-Updates und Sicherheitspatches versorgt werden.
 
-### Netzwerkschutz
+## Netzwerkschutz
 Das Serversystem sollte durch eine Firewall abgesichert sein. Es sollten ausschließlich die für die Softwarekommunikation erforderlichen Ports geöffnet sein.
 Der PostgreSQL-Port sollte nicht für Clients oder externe Systeme erreichbar sein (Ausnahmen gelten lediglich für Multi-Standort-Installationen mit gesicherter Verbindung).
 
-### Virenschutz
+## Virenschutz
 Auf allen Systemen sollten aktuelle Antiviren- bzw. Endpoint-Security-Lösungen eingesetzt werden.
 
-### Ausnahmen für Virenscanner
+## Ausnahmen für Virenscanner
 Anti-Viren Programme können manchmal sehr agressiv vorgehen. Es kann daher leider nicht immer ausgeschlossen werden, dass sogar Dateien der Datenbank oder des Programmes nicht doch einmal in Quarantäne verschoben werden. Weiterhin kann, je nach Virenscanner, auch die Performance beeinträchtigt sein.
 
 Wir empfehlen nach Bedarf folgende Verzeichnisse mit Ausnahmen zu versehen:
@@ -29,27 +29,27 @@ Wir empfehlen nach Bedarf folgende Verzeichnisse mit Ausnahmen zu versehen:
 
 Beachten Sie bitte, dass es sich hierbei um die Standardpfade handelt und Sie diese gegebenenfalls für ihr System anpassen müssen.
 
-### Fernzugriff
+## Fernzugriff
 Remotezugriffe auf den Server sollten ausschließlich über gesicherte Verbindungen (z. B. VPN) erfolgen. Mitarbeiter von orangedental verwenden im Normalfall die mit byzz mitgelieferte Fernwartungssoftware TeamViewer und weichen nur in speziellen Fällen auf andere Software aus.
 
-## Benutzerkonten und Berechtigungen
+# Benutzerkonten und Berechtigungen
 
-### Rollen- und Rechtekonzept
+## Rollen- und Rechtekonzept
 Benutzerkonten sollten nach dem Prinzip der minimalen Rechte vergeben werden. Administrationsrechte sollten auf das notwendige Maß beschränkt sein. In byzz finden Sie im Reiter Praxisverwaltung der Einstellungen die entsprechenden Möglichkeiten zur Verwaltung.
 
-### Kennwortrichtlinien
+## Kennwortrichtlinien
 Kennwörter sollten stark sowie individuell sein und regelmäßig geändert werden. Passwörter für System- oder Datenbankkonten sollten nicht gemeinsam verwendet werden oder im Klartext hinterlegt sein. Eine detailierte Beschreibung zur Änderung des Datenbankpasswortes finden Sie am Ende dieses Dokumentes.
 
-## Datensicherung
+# Datensicherung
 
-### Regelmäßige Backups
+## Regelmäßige Backups
 Es sollten regelmäßige, automatisierte Backups der Datenbank erstellt werden. Die Sicherungen sollten auf einem separaten, geschützten System gespeichert und im Optimalfall auf Wiederherstellbarkeit geprüft werden. 
 
 Über den Konfigurator können Sie Datensicherungen aller relevanten Daten vornehmen. Falls Sie Sicherungen selber vornehmen wollen, gehören die folgenden Verzeichnisse in den Sicherungsprozess:
 
 | Verzeichnis | Inhalt |
 | - | - |
-| **C:\PostgresDB\18\Data** | Enthält die Datenbank Dateien von Postgres. Diese enthalten ihrerseits u.a. alle Patientendaten, Informationen zu allen Dokumenten (Bilder) und deren Zuordnungen, Informationen zu den Ansichten, etc...  |
+| **C:\PostgresDB\18\Data** | Enthält die Datenbank Dateien von Postgres. Diese enthalten ihrerseits u.a. alle Patientendaten, Informationen zu allen Dokumenten (Bilder) und deren Zuordnungen, Informationen zu den Ansichten, etc.  |
 | **C:\byzznxtData** | Dokumente und Bilder. Auch Thumbnails werden hier gespeichert (werden neu erzeugt, wenn nicht vorhanden). |
 
 # Datenbank

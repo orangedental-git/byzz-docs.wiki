@@ -8,9 +8,9 @@
 # Übersicht
 
 Der Installationsprozess gliedert sich grob folgendermaßen:
-* Vorbereitung (Sprachauswahl, Installationsart, Download und Installation benötigter Programmvoraussetzungen)
-* Einstellungen für die Installation
-* Installation der Software
+* Vorbereitung (Sprachauswahl, Installationsart, Download und Installation benötigter Programmvoraussetzungen).
+* Einstellungen für die Installation.
+* Installation der Software.
 
 Der Übergang zwischen den einzelnen Punkten findet hierbei fließend statt.
 

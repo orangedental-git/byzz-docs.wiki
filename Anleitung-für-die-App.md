@@ -15,7 +15,7 @@ Innerhalb Ihres Praxisnetzwerkes können Sie über jeden beliebigen Browser oder
 
 > Beispiel: http://\<servername\>:8100/app
 
-Sie können sich auch ohne die Angabe von /app mit dem Server verbinden und starten auf der Root-Page von byzz:
+Sie können sich auch ohne die Angabe von `/app` mit dem Server verbinden und starten auf der Root-Page von byzz:
 ![Screenshot der Root-Page von byzz.](./assets/images/root.jpg)
 Über den oberen Button starten Sie die App (und gelangen anschließend zum [Login](#login)) und über den unteren den Download der Desktop-Applikation.
 
