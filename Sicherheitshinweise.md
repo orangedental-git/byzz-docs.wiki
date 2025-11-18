@@ -1,7 +1,7 @@
 # Allgemein
 
 Grundsätzlich sollte byzz, wie jede andere Software auch, außschließlich im geschützten Praxisnetzwerk laufen. Weiterhin sollte die Serverinstallation von byzz auf dedizierten Servern laufen, auf die nur ausgewiesene Personen Zugriff haben.
-123
+
 ## System- und Netzwerkumgebung
 
 ### Aktualität der Systeme
