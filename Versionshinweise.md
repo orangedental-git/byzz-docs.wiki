@@ -147,8 +147,8 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 
 # 10.2.155 - November 2025
 *	In den Ez3D-i Einstellungen kann jetzt zusätzlich festgelegt werden, dass jedes Mal nachgefragt werden soll, ob die Segmentierung verwendet werden soll.
-*	Ein Fehler wurde behoben, durch den Anmerkungen an Notizen auf Bildern nicht kor-rekt gespeichert wurden.
-*	Die „Externe Bilder ausschließen“ Option beim Bildexport wird jetzt korrekt ange-wandt.
+*	Ein Fehler wurde behoben, durch den Anmerkungen an Notizen auf Bildern nicht korrekt gespeichert wurden.
+*	Die „Externe Bilder ausschließen“ Option beim Bildexport wird jetzt korrekt angewandt.
 *	Mehrere kleinere Fehler in der Konstanzprüfung wurden behoben.
 *	Das Abbrechen der Control Center Bearbeitung stellt die vorherigen Kacheln wieder korrekt her.
 *	Weitere kleinere Fehler wurden behoben.
