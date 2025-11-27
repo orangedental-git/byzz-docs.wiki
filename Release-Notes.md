@@ -14,7 +14,7 @@ Special changes have been made to some points:
 <!-- ignoreareastart -->
 # Major versions
 1. [11.1.0](#1110---march-2026)
-1. [10.2.155](#102155---november-2025)
+1. [10.2.156](#102156---november-2025)
 1. [10.2.153](#102153---april-2025)
 1. [10.2.149](#102149---july-2024)
 1. [10.2.146](#102146---october-2023)
@@ -143,6 +143,10 @@ Special changes have been made to some points:
 * Setup: Server installations can now also be carried out without specifying a database.
 * The search has been fundamentally revised. All search parameters are now saved and re-executed each time the view is accessed. Previous search views are removed as their search parameters are not available and the view would therefore be empty.
 * Other minor bugs have been fixed.
+
+# 10.2.156 - November 2025
+-	Fixed a bug that prevented segmentation from starting when there was no network connection.
+-	Fixed a bug that prevented certain model data from being saved.
 
 # 10.2.155 - November 2025
 -	In the Ez3D-i settings, you can now also specify whether you want to be asked each time whether segmentation should be used.
