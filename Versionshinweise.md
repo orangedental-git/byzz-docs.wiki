@@ -14,7 +14,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 <!-- ignoreareastart -->
 # Hauptversionen
 1. [11.1.0](#1110---märz-2026)
-1. [10.2.156](#102156---november-2025)
+1. [10.2.157](#102157---dezember-2025)
 1. [10.2.153](#102153---april-2025)
 1. [10.2.149](#102149---juli-2024)
 1. [10.2.146](#102146---oktober-2023)
@@ -143,6 +143,10 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * OBJ-Modelle, die nicht dem Standard entsprechen und Vertices mit Farbinformationen enthalten, werden jetzt korrekt dargestellt.
 * Setup: Server Installationen können jetzt auch ohne Angabe einer Datenbank vorgenommen werden.
 * Es wurde eine grundlegende Überarbeitung der Suche vorgenommen. Sämtliche Suchparameter werden jetzt gespeichert und bei jedem Betreten der Ansicht neu ausgeführt. Bisherige Such-Ansichten werden entfernt, da deren Suchparameter nicht vorliegen und die Ansicht daher leer wäre.
+* Weitere kleinere Fehler wurden behoben.
+
+# 10.2.157 - Dezember 2025
+* In den DVT-Einstellungen kann jetzt für den Segmentierungsdienst auch der Port ange-geben werden.
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.156 - November 2025

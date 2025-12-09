@@ -14,7 +14,7 @@ Special changes have been made to some points:
 <!-- ignoreareastart -->
 # Major versions
 1. [11.1.0](#1110---march-2026)
-1. [10.2.156](#102156---november-2025)
+1. [10.2.157](#102157---december-2025)
 1. [10.2.153](#102153---april-2025)
 1. [10.2.149](#102149---july-2024)
 1. [10.2.146](#102146---october-2023)
@@ -142,6 +142,10 @@ Special changes have been made to some points:
 * OBJ models that do not comply with the standard and contain vertices with color information are now displayed correctly.
 * Setup: Server installations can now also be carried out without specifying a database.
 * The search has been fundamentally revised. All search parameters are now saved and re-executed each time the view is accessed. Previous search views are removed as their search parameters are not available and the view would therefore be empty.
+* Other minor bugs have been fixed.
+
+# 10.2.157 - December 2025
+* In the CBCT settings, you can now also specify the port for the segmentation service.
 * Other minor bugs have been fixed.
 
 # 10.2.156 - November 2025
