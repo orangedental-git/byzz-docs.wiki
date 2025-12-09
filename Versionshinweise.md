@@ -146,7 +146,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.157 - Dezember 2025
-* In den DVT-Einstellungen kann jetzt für den Segmentierungsdienst auch der Port ange-geben werden.
+* In den DVT-Einstellungen kann jetzt für den Segmentierungsdienst auch der Port angegeben werden.
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.156 - November 2025
