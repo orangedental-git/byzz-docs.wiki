@@ -73,6 +73,5 @@ You can change the password for the database user at any time as described below
 ### Applying the new password in the Server Configurator
 * Start the byzz Server Configurator.
 * Switch to the Databases tab.
-* For all database connections that use the user byzz:\
-  Switch to edit mode using the pencil icon and enter the new password in the connection settings for the user database.
+* For all database connections that use the user byzz: Switch to edit mode using the pencil icon and enter the new password in the connection settings for the user database.
 * Restart the service.

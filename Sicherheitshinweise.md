@@ -73,6 +73,5 @@ Sie können jederzeit wie nachfolgend beschrieben das Passwort für den Datenban
 ### Anwenden des neuen Passwortes im Server Konfigurator
 * Starten Sie den byzz Server Konfigurator.
 * Wechseln Sie auf den Reiter Datenbanken.
-* Für alle Datenbankverbindungen, die den Benutzer byzz verwenden:\
-  Wechseln Sie über das Stiftsymbol in den Bearbeitungsmodus und geben Sie in den Verbindungseinstellungen für die Benutzerdatenbank das neue Passwort an.
+* Für alle Datenbankverbindungen, die den Benutzer byzz verwenden: Wechseln Sie über das Stiftsymbol in den Bearbeitungsmodus und geben Sie in den Verbindungseinstellungen für die Benutzerdatenbank das neue Passwort an.
 * Starten Sie den Service neu.
