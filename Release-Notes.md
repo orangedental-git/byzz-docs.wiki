@@ -45,7 +45,7 @@ Special changes have been made to some points:
 * X-ray control book
   + The list can now also be sorted by the practitioner.
   + The "Description" field can now be displayed optionally.
-  + A double right click can now be used to open the selected image.
+  + A double click can now be used to open the selected image.
   + Test patients (if explicitly marked as such) can now be hidden.
   + Deleted elements can be shown if desired.
 * Recording orders

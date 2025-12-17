@@ -45,7 +45,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Röntgenkontrollbuch
   + Die Liste kann jetzt auch nach dem Behandler sortiert werden.
   + Das Feld "Beschreibung" kann jetzt optional angezeigt werden.
-  + Über einen doppelten Rechtsklick kann jetzt das selektierte Bild geöffnet werden.
+  + Über einen Doppelklick kann jetzt das selektierte Bild geöffnet werden.
   + Testpatienten (sofern diese explizit als solche markiert sind) können jetzt ausgeblendet werden.
   + Gelöschte Elemente können auf Wunsch eingeblendet werden.
 * Aufnahmeaufträge
