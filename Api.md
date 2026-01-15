@@ -274,6 +274,10 @@ Reset any finding on selected teeth
 
 Opens the newest (default) or the oldest image of a view.
 
+If CmdDesc is empty the last recorded image is opened:
+* If a patient is open then it is the last image of this patient.
+* If no patient is opened then it is the last recorded image of the current practice.
+
 ### CmdDesc:
 
 ```json
@@ -282,6 +286,16 @@ Opens the newest (default) or the oldest image of a view.
    "Oldest": "false" // if omitted it's false
 }
 ```
+
+ImageType is one of the following values:
+
+* Cbct
+* Ceph
+* Document
+* Model
+* Opg
+* Xray
+* Video
 
 ## OpenPatient
 
@@ -313,7 +327,7 @@ Switches between fullscreen- and windowed-mode.
 
 ## Cancel
 
-Cancels an open dialog.
+Selects the cancel (Cancel or X) option of an open dialog.
 
 ## Negative
 
