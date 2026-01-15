@@ -505,19 +505,19 @@ Der Installationspfad (Standard: `C:\Program Files (x86)\byzz nxt`).
   + Die Taste `F11` wird jetzt ähnlich den meisten Browsern für den Wechsel zwischen Fenster und Vollbildansicht mit Entfernung der Titelleiste verwendet.
 * Weitere kleinere Fehler wurden behoben.
 
-# 10.2.104 - Mai 2020
+# 10.2.104
 * SIUCOM wird jetzt korrekt unterstützt.
 * Fehlerhafte .bmp Bitmapdateien führen nicht länger zu einem Fehler im Programm.
 * Ein Fehler der SLIDA Schnittstelle wurde behoben.
 * Ein Fehler der TWAIN Schnittstelle bezüglich Videoaufnahmen wurde behoben.
 * Weitere kleinere Fehler wurden behoben.
 
-# 10.2.103 - März 2020
+# 10.2.103
 * Die `VDDS_MMI.ini` wird wieder korrekt aktualisiert.
 * Befundübergaben mit Implantat und Krone werden jetzt korrekt übernommen.
 * Im Röntgenkontrollbuch kann jetzt die Patientennummer auf Wunsch angezeigt und gedruckt werden.
 
-# 10.2.102 - Januar 2020
+# 10.2.102
 * Das Schließen der Anwendung, während Serien bearbeitet werden, führt nicht mehr zu einem Absturz.
 * Die Überprüfung, ob eine Datenbank migriert werden kann, wird jetzt noch vor der Lizenzüberprüfung durchgeführt.
 * Ein Fehler wurde behoben, durch den der Brennvorgang nicht funktionierte, wenn noch kein anderweitiger Exportvorgang durchgeführt wurde.
