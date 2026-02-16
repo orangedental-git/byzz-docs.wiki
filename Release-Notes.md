@@ -114,9 +114,12 @@ Special changes have been made to some points:
 * Migration
   + The duration of the migration could differ between the log output and the result display - this has been fixed.
   + After successful migration, the .mdb file is renamed.
-* New program: `byzz Merge Migrator`
-  + The Merge Migrator has been added and enables the merging of databases into a target database.
-  + In addition, the options for DICOMDIR and PACS migrations have been moved here from the byzz Migrator.
+* New programs
+  + `byzz Merge Migrator`
+    * The Merge Migrator has been added and allows databases to be merged into a target database.
+    * In addition, the DICOMDIR and PACS migration options from the byzz Migrator have been moved here.
+  + `byzz Database System Migrator`
+    * The Database System Migrator has been added and allows you to transfer Postgres databases from an older version to a new version.
 * The following languages have been added:
   + Danish
   + Italian
@@ -130,8 +133,8 @@ Special changes have been made to some points:
   + The deletion of an entry must now be confirmed.
 * `dentaleyepad`
   + The [dentaleyepad](http://www.dentaleyepad.de/en) from doctorseyes now communicates directly with the server service and no longer requires any additional software.
-  + This makes the import procedure obsolete, which is why the dentaleyepad import has been removed.
-  + An export directory can now be specified to which images that are not assigned to a patient can be uploaded. The dentaleyepad can thus be used as an additional recording source and byzz as the recipient software. The directory is located by default under “\<byzznxtData\>\Upload”.
+  + Images that are not assigned to any patient can now be uploaded. The directory for this is located under “\<byzznxtData\>\Upload” by default. dentaleyepad and other sources can thus be used as additional image sources and byzz as the recipient software. To enable the import of these unassigned images, the import function has been made available for this directory via `Import (Uploads)`.
+  + This renders the previous import procedure obsolete, which is why the specialized dentaleyepad import has been removed.
 * Keywords can now also be adjusted from the image parameters (Open keywords - button at the bottom of the window).
 * The mouse-over tooltip now also contains the resolution for camera images.
 * The list of visits in the search view can now be filtered.
@@ -149,16 +152,16 @@ Special changes have been made to some points:
 * Other minor bugs have been fixed.
 
 # 10.2.156 - November 2025
--	Fixed a bug that prevented segmentation from starting when there was no network connection.
--	Fixed a bug that prevented certain model data from being saved.
+*	Fixed a bug that prevented segmentation from starting when there was no network connection.
+*	Fixed a bug that prevented certain model data from being saved.
 
 # 10.2.155 - November 2025
--	In the Ez3D-i settings, you can now also specify whether you want to be asked each time whether segmentation should be used.
--	A bug has been fixed that prevented annotations on notes on images from being saved correctly.
--	The “Exclude external images” option for image export is now applied correctly.
--	Several minor bugs in the consistency check have been fixed.
--	Canceling Control Center editing now correctly restores the previous tiles.
--	Other minor bugs have been fixed.
+*	In the Ez3D-i settings, you can now also specify whether you want to be asked each time whether segmentation should be used.
+*	A bug has been fixed that prevented annotations on notes on images from being saved correctly.
+*	The “Exclude external images” option for image export is now applied correctly.
+*	Several minor bugs in the consistency check have been fixed.
+*	Canceling Control Center editing now correctly restores the previous tiles.
+*	Other minor bugs have been fixed.
 
 # 10.2.154 - November 2025
 *	Segmentation can now be used for Ez3D-i.

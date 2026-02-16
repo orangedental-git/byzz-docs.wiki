@@ -76,7 +76,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
   + Zoom-Einstellungen wurden entfernt. Die Einstellung des Highlight-Tools befindet sich jetzt am Tool wenn dieses in der Werkzeugleiste sichtbar ist.
   + Anordnungs-Einstellungen wurden entfernt. Diese befinden sich jetzt in der Statusleiste des Hauptfensters.
   + pa-on: Statt der Standardansicht (PA-Befund) kann hier festgelegt werden, dass bei einer Befundübergabe immer die 01-Ansicht angezeigt werden soll.
-* Folgende Ansichten und Dialoge wurden überarbeitet
+* Überarbeitung der folgende Ansichten und Dialoge
   + Dokumente
   + Serien
   + Suche
@@ -114,9 +114,12 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Migration
   + Die Dauer der Migration konnte sich zwischen der Log-Ausgabe und der Ergebnis-Darstellung unterscheiden - dies wurde behoben.
   + Nach erfolgreicher Migration wird die .mdb Datei umbenannt.
-* Neues Programm: `byzz Merge Migrator`
-  + Der Merge Migrator wurde hinzugefügt und ermöglicht das Zusammenführen (Mergen) von Datenbanken in eine Zieldatenbank.
-  + Außerdem wurden die Möglichkeiten der DICOMDIR- und PACS-Migrationen aus dem byzz Migrator hierhin verschoben.
+* Neue Programme
+  + `byzz Merge Migrator`
+    * Der Merge Migrator wurde hinzugefügt und ermöglicht das Zusammenführen (Mergen) von Datenbanken in eine Zieldatenbank.
+    * Außerdem wurden die Möglichkeiten der DICOMDIR- und PACS-Migrationen aus dem byzz Migrator hierhin verschoben.
+  + `byzz Datenbank System Migrator`
+    * Der Datenbank System Migrator wurde hinzugefügt und ermöglicht das Überführen von Postgres Datenbanken einer älteren in eine neue Version.
 * Es wurden folgende Sprachen hinzugefügt:
   + Dänisch
   + Italienisch
@@ -130,8 +133,8 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
   + Das Löschen eines Eintrages muss jetzt bestätigt werden.
 * `dentaleyepad`
   + Das [dentaleyepad](http://www.dentaleyepad.de) der Firma doctorseyes kommuniziert jetzt direkt mit dem Server Service und benötigt keine weitere Software mehr.
-  + Das Import-Prozedere wird hierdurch hinfällig, weswegen der dentaleyepad Import entfernt wurde.
-  + Es kann jetzt ein Exportverzeichnis angegeben werden, in das Bilder hochgeladen werden können, die keinem Patienten zugewiesen sind. Das dentaleyepad kann somit als zusätzliche Aufnahmequelle und byzz als Empfänger-Software genutzt werden. Das Verzeichnis liegt standardmäßig unter "\<byzznxtData\>\Upload".
+  + Es können jetzt Bilder hochgeladen werden, die keinem Patienten zugewiesen sind. Das Verzeichnis hierzu liegt standardmäßig unter "\<byzznxtData\>\Upload". Das dentaleyepad als auch andere Quellen können somit als zusätzliche Aufnahmequelle und byzz als Empfänger-Software genutzt werden. Um den Import dieser nicht zugeordneten Bilder zu ermöglichen, wurde die Importfunktion für dieses Verzeichnis über „Import (Uploads) bereitgestellt.
+  + Das bisherige Import-Prozedere wird hierdurch hinfällig, weswegen der spezialisierte dentaleyepad Import entfernt wurde.
 * In den VDDS-Optionen kann jetzt angegeben werden, unter welchem Softwarenamen über VDDS importiert werden soll.
 * Stichwörter können jetzt auch aus den Bildparametern heraus angepasst werden (Stichwörter öffnen - Button an der Unterseite des Fensters).
 * Der Mouse-Over-Tooltip enthält jetzt bei Kamerabildern auch die Auflösung.
@@ -150,8 +153,8 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Weitere kleinere Fehler wurden behoben.
 
 # 10.2.156 - November 2025
--	Ein Fehler wurde behoben, durch den die Segmentierung nicht gestartet werden konnte, wenn keine Netzwerkverbindung vorlag.
--	Ein Fehler wurde behoben, durch den bestimmte Modelldaten nicht gesichert wurden.
+*	Ein Fehler wurde behoben, durch den die Segmentierung nicht gestartet werden konnte, wenn keine Netzwerkverbindung vorlag.
+*	Ein Fehler wurde behoben, durch den bestimmte Modelldaten nicht gesichert wurden.
 
 # 10.2.155 - November 2025
 *	In den Ez3D-i Einstellungen kann jetzt zusätzlich festgelegt werden, dass jedes Mal nachgefragt werden soll, ob die Segmentierung verwendet werden soll.
