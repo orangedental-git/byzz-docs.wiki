@@ -114,6 +114,7 @@ Special changes have been made to some points:
 * Migration
   + The duration of the migration could differ between the log output and the result display - this has been fixed.
   + After successful migration, the .mdb file is renamed.
+  + The migration log is now output as a PDF file.
 * New programs
   + `byzz Merge Migrator`
     * The Merge Migrator has been added and allows databases to be merged into a target database.

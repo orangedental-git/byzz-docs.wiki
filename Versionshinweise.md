@@ -114,6 +114,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Migration
   + Die Dauer der Migration konnte sich zwischen der Log-Ausgabe und der Ergebnis-Darstellung unterscheiden - dies wurde behoben.
   + Nach erfolgreicher Migration wird die .mdb Datei umbenannt.
+  + Das Migrations-Log wird jetzt als PDF-Datei ausgegeben.
 * Neue Programme
   + `byzz Merge Migrator`
     * Der Merge Migrator wurde hinzugefügt und ermöglicht das Zusammenführen (Mergen) von Datenbanken in eine Zieldatenbank.
