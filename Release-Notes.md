@@ -64,6 +64,10 @@ Special changes have been made to some points:
     * Last selected partner
     * No preselection
   + You can now specify/change the target person's email for sending emails. In this case, you will be asked whether this should be saved.
+  + Anonymization has been expanded in the export dialog. Previously, only patient data was anonymized upon request. A drop-down menu now allows you to choose between the following three options:
+    * \- (none)
+    * Patient data (practice and practitioner information are retained)
+    * Complete (practice and practitioner information are also removed)
   + In the Export dialog, the Export directories setting has been extended to include.
     * First and last name of the patient.
     * Last and first name of the patient.

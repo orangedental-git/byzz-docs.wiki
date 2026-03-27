@@ -64,6 +64,10 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
     * Zuletzt ausgewählter Partner 
     * Keine Vorauswahl
   + Für den E-Mail Versand kann jetzt für die Email der Zielperson angegeben/geändert werden. In diesem Fall erfolgt eine Abfrage, ob diese gespeichert werden soll.
+  + Im Exportdialog wurde die Anonymisierung erweitert. Bisher wurden auf Wunsch nur die Patientendaten anonymisiert. Über eine Auswahl-Box kann jetzt zwischen folgenden drei Möglichkeiten gewählt werden:
+    * \- (keine)
+    * Patientendaten (Praxis- und Behandler bleiben erhalten)
+    * Vollständig (Praxis- und Behandler werden ebenfalls entfernt)
   + Im Exportdialog wurde die Einstellung Exportverzeichnisse erweitert um
     * Vor- und Nachname des Patienten.
     * Nach- und Vorname des Patienten.
