@@ -128,7 +128,9 @@ Special changes have been made to some points:
 * The following languages have been added:
   + Danish
   + Italian
+  + Portuguese
   + Russian
+  + Spanish
 * `byzz Constancy`
   + Some graphical and functional adjustments have been made.
   + Operating instructions have been added and can be accessed via Menu -> Help.

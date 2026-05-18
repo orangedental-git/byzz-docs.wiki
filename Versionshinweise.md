@@ -128,7 +128,9 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Es wurden folgende Sprachen hinzugefügt:
   + Dänisch
   + Italienisch
+  + Portugiesisch
   + Russisch
+  + Spanisch
 * `byzz Constancy`
   + Es wurden einige graphische und funktionale Anpassungen vorgenommen.
   + Bedienungsanleitungen wurden hinzugefügt und sind über Menü -> Hilfe aufrufbar.

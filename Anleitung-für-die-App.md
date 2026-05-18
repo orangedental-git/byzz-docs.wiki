@@ -41,11 +41,11 @@ Benutzer, die nicht zu den Administratoren gehören, können außerdem als Stand
 
 # Patienten
 
-Nach dem erfolgreichen Login erscheint die Hauptansicht und die Patientenliste öffnet sich auf der linken Seite automatisch<sup>1</sup> oder wenn Sie auf den orangenen, vertikalen Balken auf der linken Seite klicken/tippen.
+Nach dem erfolgreichen Login erscheint die Hauptansicht und die Patientenliste öffnet sich auf der linken Seite automatisch<sup>1</sup> oder wenn Sie auf "Patienten" in der linken oberen Ecke klicken/tippen.
 
-Öffnen Sie einen Patienten, indem Sie diesen in der Liste auswählen. Hierdurch wird die Patientenliste automatisch geschlossen. Geöffnete Patienten werden beim Öffnen der Patientenliste orange hinterlegt. Durch erneute Auswahl des bereits geöffneten Patienten wird dieser geschlossen.
+Öffnen Sie einen Patienten, indem Sie diesen in der Liste auswählen. Hierdurch wird die Patientenliste automatisch geschlossen<sup>1</sup>. Geöffnete Patienten werden beim Öffnen in der Patientenliste orange hinterlegt. Durch Klick/Tippen auf den Patientennamen wird dieser wieder geschlossen.
 
-Im Suche-Feld oberhalb der Liste können Sie die Liste hinsichtlich des Nachnamens filtern und so unnötig lange Scrollvorgänge reduzieren.
+Im Suche-Feld oberhalb der Liste können Sie die Liste hinsichtlich der Nummer, des Nach- oder Vornamens filtern (in dieser Reihenfolge) und so unnötig lange Scrollvorgänge reduzieren.
 
 *<sup>1</sup> Dieses Verhalten kann in den Einstellungen geändert werden*.
 
