@@ -12,4 +12,5 @@
     * [System Requirements](System-Requirements)
     * [Security Information](Security-Information)
     * [Installation Manual](Installation-Manual)
+  * [Webinare](Webinare)
   <!-- * [byzz-Wiki-fr](byzz-Wiki-fr) -->
