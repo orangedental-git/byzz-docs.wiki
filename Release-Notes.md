@@ -8,6 +8,7 @@ Not all of the versions listed here have been released. In addition to the major
 ## from 10.x.x to 11.x.x:
 Special changes have been made to some points:
 * The storage type of the default login has been revised - you must therefore set it again.
+* The method for saving the positions of the image windows has been revised - you must therefore set it again.
 * The storage type of the list of recent patients has been revised - the quick selection will therefore be empty.
 * The search has been fundamentally revised - all search nodes have therefore been removed.
 

@@ -8,6 +8,7 @@ Nicht alle der hier aufgelisteten Versionen wurden veröffentlicht. Neben den Ha
 ## von 10.x.x auf 11.x.x:
 Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Die Speicherart des Standard-Logins wurde überarbeitet - sie müssen diesen daher erneut setzen.
+* Die Speicherart der Positionen der Bildfenster wurde überarbeitet - sie müssen diese daher erneut setzen.
 * Die Speicherart der Liste der letzten Patienten wurde überarbeitet - die Schnellauswahl wird daher geleert sein.
 * Die Suche wurde grundlegend überarbeitet - sämtliche Sucheknoten wurden daher entfernt.
 
