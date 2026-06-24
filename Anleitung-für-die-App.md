@@ -92,7 +92,7 @@ Hier können Sie aus einer Liste von Darstellungsmöglichkeiten der Oberflächen
 
 ### Konto
 
-Zeig den angemeldeten Benutzer und dessen Praxis an. Mit einem Tipp/Klick auf Abmelden wird der aktuelle Benutzer abgemeldet und die App springt wieder in den Login-Screen.
+Zeigt den angemeldeten Benutzer und dessen Praxis an. Mit einem Tipp/Klick auf Abmelden wird der aktuelle Benutzer abgemeldet und die App springt wieder in den Login-Screen.
 
 ### Informationen
 
@@ -100,13 +100,15 @@ Hier werden die Versionen der App, des byzz Servers und die derzeitige URL zum b
 
 ### Hersteller
 
-Hier wird der Firmenname angezeigt und ein Direktlink angeboten, der zur Webpräsenmz der orangedental GmbH im Standardbrowser führt.
+Hier wird der Firmenname angezeigt und ein Direktlink angeboten, der zur Webpräsenz der orangedental GmbH im Standardbrowser führt.
 
 ## Bildinformationen
 
 Mit Klick/Tipp auf das `i` in der rechten oberen Ecke eines jeden Vorschaubildes öffnet sich auf der rechten Seite eine scrollbare Leiste, die die wichtigsten Informationen zum Bild und des Patienten (ganz unten) anzeigt.
 
 Mit Klick/Tipp auf das `X` rechts oben oder in einen beliebigen Bereich außerhalb der Leiste wird diese wieder geschlossen.
+
+Mit Klick/Tipp auf einen die Pfeile links/rechts (nur sichtbar, wenn mehr als ein Bild in der aktuellen Kategorie vorhanden ist) können Sie zum vorherigen/nächsten Bild navigieren.
 
 # Bildansicht
 
