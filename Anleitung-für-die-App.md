@@ -51,9 +51,9 @@ Im Suche-Feld oberhalb der Liste können Sie die Liste hinsichtlich der Nummer, 
 
 # Hauptansicht
 
-In der obersten Leiste der Hauptansicht wird mittig der Praxisname und rechts der eingeloggte Benutzer angezeigt. Mit Klick/Tipp auf den Benutzer können Sie außerdem die [Einstellungen](#einstellungen) anpassen. Ein Klick/Tipp auf das Logo links oben öffnet die [orangedental Webseite](https://orangedental.de) über den Standardbrowser.
+In der obersten Leiste der Hauptansicht wird rechts der Praxisname angezeigt. Mit Klick/Tipp auf diesen können Sie außerdem die [Einstellungen](#einstellungen) anpassen. Ein Klick/Tipp auf das Logo links oben öffnet die [orangedental Webseite](https://orangedental.de) über den Standardbrowser.
 
-Sobald ein Patient geöffnet wurde, wird unterhalb der obersten Leiste links der Name des Patienten, sowie auf der rechten Seite sein Geburtsdatum angezeigt. Den größten Teil der Hauptansicht nehmen alle die zu diesem Patienten verfügbaren Bilder und Dokumente ein, die jeweils als Vorschaubild (Thumbnail) angezeigt werden, wobei die neuesten Dokumente immer an oberster Stelle stehen. Sie können über die verschiedenen Reiter die dargestellten Bilder entsprechend ihrem Bildtyp (Kategorie) einschränken.
+Sobald ein Patient geöffnet wurde, wird in der obersten Leiste links der Name des Patienten und sein Geburtsdatum angezeigt. Den größten Teil der Hauptansicht nehmen alle die zu diesem Patienten verfügbaren Bilder und Dokumente ein, die jeweils als Vorschaubild (Thumbnail) angezeigt werden, wobei die neuesten Dokumente immer an oberster Stelle stehen. Sie können über die verschiedenen Reiter die dargestellten Bilder entsprechend ihrem Bildtyp (Kategorie) einschränken.
 
 Mit Klick/Tipp auf ein Bild gelangen Sie in die [Bildansicht](#bildansicht), die das ausgewählte Bild in einer Vollansicht darstellt.
 
@@ -61,12 +61,46 @@ Mit Klick/Tipp auf ein Bild gelangen Sie in die [Bildansicht](#bildansicht), die
 
 Folgende Einstellungen und Aktionen können ausgeführt werden:
 
-* `Patientenliste nach Auswahl des Patienten schließen` sorgt dafür, dass die Patientenliste sofort geschlossen wird, sobald ein Patient ausgewählt wurde.
+### Allgemein
+
+* `Patientenliste nach Auswahl des Patienten schließen` sorgt dafür, dass die Patientenliste sofort 
+geschlossen wird, sobald ein Patient ausgewählt wurde.
+* `Patientenliste nach Schließen des Patienten öffnen` sorgt dafür, dass die Patientenliste sofort geöffnet wird, sobald ein Patient geschlossen wurde.
 * `Datum auf Thumbnails anzeigen` stellt auf jedem Vorschaubild unten links das Erstelldatum des Bildes dar.
 * `Navigationselemente sofort beim Öffnen des Bildes anzeigen` zeigt alle Oberflächenelemente beim Betreten der [Bildansicht](#bildansicht).
+* `Suchfeld im Login einblenden` zeigt das Suchfeld für Benutzernamen im Login-Dialog.
 * `Konstanzpatienten anzeigen` ist standardmäßig deaktiviert und sortiert Konstanzpatienten aus der Patientenliste aus.
 * Über eine Flaggenauswahl werden Texte der App entsprechend der zugehörigen Sprache dargestellt.
 * `Abmelden` loggt den aktuellen Benutzer aus und springt zurück zum [Login](#login).
+
+### Erscheinungsbild
+
+Hier können Sie aus einer Liste von Darstellungsmöglichkeiten der Oberflächen auswählen.
+
+### Sprache
+
+Über ein Flaggensymbol können Sie die Sprache der Texte auswählen. Derzeit verfügbar sind:
+
+* Dänisch
+* Deutsch
+* Englisch
+* Französisch
+* Italienisch
+* Portugiesisch
+* Russisch
+* Spanisch
+
+### Konto
+
+Zeig den angemeldeten Benutzer und dessen Praxis an. Mit einem Tipp/Klick auf Abmelden wird der aktuelle Benutzer abgemeldet und die App springt wieder in den Login-Screen.
+
+### Informationen
+
+Hier werden die Versionen der App, des byzz Servers und die derzeitige URL zum byzz Server angezeigt.
+
+### Hersteller
+
+Hier wird der Firmenname angezeigt und ein Direktlink angeboten, der zur Webpräsenmz der orangedental GmbH im Standardbrowser führt.
 
 ## Bildinformationen
 
