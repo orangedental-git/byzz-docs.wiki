@@ -28,7 +28,7 @@ Special changes have been made to some points:
 <!-- ignoreareaend -->
 
 # 11.1.0 - July 2026
-`Change of client-server communication` `Change of the search process` `Merge Databases`
+`Change of client-server communication` `Change of the search process` `Merge Databases` `CBCT Viewer`
 * A fundamental revision of the communication between clients and server has been made. This is now done via http.
 * `Server Configurator`
   + Licensing can now also be done here.
@@ -43,6 +43,9 @@ Special changes have been made to some points:
   + A new tool has been added: Export. This allows the displayed image to be exported immediately.
   + A new tool has been added: Line. This allows a simple line to be drawn. Furthermore, this can be aligned in 90° steps during creation by holding the Shift key.
   + A new tool has been added: Print to PDF. This selects the default PDF printer in the printer settings.
+* CBCT Viewer
+  + A new, configurable view for displaying CBCTs has been added.
+  + New installations use this viewer as the default viewer.
 * X-ray control book
   + The list can now also be sorted by the practitioner.
   + The "Description" field can now be displayed optionally.

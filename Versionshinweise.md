@@ -28,7 +28,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 <!-- ignoreareaend -->
 
 # 11.1.0 - Juli 2026
-`Änderung der Client-Server-Kommunikation` `Änderung des Suchprozesses` `Mergen von Datenbanken`
+`Änderung der Client-Server-Kommunikation` `Änderung des Suchprozesses` `Mergen von Datenbanken` `DVT-Viewer`
 * Es wurde eine grundlegende Überarbeitung der Kommunikation zwischen Clients und Server vorgenommen. Diese erfolgt jetzt über http.
 * `Server Konfigurator`
   + Lizenzierungen können jetzt auch hier vorgenommen werden.
@@ -43,6 +43,8 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
   + Ein neues Werkzeug wurde hinzugefügt: Export. Hierdurch kann das dargestellte Bild sofort exportiert werden.
   + Ein neues Werkzeug wurde hinzugefügt: Linie. Hierdurch kann eine einfache Linie gezeichnet werden. Weiterhin kann diese während der Erstellung durch Halten der Umschalten-Taste in 90° Schritten ausgerichtet werden.
   + Ein neues Werkzeug wurde hinzugefügt: Drucken in PDF. Hierdurch wird in den Druckereinstellungen der Standard-PDF-Drucker ausgewählt.
+* DVT-Viewer
+  + Es wurde eine neue konfigurierbare Ansicht zur Anzeige von DVTs bereitgestellt.
 * Röntgenkontrollbuch
   + Die Liste kann jetzt auch nach dem Behandler sortiert werden.
   + Das Feld "Beschreibung" kann jetzt optional angezeigt werden.
