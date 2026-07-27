@@ -44,7 +44,8 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
   + Ein neues Werkzeug wurde hinzugefügt: Linie. Hierdurch kann eine einfache Linie gezeichnet werden. Weiterhin kann diese während der Erstellung durch Halten der Umschalten-Taste in 90° Schritten ausgerichtet werden.
   + Ein neues Werkzeug wurde hinzugefügt: Drucken in PDF. Hierdurch wird in den Druckereinstellungen der Standard-PDF-Drucker ausgewählt.
 * DVT-Viewer
-  + Es wurde eine neue konfigurierbare Ansicht zur Anzeige von DVTs bereitgestellt.
+  + Es wurde eine neue konfigurierbare Ansicht zur Anzeige von DVTs hinzugefügt.
+  + Neuinstallationen nutzen diesen Viewer als Standardanzeige.
 * Röntgenkontrollbuch
   + Die Liste kann jetzt auch nach dem Behandler sortiert werden.
   + Das Feld "Beschreibung" kann jetzt optional angezeigt werden.
