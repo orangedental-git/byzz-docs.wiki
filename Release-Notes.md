@@ -46,6 +46,7 @@ Special changes have been made to some points:
 * CBCT Viewer
   + A new, configurable view for displaying CBCTs has been added.
   + New installations use this viewer as the default viewer.
+  + Individual CBCT files can now also be exported using this viewer.
 * X-ray control book
   + The list can now also be sorted by the practitioner.
   + The "Description" field can now be displayed optionally.

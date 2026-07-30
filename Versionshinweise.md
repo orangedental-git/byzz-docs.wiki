@@ -46,6 +46,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * DVT-Viewer
   + Es wurde eine neue konfigurierbare Ansicht zur Anzeige von DVTs hinzugefügt.
   + Neuinstallationen nutzen diesen Viewer als Standardanzeige.
+  + Einzelne DVTs können mit diesem Viewer jetzt auch exportiert werden.
 * Röntgenkontrollbuch
   + Die Liste kann jetzt auch nach dem Behandler sortiert werden.
   + Das Feld "Beschreibung" kann jetzt optional angezeigt werden.
