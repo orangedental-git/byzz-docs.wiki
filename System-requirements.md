@@ -27,21 +27,23 @@ VERSION 11
 ## Minimum requirements
 * 8 GB of RAM
 * Dual Core CPU
-* `DirectX 11.1` graphics card with `2 GB`
+* Graphics card with `2 GB` VRAM
   * **AMD:** [Radeon R300 series](https://en.wikipedia.org/wiki/Radeon_300_series) or higher
   * **NVIDIA:** [GeForce 900 series](https://en.wikipedia.org/wiki/GeForce_900_series) or higher
   * **Intel:** [Skylake microarchitecture](https://en.wikipedia.org/wiki/Skylake_(microarchitecture)) or higher
 * Screen resolution: 1280x1024
 * Client installation: 2 GB free hard disk space
 * Client-Server installation: 500 GB of free disk space (depends on the size of the software package purchased, the number of patients, and the type of data). If the patient data is outsourced to another storage system (e.g. [NAS](https://en.wikipedia.org/wiki/Network-attached_storage)), the server requires a minimum of 4 GB of free disk space.
+* Sufficient storage space to store patient data for the next few years.
+
+> **Note:** The minimum requirements only allow for basic use of the software. A high-performance graphics card is required, particularly for displaying 3D content. Integrated graphics solutions (onboard graphics) are generally not sufficient for this purpose.
 
 ## Recommended equipment
 * 16 GB RAM or more
 * Quad Core CPU or better
-* `DirectX 11.2` graphics card with 4 GB or more
+* Graphics card with 4 GB VRAM or more
 * Screen resolution: 1920x1080 (Full-HD) or more
 * SSD hard disk
-* Sufficient storage space to store patient data for the next few years
 
 <!-- ignoreareastart -->
 # System requirements for older versions

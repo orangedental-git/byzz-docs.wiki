@@ -1,6 +1,6 @@
 <!-- ignoreareastart -->
 # Inhaltsverzeichnis
-1. [Systemanforderungen ab Version 11.0.0](#systemanforderungen-ab-version-1100)
+1. [Systemanforderungen ab Version 11](#systemanforderungen-ab-version-11)
 1. [Systemanforderungen ältere Versionen](#systemanforderungen-für-ältere-versionen) <!-- -->
 1. [Allgemeine Anforderungen und Hinweise](#allgemeine-anforderungen-und-hinweise)
 1. [Anforderungen Terminalserver](#anforderungen-terminalserver)
@@ -13,7 +13,7 @@
 VERSION 11
 ===============================================================================
 -->
-# Systemanforderungen ab Version 11.0.0
+# Systemanforderungen ab Version 11
 
 ## Betriebssystem
 * Desktop-Betriebssystem: [Windows 10](https://de.wikipedia.org/wiki/Microsoft_Windows_10) (nur 64 Bit), [11](https://de.wikipedia.org/wiki/Microsoft_Windows_11)
@@ -27,21 +27,23 @@ VERSION 11
 ## Minimalanforderungen
 * 8 GB Arbeitsspeicher
 * Dual Core CPU
-* `DirectX 11.1` Grafikkarte mit `2 GB`
+* Grafikkarte mit `2 GB` Grafikspeicher
   * **AMD:** [Radeon R300 Serie](https://de.wikipedia.org/wiki/AMD-Radeon-R300-Serie) oder höher
   * **NVIDIA:** [GeForce 900 Serie](https://de.wikipedia.org/wiki/Nvidia-GeForce-900-Serie) oder höher
   * **Intel:** [Skylake Mikroarchitektur](https://de.wikipedia.org/wiki/Intel-Skylake-Mikroarchitektur) oder höher (siehe auch [Intel-Core-i-Serie](https://de.wikipedia.org/wiki/Intel-Core-i-Serie))
 * Bildschirmauflösung: 1280x1024
 * Client-Installation: 2 GB freier Speicherplatz auf der Festplatte
 * Client-Server-Installation: 500 GB freier Speicherplatz auf der Festplatte (hängt von dem Umfang des erworbenen Softwarepakets, der Anzahl der Patienten und der Art der Daten ab). Werden die Patienten-Daten auf einem anderen Speichersystem (z.B. [NAS](https://de.wikipedia.org/wiki/Network_Attached_Storage)) ausgelagert, benötigt der Server ein Minimum von 4 GB freien Speicherplatz auf der Festplatte.
+* Ausreichend Speicherplatz, um Patientendaten für die nächsten Jahre ablegen zu können.
+
+> **Hinweis:** Die Minimalanforderungen ermöglichen lediglich grundlegende Arbeiten mit der Software. Insbesondere für die Darstellung von 3D-Inhalten ist eine leistungsstarke Grafikarte erforderlich. Integrierte Grafiklösungen (Onboard-Grafik) sind hierfür in der Regel nicht ausreichend.
 
 ## Empfohlene Ausstattung
 * 16 GB Arbeitsspeicher oder mehr
 * Quad Core CPU oder besser
-* `DirectX 11.2` Grafikkarte mit 4 GB oder mehr
+* Grafikkarte mit 4 GB Grafikspeicher oder mehr
 * Bildschirmauflösung: 1920x1080 (Full-HD) oder mehr
 * SSD Festplatte
-* Ausreichend Speicherplatz, um Patientendaten für die nächsten Jahre ablegen zu können
 
 <!-- ignoreareastart -->
 # Systemanforderungen für ältere Versionen
