@@ -41,7 +41,7 @@ VERSION 11
 ## Empfohlene Ausstattung
 * 16 GB Arbeitsspeicher oder mehr
 * Quad Core CPU oder besser
-* Grafikkarte mit 4 GB Grafikspeicher oder mehr
+* Grafikkarte mit `4 GB` Grafikspeicher oder mehr
 * Bildschirmauflösung: 1920x1080 (Full-HD) oder mehr
 * SSD Festplatte
 

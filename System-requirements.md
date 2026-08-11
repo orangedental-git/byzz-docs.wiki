@@ -41,7 +41,7 @@ VERSION 11
 ## Recommended equipment
 * 16 GB RAM or more
 * Quad Core CPU or better
-* Graphics card with 4 GB VRAM or more
+* Graphics card with `4 GB` VRAM or more
 * Screen resolution: 1920x1080 (Full-HD) or more
 * SSD hard disk
 
