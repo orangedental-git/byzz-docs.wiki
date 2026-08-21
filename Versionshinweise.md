@@ -14,7 +14,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 
 <!-- ignoreareastart -->
 # Hauptversionen
-1. [11.1.2](#1112---september-2026)
+1. [11.1.3](#1113---september-2026)
 1. [10.2.157](#102157---januar-2026)
 1. [10.2.153](#102153---april-2025)
 1. [10.2.149](#102149---juli-2024)
@@ -27,7 +27,14 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 1. [10.2.41](#10241---dezember-2016)
 <!-- ignoreareaend -->
 
-# 11.1.2 - September 2026
+# 11.1.3 - September 2026
+* Ein Fehler in byzz Constancy bezüglich der Abnahme wurde behoben.
+* Zwei Fehler bezüglich der Migration von Annotationen wurden behoben.
+* Ein Fehler wurde behoben, durch den die Größenanzeige für Insight-Aufnahmen im Exportdialog beim Umschalten der Option "Alle Schichten" nicht korrekt berechnet wurde.
+* Im DVT-Model Export wird der Eintrag jetzt selektiert, wenn "Face Scan" gesetzt wird.
+* Weitere kleinere Fehler wurden behoben.
+
+# 11.1.2 - August 2026
 `Änderung der Client-Server-Kommunikation` `Änderung des Suchprozesses` `Mergen von Datenbanken` `DVT-Viewer`
 * Es wurde eine grundlegende Überarbeitung der Kommunikation zwischen Clients und Server vorgenommen. Diese erfolgt jetzt über http.
 * `Server Konfigurator`

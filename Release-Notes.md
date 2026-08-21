@@ -14,7 +14,7 @@ Special changes have been made to some points:
 
 <!-- ignoreareastart -->
 # Major versions
-1. [11.1.2](#1112---september-2026)
+1. [11.1.3](#1113---september-2026)
 1. [10.2.157](#102157---january-2026)
 1. [10.2.153](#102153---april-2025)
 1. [10.2.149](#102149---july-2024)
@@ -27,7 +27,14 @@ Special changes have been made to some points:
 1. [10.2.41](#10241---december-2016)
 <!-- ignoreareaend -->
 
-# 11.1.2 - September 2026
+# 11.1.3 - September 2026
+* A bug in byzz Constancy related to acceptance has been fixed.
+* Two bugs related to the migration of annotations have been fixed.
+* A bug has been fixed that caused the size display for Insight images in the export dialog to be calculated incorrectly when the “All Layers” option was toggled.
+* In the DVT Model Export, the entry is now selected when “Face Scan” is enabled.
+* Other minor bugs have been fixed.
+
+# 11.1.2 - August 2026
 `Change of client-server communication` `Change of the search process` `Merge Databases` `CBCT Viewer`
 * A fundamental revision of the communication between clients and server has been made. This is now done via http.
 * `Server Configurator`
