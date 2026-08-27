@@ -14,7 +14,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 
 <!-- ignoreareastart -->
 # Hauptversionen
-1. [11.1.4](#1114---august-2026)
+1. [11.1.5](#1115---august-2026)
 1. [10.2.157](#102157---januar-2026)
 1. [10.2.153](#102153---april-2025)
 1. [10.2.149](#102149---juli-2024)
@@ -27,7 +27,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 1. [10.2.41](#10241---dezember-2016)
 <!-- ignoreareaend -->
 
-# 11.1.4 - August 2026
+# 11.1.5 - August 2026
 `Änderung der Client-Server-Kommunikation` `Änderung des Suchprozesses` `Mergen von Datenbanken` `DVT-Viewer`
 * Es wurde eine grundlegende Überarbeitung der Kommunikation zwischen Clients und Server vorgenommen. Diese erfolgt jetzt über http.
 * `Server Konfigurator`
