@@ -4,6 +4,11 @@ Alle bisher durchgeführten Webinare mit Direktlinks zu Präsentation, Video und
 
 # Inhalt
 
+## [2026](#2026)  
+| # | Thema | Abspielen | Video Download | PDF Download |
+| :-: | - | :-: | :-: | :-: |
+01 | [byzz 11 - Der nächste Schritt](https://data.orangedental.de/d/706df303764544a29737/) | [▶️](https://data.orangedental.de/d/706df303764544a29737/files/?p=%2FWebinar%201_2026%20-%20byzz%2011%20-%20der%20n%C3%A4chste%20Schritt.mp4) | [🎬](https://data.orangedental.de/d/706df303764544a29737/files/?p=%2FWebinar%201_2026%20-%20byzz%2011%20-%20der%20n%C3%A4chste%20Schritt.mp4&dl=1) | [📄](https://data.orangedental.de/d/706df303764544a29737/files/?p=%2FWebinar%201_2026-byzz%2011%20-%20der%20n%C3%A4chste%20Schritt.pdf&dl=1) |
+
 ## [2025](#2025)  
 | # | Thema | Abspielen | Video Download | PDF Download |
 | :-: | - | :-: | :-: | :-: |
