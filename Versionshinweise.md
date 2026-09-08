@@ -353,7 +353,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 
 # 10.2.135 - Oktober 2021
 * Gelöschte Patienten können jetzt von Administratoren in der Patientenliste auf Wunsch (ohne Bilder) wiederhergestellt werden.
-* Ein Fehler wurde behoben durch den im Dokumente-Modul keine Scanvorgänge mögliche waren.
+* Ein Fehler wurde behoben durch den im Dokumente-Modul keine Scanvorgänge möglich waren.
 * In `byzz Constancy` können jetzt Teilabnahmen durchgeführt werden.
 * Setup: Über den Kommandozeilenschalter –qu (quiet uninstallation) kann jetzt auch die Deinstallation ohne Benutzerinteraktion durchgeführt werden.
 * Weitere kleinere Fehler wurden behoben.
@@ -366,7 +366,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * `byzz Constancy`:
   + Ein Fehler beim Import von Referenzaufnahmen wurde behoben.
   + Ein Fehler beim Abbruch von Uraufnahmen wurde behoben.
-* Im Info Dialog wird jetzt angezeigt, wenn ein Patch durchgeführt wurde.
+* Im Info Dialog wird jetzt angezeigt, wenn ein Patch angewandt wurde.
 * Bildansicht: Notizen An-/Ausschalten funktioniert jetzt mit allen Anmerkungen.
 * Weitere kleinere Fehler wurden behoben.
 

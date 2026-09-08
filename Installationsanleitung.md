@@ -31,7 +31,7 @@ Der Übergang zwischen den einzelnen Punkten findet hierbei fließend statt.
 1. **[Nur für Client + Server]** Nach erfolgreichem Abschluss der Datenbankinstallation erscheint der Auswahl Dialog, in dem Sie die entsprechende Datenbank auswählen.
 1. **[Nur für Client + Server]** Im nächsten Dialog zeigt das Setup an, dass bisher keine byzz Datenbank gefunden wurde (die Ampel steht auf rot) und diese erstellt wird. Klicken Sie einfach auf Weiter.
 1. Falls Sie spezielle Geräte der Firma orangendental besitzen, können Sie im folgenden Dialog angeben, ob für diese benötigte Treiber bzw. Softwareteile installiert werden sollen.
-1. Im nachfolgenden Dialog wird ihnen eine Zusammenfassung der getätigten Einstellungen angezeigt und mit Klick auf Installieren die Installation gestartet.
+1. Im nachfolgenden Dialog wird Ihnen eine Zusammenfassung der getätigten Einstellungen angezeigt und mit Klick auf Installieren die Installation gestartet.
 1. Während der Installation wird eine Fortschrittsanzeige dargestellt.
 1. Im Anschluss nach der Installation wird die Datenbank eingerichtet. Der Abschluss-Dialog zeigt an, ob die Installation erfolgreich verlaufen ist oder nicht. Im Falle der Client Installation können Sie noch wählen, ob byzz gestartet werden soll (Standard) oder nicht. Bei einer Client + Server Installation wird immer der Server Configurator gestartet.
 
