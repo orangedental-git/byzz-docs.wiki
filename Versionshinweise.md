@@ -14,6 +14,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 
 <!-- ignoreareastart -->
 # Hauptversionen
+1. [11.1.6](#1116---september-2026)
 1. [11.1.5](#1115---august-2026)
 1. [10.2.157](#102157---januar-2026)
 1. [10.2.153](#102153---april-2025)
@@ -26,6 +27,14 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 1. [10.2.65](#10265---juni-2017)
 1. [10.2.41](#10241---dezember-2016)
 <!-- ignoreareaend -->
+
+# 11.1.6 - September 2026
+* Ein Fehler wurde behoben, duch den clientseitig bei langsamen Netzwerk-/VPN-Verbindungen das automatische Update in einen Timeout geraten konnte.
+* Ein Fehler wurde behoben, duch den während einer Twain-Aufnahme das Aufnahmefenster in den Hintergrund geraten konnte.
+* Ein Fehler wurde behoben, durch den die Software abstürzen konnte, wenn auf einem Rechner außerhalb der Domäne versucht wurde einen externen 3D-Viewer zu öffnen.
+* Ein Fehler wurde behoben, durch den beim Ersetzen einer Messung durch ein Implantat eine Fehlermeldung erschien und die Messung gelöscht wurde.
+* Im Bereich MSSQL-Server wurden einige Optimierungen und Fehlerbehebungen vorgenommen.
+* Weitere kleinere Fehler wurden behoben.
 
 # 11.1.5 - August 2026
 `Änderung der Client-Server-Kommunikation` `Änderung des Suchprozesses` `Mergen von Datenbanken` `DVT-Viewer`
