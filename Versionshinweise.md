@@ -29,11 +29,14 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 <!-- ignoreareaend -->
 
 # 11.1.6 - September 2026
-* Ein Fehler wurde behoben, duch den clientseitig bei langsamen Netzwerk-/VPN-Verbindungen das automatische Update in einen Timeout geraten konnte.
-* Ein Fehler wurde behoben, duch den während einer Twain-Aufnahme das Aufnahmefenster in den Hintergrund geraten konnte.
+* Ein Fehler wurde behoben, durch den clientseitig bei langsamen Netzwerk-/VPN-Verbindungen das automatische Update in einen Timeout geraten konnte und das Setup abgebrochen wurde.
+* Ein Fehler wurde behoben, durch den während einer Twain-Aufnahme das Aufnahmefenster in den Hintergrund geraten konnte.
 * Ein Fehler wurde behoben, durch den die Software abstürzen konnte, wenn auf einem Rechner außerhalb der Domäne versucht wurde einen externen 3D-Viewer zu öffnen.
 * Ein Fehler wurde behoben, durch den beim Ersetzen einer Messung durch ein Implantat eine Fehlermeldung erschien und die Messung gelöscht wurde.
 * Im Bereich MSSQL-Server wurden einige Optimierungen und Fehlerbehebungen vorgenommen.
+* Ein Fehler wurde behoben, durch den bei transformierten (Rotation, Spiegelung) Bildern die Läsionsüberlagerungen falsch positioniert wurden.
+* Ein Fehler wurde in byzz Constancy behoben, durch den im Abnahmeprotokoll Aufnahmewerte nicht abgebildet wurden.
+* Ein Fehler wurde behoben, durch den nach einer Erstinstallation die Setupsprache ignoriert und immer die Systemsprache verwendet wurde.
 * Weitere kleinere Fehler wurden behoben.
 
 # 11.1.5 - August 2026

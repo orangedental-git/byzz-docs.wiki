@@ -35,6 +35,8 @@ Special changes have been made to some points:
 * A bug has been fixed that caused an error message to appear and the measurement to be deleted when replacing a measurement with an implant.
 * Several optimizations and bug fixes have been made in the MSSQL Server section.
 * A bug has been fixed that caused lesion overlays to be incorrectly positioned in transformed (rotated, mirrored) images.
+* A bug was fixed in byzz Constancy that prevented recording values from being displayed in the acceptance log.
+* A bug was fixed that caused the setup language to be ignored after initial installation, resulting in the system language always being used.
 * Other minor bugs have been fixed.
 
 # 11.1.5 - August 2026
