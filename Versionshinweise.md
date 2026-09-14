@@ -38,6 +38,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 * Ein Fehler wurde in byzz Constancy behoben, durch den im Abnahmeprotokoll Aufnahmewerte nicht abgebildet wurden.
 * Ein Fehler wurde behoben, durch den nach einer Erstinstallation die Setupsprache ignoriert und immer die Systemsprache verwendet wurde.
 * Ein Fehler wurde behoben, durch den bei bestimmten PVS Programmen bei der VDDS-Übertragung die Software durch einen Zugriffsfehler beendet wurde.
+* Ein Fehler wurde behoben, durch den Patchvorgänge nicht ausgeführt wurden.
 * Weitere kleinere Fehler wurden behoben.
 
 # 11.1.5 - August 2026
