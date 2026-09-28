@@ -14,7 +14,7 @@ Special changes have been made to some points:
 
 <!-- ignoreareastart -->
 # Major versions
-1. [11.1.7](#1117---september-2026)
+1. [11.1.8](#1118---september-2026)
 1. [11.1.5](#1115---august-2026)
 1. [10.2.157](#102157---january-2026)
 1. [10.2.153](#102153---april-2025)
@@ -28,11 +28,17 @@ Special changes have been made to some points:
 1. [10.2.41](#10241---december-2016)
 <!-- ignoreareaend -->
 
+# 11.1.8 - September 2026
+* A missing sensor DLL has been added.
+* A bug has been fixed that caused the VDDS handoff with target view to result in an error message.
+* Several optimizations and bug fixes have been made in the MSSQL Server area.
+* Other minor bugs have been fixed.
+
 # 11.1.7 - September 2026
 * Fixed a bug that prevented the acceptance process for Green X 21 from completing correctly.
 * Fixed a bug that prevented the recording service from starting.
 * Fixed a bug that prevented the migrator from starting.
-* Fixed several other minor bugs.
+* Other minor bugs have been fixed.
 
 # 11.1.6 - September 2026
 * Fixed a bug that could cause the automatic update to time out on the client side during slow network or VPN connections, resulting in the setup being aborted.
