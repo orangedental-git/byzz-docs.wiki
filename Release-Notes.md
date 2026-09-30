@@ -14,7 +14,7 @@ Special changes have been made to some points:
 
 <!-- ignoreareastart -->
 # Major versions
-1. [11.1.8](#1118---september-2026)
+1. [11.1.9](#1119---september-2026)
 1. [11.1.5](#1115---august-2026)
 1. [10.2.157](#102157---january-2026)
 1. [10.2.153](#102153---april-2025)
@@ -27,6 +27,10 @@ Special changes have been made to some points:
 1. [10.2.65](#10265---june-2017)
 1. [10.2.41](#10241---december-2016)
 <!-- ignoreareaend -->
+
+# 11.1.9 - September 2026
+* Fixed a bug that could cause the server service to crash after migrating or updating from a very old version of 10.
+* Other minor bugs have been fixed.
 
 # 11.1.8 - September 2026
 * A missing sensor DLL has been added.
@@ -235,7 +239,7 @@ Special changes have been made to some points:
 * The pa-on XML export now also outputs the PUS values.
 * Other minor bugs have been fixed.
 
-# 10.2.151 - January 2024
+# 10.2.151 - January 2025
 * A change has been made to the DICOM tags when saving OPG-DICOM files.
 * A minor error during VDDS transmission has been fixed.
 * Other minor errors have been fixed.
