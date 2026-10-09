@@ -1,6 +1,3 @@
-
-# Bekannte Fehler in byzz 11
-
 Folgende Fehler sind erst in der **11.1.10** behoben und betreffen die Versionen bis **11.1.9**.
 
 ---
