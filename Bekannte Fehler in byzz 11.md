@@ -6,7 +6,7 @@ Folgende Fehler sind erst in der **11.1.10** behoben und betreffen die Versionen
 
 **>> Bitte unbedingt beachten <<**
 
-Seht bitte **VOR** dem Update einer älteren Version auf byzz 11 in den Diensten nach, mit welchem User der Server Service angemeldet ist. Ist es nicht `Netzwerkdienst`, notiert euch den Benutzer und setzt diesen nach der Aktualisierung händisch neu. Hierzu wird in den meisten Fällen auch das zugehörige Passwort benötigt.
+Bitte **VOR** dem Update einer älteren Version auf byzz 11 in den Diensten nachsehen, mit welchem User der Server Service angemeldet ist. Ist es nicht `Netzwerkdienst`, den Benutzer notieren und diesen nach der Aktualisierung händisch neu setzen. Hierzu wird in den meisten Fällen auch das zugehörige Passwort benötigt.
 
 ---
 
