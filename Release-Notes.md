@@ -14,7 +14,7 @@ Special changes have been made to some points:
 
 <!-- ignoreareastart -->
 # Major versions
-1. [11.1.9](#1119---september-2026)
+1. [11.1.10](#11110---october-2026)
 1. [11.1.5](#1115---august-2026)
 1. [10.2.157](#102157---january-2026)
 1. [10.2.153](#102153---april-2025)
@@ -27,6 +27,12 @@ Special changes have been made to some points:
 1. [10.2.65](#10265---june-2017)
 1. [10.2.41](#10241---december-2016)
 <!-- ignoreareaend -->
+
+# 11.1.10 - October 2026
+* Fixed a bug that caused the server service to lose its login credentials during the setup update.
+* Fixed a bug that could cause an error message to appear with certain TWAIN settings.
+* The items in the `Edit Toolbar` dialog can now be moved using drag-and-drop.
+* Other minor bugs have been fixed.
 
 # 11.1.9 - September 2026
 * Fixed a bug that could cause the server service to crash after migrating or updating from a very old version of 10.

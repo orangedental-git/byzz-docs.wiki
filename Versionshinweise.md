@@ -14,7 +14,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 
 <!-- ignoreareastart -->
 # Hauptversionen
-1. [11.1.9](#1119---september-2026)
+1. [11.1.10](#11110---oktober-2026)
 1. [11.1.5](#1115---august-2026)
 1. [10.2.157](#102157---januar-2026)
 1. [10.2.153](#102153---april-2025)
@@ -27,6 +27,12 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 1. [10.2.65](#10265---juni-2017)
 1. [10.2.41](#10241---dezember-2016)
 <!-- ignoreareaend -->
+
+# 11.1.10 - Oktober 2026
+* Ein Fehler wurde behoben, durch den der Server-Service während der Setup-Aktualisierung seine Anmeldedaten verliert.
+* Ein Fehler wurde behoben, durch den bei bestimmten Twain-Einstellungen eine Fehlermeldung erscheinen konnte.
+* Die Elemente im `Toolbar bearbeiten` Dialog können jetzt per Drag & Drop verschoben werden.
+* Weitere kleinere Fehler wurden behoben.
 
 # 11.1.9 - September 2026
 * Ein Fehler wurde behoben, durch den nach einer Migration oder einem Update einer sehr alten 10er Version der Server-Service abstürzen konnte.
