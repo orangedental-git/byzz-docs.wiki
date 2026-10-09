@@ -22,6 +22,8 @@ enthält. In diesem Fall sind die PerformanceCounter von Windows defekt, lassen 
 * Ins Verzeichnis **C:\Windows\System32** navigieren (wenn nicht schon vorausgewählt).
 * Folgenden Befehl ausführen: lodctr /r
 
+> Falls der Server Dienst nicht startet und in dessen Log das Wort PerformanceCounter ebenfalls enthalten ist, dasselbe Prozedere auch hier durchführen.
+
 ---
 
 ## Fehlermeldung beim Betreten einer Bildansicht (auch ControlCenter)
