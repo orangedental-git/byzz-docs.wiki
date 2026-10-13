@@ -14,7 +14,7 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 
 <!-- ignoreareastart -->
 # Hauptversionen
-1. [11.1.10](#11110---oktober-2026)
+1. [11.1.11](#11111---oktober-2026)
 1. [11.1.5](#1115---august-2026)
 1. [10.2.157](#102157---januar-2026)
 1. [10.2.153](#102153---april-2025)
@@ -27,6 +27,12 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 1. [10.2.65](#10265---juni-2017)
 1. [10.2.41](#10241---dezember-2016)
 <!-- ignoreareaend -->
+
+# 11.1.11 - Oktober 2026
+* Ein Fehler wurde behoben, durch den beim Start von byzz das Ermitteln der Speicherbelegung einen Fehler verursachen konnte.
+* Ein Fehler wurde behoben, durch den Backups von älteren Postgres Versionen nicht eingespielt werden konnten.
+* Konvertierungen von VistaSoft und denvis wurden vorbereitet.
+* Weitere kleinere Fehler wurden behoben.
 
 # 11.1.10 - Oktober 2026
 * Ein Fehler wurde behoben, durch den der Server-Service während der Setup-Aktualisierung seine Anmeldedaten verliert.
