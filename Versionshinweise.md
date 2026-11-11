@@ -28,6 +28,39 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 1. [10.2.41](#10241---dezember-2016)
 <!-- ignoreareaend -->
 
+# 11.1.12 - November 2026
+* Für Segmentierungsvorgänge wurden Optimierungen vorgenommen.
+* Die EzSensor Anbindung erfordert kein manuelles Eingreifen mehr.
+* Der Aufnahmedienst wird jetzt in Fehlerfällen korrekt beendet.
+* Konvertierungen von denvis zu byzz können jetzt durchgeführt werden.
+* Ein Anmeldeproblem bei VDDS-Aufrufen ohne `Doctor` Eintrag wurde behoben.
+* DVT-Viewer
+  * Die Performance wurde stark verbessert.
+  * In den MPR-Ansichten können jetzt Helligkeit und Kontrast geändert werden. Diese Funktionalität ist standardmäßig aktiv und über die rechte Maustaste anwendbar. Auf Tablets muss die Funktion über die Toolbar aktiviert werden und ist per Wischgeste anwendbar.
+  * In den MPR-Ansichten können jetzt Messungen vorgenommen werden.
+  * Messungen in MPR-Ansichten können in einem frei verschiebbaren Fenster bearbeitet werden.
+  * Der "Zurücksetzen" Button öffnet jetzt ein Menü und bietet Möglichkeiten das Zurücksetzen auf bestimmte Aktionen zu beschränken (Messungen sind hiervon nicht betroffen):
+    * Alles - setzt alles zurück.
+    * Wie beim Öffnen - stellt alles auf den ursprünglichen Ladezustand zurück.
+    * Hilfslinien und Schichten - setzt nur Hilfslinen (Rotation und Verschiebung) und Schichten aller Ansichten zurück.
+    * Kontrast/Helligkeit - setzt nur Kontrast und Helligkeit zurück.
+    * Zoom/Verschiebung - setzt nur Zoom/Verschiebung aller Ansichten zurück.
+  * Zusätzlich enthält jede MPR-Ansicht ihren eigenen Zurücksetzen-Button unterhalb des Namens, der nur Zoom/Verschiebung der eigenen Ansicht zurücksetzt.
+* Für die App wurden folgende Änderungen vorgenommen:
+  * Die App ist ab Version 2.0.0 auch für Smartphones verfügbar (noch nicht in den Stores erhältlich). 
+  * Elemente in der Hauptansicht, wie Modelldaten, DVTs, Videos und PDFs, die eine extra Ansicht benötigen, können jetzt ohne Zwischenschritt über die Großansicht sofort betrachtet werden, indem auf das Auge-Symbol, bzw. Play-Symbol bei Videos, in der linken oberen Ecke des Vorschaubildes getippt wird.
+  * Das Informationssymbol des aktuell ausgewählten Vorschaubildes wurde überarbeitet und ist jetzt gelb-orange hinterlegt, solange die Informationsleiste sichtbar ist.
+  * Die Einstellungen wurden überarbeitet und in ein- und ausklappbare Sektionen aufgeteilt. Beim ersten Betreten der Einstellungen ist die Sektion "Allgemein" ausgeklappt. Änderungen der Sichtbarkeit der Sektionen durch den Benutzer werden gespeichert und beim nächsten Betreten der Einstellungen wieder hergestellt.
+  * Einstellungen die in der Desktop-App im DVT-Viewer vorgenommen werden, werden auch in der App wieder hergestellt.
+  * Bilder können jetzt bearbeitet werden, indem in der Bildansicht über das Stiftsymbol in der rechten oberen Ecke der Bearbeitungsmodus aktiviert wird. Hierdurch werden alle Elemente der Ansicht entfernt und eine Werkzeugleiste am unteren Bildschirmrand angezeigt.
+    * In der Werkzeugleiste können über `...` im erscheinenden Popup-Menü die Beschriftungen de-/aktiviert und über "Weitere Informationen" eine Beschreibung der Bearbeitungsfunktionen angezeigt werden.
+    * Über den "Zurück"-Button kann die letzte Bearbeitungsfunktion zurückgenommen werden. Über den Pfeil rechts daneben und der erscheinenden Bearbeitungsliste können alle Schritte auf einmal oder nur eine bestimmte Anzahl davon zurückgenommen werden.  
+  
+  Hinweise:
+  * Bearbeitungen die bereits in der Desktop App vorgenommen wurden, werden derzeit NICHT beachtet und können in der App nicht entfernt werden.
+  * Bearbeitungen in der App werden derzeit NICHT gespeichert.
+* Weitere kleinere Fehler wurden behoben.
+
 # 11.1.11 - Oktober 2026
 * Ein Fehler wurde behoben, durch den beim Start von byzz das Ermitteln der Speicherbelegung einen Fehler verursachen konnte.
 * Ein Fehler wurde behoben, durch den Backups von älteren Postgres Versionen nicht eingespielt werden konnten.

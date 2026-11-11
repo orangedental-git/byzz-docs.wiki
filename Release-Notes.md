@@ -28,6 +28,39 @@ Special changes have been made to some points:
 1. [10.2.41](#10241---december-2016)
 <!-- ignoreareaend -->
 
+# 11.1.12 - November 2026
+* Optimizations have been made to segmentation processes.
+* The EzSensor connection no longer requires manual intervention.
+* The recording service now terminates correctly in the event of an error.
+* Conversions from denvis to byzz can now be performed.
+* A login issue with VDDS calls without a `Doctor` entry has been fixed.
+* DVT Viewer
+  * Performance has been significantly improved.
+  * Brightness and contrast can now be adjusted in MPR views. This feature is enabled by default and can be accessed by right-clicking. On tablets, the feature must be enabled via the toolbar and can be accessed with a swipe gesture.
+  * Measurements can now be taken in MPR views.
+  * Measurements in MPR views can be edited in a freely movable window.
+  * The “Reset” button now opens a menu and offers options to limit the reset to specific actions (measurements are not affected by this):
+    * All – resets everything.
+    * As on Open – restores everything to its original state upon loading.
+    * Guides and Layers—resets only guides (rotation and translation) and layers in all views.
+    * Contrast/Brightness—resets only contrast and brightness.
+    * Zoom/Translation—resets only the zoom and translation settings for all views.
+  * Additionally, each MPR view has its own Reset button below its name, which resets only the zoom and translation settings for that specific view.
+* The following changes have been made to the app:
+  * Starting with version 2.0.0, the app is also available for smartphones (not yet available in app stores).
+  * Elements in the main view—such as model data, DVTs, videos, and PDFs—that require a separate view can now be viewed immediately via the full-screen view without any intermediate steps by tapping the eye icon (or the play icon for videos) in the upper-left corner of the preview image.
+  * The information icon for the currently selected preview image has been redesigned and is now highlighted in yellow-orange as long as the information bar is visible.
+  * The settings have been redesigned and divided into expandable and collapsible sections. When you first open the settings, the “General” section is expanded. Changes to the visibility of the sections made by the user are saved and restored the next time you open the settings.
+  * Settings made in the DVT Viewer within the desktop app are also restored in the mobile app.
+  * Images can now be edited by tapping the pencil icon in the upper-right corner of the image view to activate edit mode. This removes all elements from the view and displays a toolbar at the bottom of the screen.
+    * In the toolbar, you can use `... ` in the pop-up menu that appears, and you can view a description of the editing functions by selecting “More Information.”
+    * Use the “Back” button to undo the last editing action. Using the arrow to the right of it and the editing history list that appears, you can undo all steps at once or just a specific number of them.
+
+  Notes:
+  * Edits already made in the desktop app are currently NOT taken into account and cannot be removed in the app.
+  * Edits made in the app are currently NOT saved.
+* Other minor bugs have been fixed.
+
 # 11.1.11 - October 2026
 * Fixed a bug that could cause an error when determining memory usage upon launching byzz.
 * Fixed a bug that prevented backups from older Postgres versions from being restored.
