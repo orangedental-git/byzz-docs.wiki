@@ -28,6 +28,11 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 1. [10.2.41](#10241---dezember-2016)
 <!-- ignoreareaend -->
 
+# 11.1.13 - November 2026
+* Ein Fehler wurde behoben, durch den EzSensoren nicht korrekt geladen wurden.
+* Es wird jetzt sichergestellt, dass Hintergrundtasks beendet sind, bevor Segmentierungen durchgeführt werden können.
+* Weitere kleinere Fehler wurden behoben.
+
 # 11.1.12 - November 2026
 * Für Segmentierungsvorgänge wurden Optimierungen vorgenommen.
 * Die EzSensor Anbindung erfordert kein manuelles Eingreifen mehr.
