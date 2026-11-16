@@ -28,6 +28,13 @@ Special changes have been made to some points:
 1. [10.2.41](#10241---december-2016)
 <!-- ignoreareaend -->
 
+# 11.1.13 - November 2026
+* A bug has been fixed that prevented EzSensors from loading correctly.
+* Segmentation operations could cause an error if background tasks were still running - this has been fixed.
+* Data from Sidexis 4 can now be imported.
+* Minor bugs related to conversions from third-party databases have been fixed.
+* Other minor bugs have been fixed.
+
 # 11.1.12 - November 2026
 * Optimizations have been made to segmentation processes.
 * The EzSensor connection no longer requires manual intervention.

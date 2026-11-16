@@ -30,7 +30,9 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 
 # 11.1.13 - November 2026
 * Ein Fehler wurde behoben, durch den EzSensoren nicht korrekt geladen wurden.
-* Es wird jetzt sichergestellt, dass Hintergrundtasks beendet sind, bevor Segmentierungen durchgeführt werden können.
+* Segmentierungsvorgänge konnten zu einem Fehler führen, wenn noch Hintergrundaufgaben liefen – dies wurde behoben.
+* Daten von Sidexis 4 können übernommen werden.
+* Kleinere Fehler bei Konvertierungen von Fremddatenbanken wurden behoben.
 * Weitere kleinere Fehler wurden behoben.
 
 # 11.1.12 - November 2026
