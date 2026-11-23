@@ -28,6 +28,14 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 1. [10.2.41](#10241---dezember-2016)
 <!-- ignoreareaend -->
 
+# 11.1.14 - November 2026
+* Ein Fehler wurde behoben, durch den in bestimmten Fällen das Abspielen von Videos zu einem Memory-Leak führen konnte.
+* Ein Fehler wurde behoben, durch den der Aufnahmedienst in bestimmten Fällen von byzz nicht kontaktiert werden konnte.
+* Ein Fehler wurde behoben, durch den anonymisierte DVTs nicht korrekt exportiert wurden.
+* Fehlende DLLs zur Nutzung von Sirona Sensoren wurden hinzugefügt.
+* Es wurden zahlreiche Speicher- und Leistungs-Optimierungen vorgenommen.
+* Weitere kleinere Fehler wurden behoben.
+
 # 11.1.13 - November 2026
 * Ein Fehler wurde behoben, durch den EzSensoren nicht korrekt geladen wurden.
 * Segmentierungsvorgänge konnten zu einem Fehler führen, wenn noch Hintergrundaufgaben liefen – dies wurde behoben.
