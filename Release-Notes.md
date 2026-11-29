@@ -28,6 +28,12 @@ Special changes have been made to some points:
 1. [10.2.41](#10241---december-2016)
 <!-- ignoreareaend -->
 
+# 11.1.15 - November 2026
+* Fixed a bug that caused the internal viewer to use too much memory when loading a DVT.
+* Additional memory and performance optimizations were made.
+* In rare cases, antivirus scanners might have incorrectly flagged the installer as suspicious. Adjustments were made to mitigate this issue.
+* Other minor bugs were fixed.
+
 # 11.1.14 - November 2026
 * Fixed a bug that, in certain cases, could cause video playback to result in a memory leak.
 * Fixed a bug that, in certain cases, prevented byzz from contacting the recording service.

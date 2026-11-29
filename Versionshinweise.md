@@ -28,6 +28,12 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 1. [10.2.41](#10241---dezember-2016)
 <!-- ignoreareaend -->
 
+# 11.1.15 - November 2026
+* Es wurde ein Fehler behoben, durch den beim Laden eines DVTs im internen Viewer zu viel Speicher benötigt wurde.
+* Es wurden weitere Speicher- und Leistungs-Optimierungen vorgenommen.
+* In seltenen Fällen konnte es vorkommen, dass Virenscanner das Installationsprogramm fälschlicherweise als verdächtig eingestuft haben. Es wurden Anpassungen vorgenommen, um dieses Problem zu entschärfen.
+* Weitere kleinere Fehler wurden behoben.
+
 # 11.1.14 - November 2026
 * Ein Fehler wurde behoben, durch den in bestimmten Fällen das Abspielen von Videos zu einem Memory-Leak führen konnte.
 * Ein Fehler wurde behoben, durch den der Aufnahmedienst in bestimmten Fällen von byzz nicht kontaktiert werden konnte.
