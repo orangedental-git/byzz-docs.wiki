@@ -29,9 +29,11 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 <!-- ignoreareaend -->
 
 # 11.1.16 – Dezember 2026
-* Es wurde ein Fehler behoben, der nur auftrat, wenn mehr als 8 Server in einem Netzwerk gefunden wurden.
-* Es wurde ein Fehler behoben, der dazu führte, dass die Benutzeroberfläche bei Verwendung eines Hintergrundbildes zu viel Arbeitsspeicher beanspruchte.
-* Es wurde ein Fehler behoben, der dazu führte, dass die App Ressourcen aus dem Internet statt vom Server neu lud.
+* Ein Fehler wurde behoben, der nur auftrat, wenn mehr als 8 Server in einem Netzwerk gefunden wurden.
+* Ein Fehler wurde behoben, durch den die Benutzeroberfläche bei Verwendung eines Hintergrundbildes zu viel Arbeitsspeicher beanspruchte.
+* Ein Fehler wurde behoben, durch den die App in bestimmten Fällen Ressourcen aus dem Internet statt vom Server neu lud.
+* Ein Fehler wurde behoben, durch den bei OBJ-Modellen die Begleitdateien nicht exportiert wurden.
+* Ein Fehler wurde behoben, durch den Twain-Aufnahmen in byzz Constancy nicht korrekt durchgeführt werden konnten.
 * Das Kontrollzentrum kann nun wieder durch Drücken der Taste F5 aktualisiert werden.
 * Weitere kleinere Fehler wurden behoben.
 
