@@ -28,6 +28,13 @@ Special changes have been made to some points:
 1. [10.2.41](#10241---december-2016)
 <!-- ignoreareaend -->
 
+# 11.1.16 - December 2026
+* Fixed a bug that occurred only when more than 8 servers were found on a network.
+* Fixed a bug that caused the user interface to use too much memory when a background image was used.
+* Fixed a bug that caused the app to reload resources from the Internet instead of from the server.
+* The Control Center can now be refreshed again by pressing F5.
+* Other minor bugs have been fixed.
+
 # 11.1.15 - November 2026
 * Fixed a bug that caused the internal viewer to use too much memory when loading a DVT.
 * Additional memory and performance optimizations were made.

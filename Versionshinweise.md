@@ -28,6 +28,13 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 1. [10.2.41](#10241---dezember-2016)
 <!-- ignoreareaend -->
 
+# 11.1.16 – Dezember 2026
+* Es wurde ein Fehler behoben, der nur auftrat, wenn mehr als 8 Server in einem Netzwerk gefunden wurden.
+* Es wurde ein Fehler behoben, der dazu führte, dass die Benutzeroberfläche bei Verwendung eines Hintergrundbildes zu viel Arbeitsspeicher beanspruchte.
+* Es wurde ein Fehler behoben, der dazu führte, dass die App Ressourcen aus dem Internet statt vom Server neu lud.
+* Das Kontrollzentrum kann nun wieder durch Drücken der Taste F5 aktualisiert werden.
+* Weitere kleinere Fehler wurden behoben.
+
 # 11.1.15 - November 2026
 * Es wurde ein Fehler behoben, durch den beim Laden eines DVTs im internen Viewer zu viel Speicher benötigt wurde.
 * Es wurden weitere Speicher- und Leistungs-Optimierungen vorgenommen.
