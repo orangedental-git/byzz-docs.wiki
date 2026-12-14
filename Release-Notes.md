@@ -28,6 +28,10 @@ Special changes have been made to some points:
 1. [10.2.41](#10241---december-2016)
 <!-- ignoreareaend -->
 
+# 11.1.17 – December 2026
+* The Multi Merger has been added, allowing you to merge multiple databases into a single target database.
+* Additional minor bugs have been fixed.
+
 # 11.1.16 – December 2026
 * Fixed a bug that occurred only when more than 8 servers were found on a network.
 * Fixed a bug that caused the user interface to use too much memory when a background image was used.

@@ -28,6 +28,10 @@ Bei einigen Punkten wurden besondere Änderungen vorgenommen:
 1. [10.2.41](#10241---dezember-2016)
 <!-- ignoreareaend -->
 
+# 11.1.17 – Dezember 2026
+* Der Multi Merger wurde hinzugefügt und ermöglicht das Zusammenführen (Mergen) von mehreren Datenbanken in eine Zieldatenbank.
+* Weitere kleinere Fehler wurden behoben.
+
 # 11.1.16 – Dezember 2026
 * Ein Fehler wurde behoben, der nur auftrat, wenn mehr als 8 Server in einem Netzwerk gefunden wurden.
 * Ein Fehler wurde behoben, durch den die Benutzeroberfläche bei Verwendung eines Hintergrundbildes zu viel Arbeitsspeicher beanspruchte.
